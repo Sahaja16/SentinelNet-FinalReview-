@@ -1,0 +1,44 @@
+[
+    {
+        "timestamp": "2026-08-25T09:38:27.156168+00:00",
+        "url": "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "chatgpt.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:38:27.402859+00:00",
+        "url": "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "chatgpt.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:38:27.522147+00:00",
+        "url": "https://chatgpt.com/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=a3099fbb4e637b7a",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "chatgpt.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:38:27.663275+00:00",
+        "url": "blob:https://chatgpt.com/d245bc11-72d3-4ac3-bc22-3168fd630149",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": ""
+    },
+    {
+        "timestamp": "2026-08-25T09:38:27.711957+00:00",
+        "url": "https://challenges.cloudflare.com/turnstile/v0/b/e694063b5082/api.js?onload=oNxb8&render=explicit",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "challenges.cloudflare.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:38:27.873637+00:00",
+        "url": "https://chatgpt.com/cdn-cgi/challenge-platform/h/b/fo/572445674:1787648413:Fxprn2QRIqUXXa_lUdb-VDCW7OSnQ1HmLDJWqC4e0tE/a3099fbb4e637b7a/DPkyyWdpVQbXeMcZPsoUh_r9gleKWm1H8IkqQ0pyWdc-1787650707-1.2.1.1-tj_zPMP9JYE1gOhxxML6_A4WyfM.8KOgOo1LsJffjsR5LvhswFYLLMXghitUk8vm",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "chatgpt.com"
+    }
+]

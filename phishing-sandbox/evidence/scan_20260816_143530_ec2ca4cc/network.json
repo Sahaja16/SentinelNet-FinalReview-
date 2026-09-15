@@ -1,0 +1,177 @@
+[
+    {
+        "timestamp": "2026-08-16T14:35:31.767072+00:00",
+        "url": "https://www.w3.org/",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:31.958160+00:00",
+        "url": "https://www.w3.org/assets/website-2021/styles/core.css?ver=1.5",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:31.958998+00:00",
+        "url": "https://www.w3.org/assets/website-2021/styles/advanced.css?ver=1.5",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:31.960388+00:00",
+        "url": "https://www.w3.org/assets/website-2021/js/libraries/fontfaceobserver.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:31.960940+00:00",
+        "url": "https://www.w3.org/assets/logos/w3c-2025/svg/w3c.svg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:31.961466+00:00",
+        "url": "https://www.w3.org/assets/website-2021/svg/search.svg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:31.961975+00:00",
+        "url": "https://www.w3.org/assets/website-2021/svg/avatar.svg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:31.962476+00:00",
+        "url": "https://www.w3.org/assets/website-2021/styles/print.css",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.030060+00:00",
+        "url": "https://www.w3.org/assets/website-2021/fonts/notosans/notosans-regular.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.030579+00:00",
+        "url": "https://www.w3.org/assets/website-2021/js/main.js?ver=1.4",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.040410+00:00",
+        "url": "https://www.w3.org/assets/website-2021/js/members.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.040918+00:00",
+        "url": "https://www.w3.org/cms-uploads/animation.mp4",
+        "method": "GET",
+        "resource_type": "media",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.080802+00:00",
+        "url": "https://www.w3.org/account/user-menu/",
+        "method": "GET",
+        "resource_type": "xhr",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.154085+00:00",
+        "url": "https://www.w3.org/assets/website-2021/fonts/notosans/notosans-bold.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.154782+00:00",
+        "url": "https://www.w3.org/cms-uploads/_920xAUTO_crop_center-center_none/banner1.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.155431+00:00",
+        "url": "https://www.w3.org/cms-uploads/_920xAUTO_crop_center-center_none/ryan-quintal-US9Tc9pKNBU-unsplash.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.155984+00:00",
+        "url": "https://www.w3.org/cms-uploads/_920xAUTO_crop_center-center_none/marvin-meyer-SYTO3xs06fU-unsplash.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.156441+00:00",
+        "url": "https://www.w3.org/assets/website-2021/svg/mastodon.svg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.156956+00:00",
+        "url": "https://www.w3.org/assets/website-2021/svg/github.svg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.157817+00:00",
+        "url": "https://www.w3.org/thumbnails/250/logos/organizations/70816.png?x-version=1",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.158411+00:00",
+        "url": "https://www.w3.org/thumbnails/250/logos/organizations/127849.png?x-version=1",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.158896+00:00",
+        "url": "https://www.w3.org/thumbnails/250/logos/organizations/82663.png?x-version=2",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.159387+00:00",
+        "url": "https://www.w3.org/thumbnails/250/logos/organizations/148743.png?x-version=1",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.159887+00:00",
+        "url": "https://www.w3.org/thumbnails/250/logos/organizations/166162.png?x-version=2",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    },
+    {
+        "timestamp": "2026-08-16T14:35:32.160343+00:00",
+        "url": "https://www.w3.org/thumbnails/250/logos/organizations/35668.png?x-version=3",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.w3.org"
+    }
+]

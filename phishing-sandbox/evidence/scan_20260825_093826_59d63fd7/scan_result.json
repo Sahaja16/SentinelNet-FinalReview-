@@ -1,0 +1,185 @@
+{
+    "scan_id": "scan_20260825_093826_59d63fd7",
+    "scan_started_at": "20260825_093826",
+    "scan_completed_at": "2026-08-25T09:38:27.912497+00:00",
+    "submitted_url": "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c",
+    "final_url": "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c?__cf_chl_rt_tk=AIHt_CjWA2qbn59S2AzZ.ejgvq.1zV7.BPtfJnDf3Sw-1787650707-1.0.1.1-ZWaVlL3MBLzEzBLtm8vw3_iNQARq9pcIEI0n.7gIICY",
+    "page_title": "",
+    "url_length": 58,
+    "uses_https": true,
+    "redirect_count": 1,
+    "redirect_chain": [
+        "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c",
+        "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c"
+    ],
+    "final_domain": "chatgpt.com",
+    "final_domain_changed": false,
+    "total_links": 0,
+    "external_links": 0,
+    "external_link_ratio": 0,
+    "total_forms": 0,
+    "external_forms": 0,
+    "password_fields": 0,
+    "email_fields": 0,
+    "username_fields": 0,
+    "payment_fields": 0,
+    "login_related_fields": 0,
+    "total_scripts": 2,
+    "external_scripts": 1,
+    "total_network_requests": 6,
+    "unique_network_domains": 2,
+    "external_network_domains": 1,
+    "download_count": 0,
+    "downloads": [],
+    "page_text_length": 0,
+    "urgency_word_count": 0,
+    "credential_word_count": 0,
+    "event_timeline": [
+        {
+            "timestamp": "2026-08-25T09:38:26.266516+00:00",
+            "event": "scan_started",
+            "details": {
+                "scan_id": "scan_20260825_093826_59d63fd7",
+                "url": "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c"
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:26.827190+00:00",
+            "event": "browser_starting",
+            "details": {
+                "browser": "chromium",
+                "headless": true
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.085049+00:00",
+            "event": "browser_started",
+            "details": {
+                "browser": "chromium"
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.142499+00:00",
+            "event": "navigation_started",
+            "details": {
+                "url": "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c"
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.531152+00:00",
+            "event": "redirect",
+            "details": {
+                "from": "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c",
+                "to": "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c"
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.531218+00:00",
+            "event": "navigation_completed",
+            "details": {
+                "submitted_url": "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c",
+                "final_url": "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c?__cf_chl_rt_tk=AIHt_CjWA2qbn59S2AzZ.ejgvq.1zV7.BPtfJnDf3Sw-1787650707-1.0.1.1-ZWaVlL3MBLzEzBLtm8vw3_iNQARq9pcIEI0n.7gIICY",
+                "redirect_count": 1
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.546156+00:00",
+            "event": "page_loaded",
+            "details": {
+                "url": "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c?__cf_chl_rt_tk=AIHt_CjWA2qbn59S2AzZ.ejgvq.1zV7.BPtfJnDf3Sw-1787650707-1.0.1.1-ZWaVlL3MBLzEzBLtm8vw3_iNQARq9pcIEI0n.7gIICY",
+                "title": "",
+                "domain": "chatgpt.com"
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.754571+00:00",
+            "event": "screenshot_created",
+            "details": {
+                "file": "screenshot.png"
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.774175+00:00",
+            "event": "html_saved",
+            "details": {
+                "file": "page.html"
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.825380+00:00",
+            "event": "links_analyzed",
+            "details": {
+                "total_links": 0,
+                "external_links": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.873955+00:00",
+            "event": "forms_analyzed",
+            "details": {
+                "total_forms": 0,
+                "external_forms": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.899644+00:00",
+            "event": "form_fields_analyzed",
+            "details": {
+                "password_fields": 0,
+                "email_fields": 0,
+                "username_fields": 0,
+                "payment_fields": 0,
+                "login_related_fields": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.905593+00:00",
+            "event": "scripts_analyzed",
+            "details": {
+                "total_scripts": 2,
+                "external_scripts": 1
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.912407+00:00",
+            "event": "page_text_analyzed",
+            "details": {
+                "page_text_length": 0,
+                "urgency_word_count": 0,
+                "credential_word_count": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.912486+00:00",
+            "event": "network_analysis_completed",
+            "details": {
+                "total_requests": 6,
+                "unique_domains": 2,
+                "external_domains": 1
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.912492+00:00",
+            "event": "download_analysis_completed",
+            "details": {
+                "download_count": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-25T09:38:27.912495+00:00",
+            "event": "scan_completed",
+            "details": {
+                "scan_id": "scan_20260825_093826_59d63fd7",
+                "final_url": "https://chatgpt.com/c/6a811128-f71c-83ee-a4f5-0f97aa96ee3c?__cf_chl_rt_tk=AIHt_CjWA2qbn59S2AzZ.ejgvq.1zV7.BPtfJnDf3Sw-1787650707-1.0.1.1-ZWaVlL3MBLzEzBLtm8vw3_iNQARq9pcIEI0n.7gIICY"
+            }
+        }
+    ],
+    "evidence": {
+        "scan_directory": "scan_20260825_093826_59d63fd7",
+        "screenshot": "screenshot.png",
+        "page_html": "page.html",
+        "network_log": "network.json",
+        "event_timeline": "event_timeline.json",
+        "downloads_directory": "downloads/"
+    }
+}

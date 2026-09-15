@@ -1,0 +1,2116 @@
+[
+    {
+        "timestamp": "2026-09-15T09:00:45.243151+00:00",
+        "url": "https://www.amazon.com/",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "www.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:45.948843+00:00",
+        "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/challenge.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:46.298491+00:00",
+        "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/inputs?client=browser",
+        "method": "GET",
+        "resource_type": "fetch",
+        "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:46.580280+00:00",
+        "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/mp_verify",
+        "method": "POST",
+        "resource_type": "fetch",
+        "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:46.710264+00:00",
+        "url": "https://www.amazon.com/",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "www.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.041312+00:00",
+        "url": "https://m.media-amazon.com/images/I/214aTrUk8lL._RC%7C51nfWTBkewL.css_.css?AUIClients/AmazonUI",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.042951+00:00",
+        "url": "https://m.media-amazon.com/images/I/11WsGYSItxL._RC%7C01DE6WSvLKL.css,516AF8YtSfL.css,31VyBF3Z4EL.css,01dpRn7s1DL.css,21JMC7OC91L.css,01xH+fhFIJL.css,01oplyhwgTL.css,413Vvv3GONL.css,1170nDgl0uL.css,01Rw4F+QU6L.css,11GW2DCngTL.css,01dwEpLmO4L.css,01IdKcBuAdL.css,01iHqjS7YfL.css,21D3IemrALL.css,11Cv7swYm2L.css,51kR4v4RCcL.css,01yC8kk5kkL.css,11hdEXw-6rL.css,01GAxF7K5tL.css,01ZM-s8Z3xL.css,21gEzBqpmtL.css,11FeoxrgiyL.css,21Yuul0BcnL.css,01rSTIgNJIL.css,21HqyYwP3xL.css,31u+uM+C07L.css,01i092IYHUL.css,01oaPOLX+-L.css,31g3RABPKHL.css,11PDZ29p-PL.css,117zDsOznQL.css,215WpAjwzoL.css,11INh4d+2FL.css,114aTS6SjML.css,01Uw64cHNCL.css,21GcfcmbahL.css,21OD8FuBraL.css,11XozyxiH7L.css,210W8HxtP4L.css,11GyUpf9PlL.css,119Cktja74L.css,11PMguLK6gL.css,01890+Vwk8L.css,11TZSntL0oL.css,01qiwJ7qDfL.css,21jZ2Hny6UL.css,01pps5qPjtL.css,0136+UFOtpL.css,31un+UKeIeL.css,21MLYj6O8gL.css,013-xYw+SRL.css_.css?AUIClients/AmazonUI",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.190021+00:00",
+        "url": "https://m.media-amazon.com/images/I/51waPb-h-9L._RC%7C71vEeKvawSL.css,41WcY5PbsbL.css,612evE2JRhL.css,61Y0ThXQrKL.css,41sOnlSfhtL.css,01FcI3FsaiL.css,21y6uRBcF9L.css,01-Mnqi69mL.css,31YZpDCYJPL.css,21DwGGPS1eL.css,41vWFCvFunL.css,21CB9R4dxNL.css,111Bp55OByL.css,01+A3vqGaZL.css,21KQnzhmfTL.css,41KjMVCHsoL.css,61f0dQ2ffRL.css,01NLp3ZKNoL.css_.css?AUIClients/NavDesktopUberAsset",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.195542+00:00",
+        "url": "https://m.media-amazon.com/images/I/413o2CUJ6GL.css?AUIClients/AmazonGatewayAuiAssets",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.196606+00:00",
+        "url": "https://m.media-amazon.com/images/I/01RCQ+t4FHL.css?AUIClients/AmazonEmberModernFontAssets",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.237311+00:00",
+        "url": "https://fls-na.amazon.com/1/batch/1/OP/ATVPDKIKX0DER:133-4275929-3057059:FFVMRMWXHAAE03S6ST9Y$uedata=s:%2Frd%2Fuedata%3Fstaticb%26id%3DFFVMRMWXHAAE03S6ST9Y:0",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "fls-na.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.237956+00:00",
+        "url": "https://m.media-amazon.com/images/G/01/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB779528203_.png",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.376353+00:00",
+        "url": "https://m.media-amazon.com/images/I/315+NOjlUqL.css?AUIClients/AdPlacementStyleAssets",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.379096+00:00",
+        "url": "https://m.media-amazon.com/images/I/41jc+q+iy1L._SX1500_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.381436+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2026/Gaming_26/Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.390165+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2022/SITE_FLIPS/SPR_22/GW/DQC/DQC_APR_TBYB_W_BOTTOMS_1x._SY116_CB624172947_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.391540+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2022/SITE_FLIPS/SPR_22/GW/DQC/DQC_APR_TBYB_W_TOPS_1x._SY116_CB623353881_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.392447+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2022/SITE_FLIPS/SPR_22/GW/DQC/DQC_APR_TBYB_W_DRESSES_1x._SY116_CB623353881_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.392950+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2022/SITE_FLIPS/SPR_22/GW/DQC/DQC_APR_TBYB_W_SHOES_1x._SY116_CB624172947_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.393327+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/HomeLifestyle/HomeSummerFlip/Homepage/QuadCards/Home_Flip_Summer_2024_315_HP_NewArrivals_QuadCard_D_01_1x._SY116_CB555960040_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.393790+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/HomeLifestyle/HomeSummerFlip/Homepage/QuadCards/Home_Flip_Summer_2024_316_HP_NewArrivals_QuadCard_D_02_1x._SY116_CB555960040_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.394180+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/HomeLifestyle/HomeSummerFlip/Homepage/QuadCards/Home_Flip_Summer_2024_317_HP_NewArrivals_QuadCard_D_03_1x._SY116_CB555960040_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.394624+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/HomeLifestyle/HomeSummerFlip/Homepage/QuadCards/Home_Flip_Summer_2024_318_HP_NewArrivals_QuadCard_D_04_1x._SY116_CB555960040_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.562889+00:00",
+        "url": "https://m.media-amazon.com/images/I/313wAT6Iy2L._SY160_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.564824+00:00",
+        "url": "https://m.media-amazon.com/images/I/21W7-lndINL._SY75_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.566632+00:00",
+        "url": "https://m.media-amazon.com/images/I/21B-NkA9p-L._SY75_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.568409+00:00",
+        "url": "https://m.media-amazon.com/images/I/217GQ1a2QzL._SY75_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.619675+00:00",
+        "url": "https://m.media-amazon.com/images/I/41ZPiDU6woL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.621187+00:00",
+        "url": "https://m.media-amazon.com/images/I/61UEXxKIlrL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.622688+00:00",
+        "url": "https://m.media-amazon.com/images/I/61kqPiVuSAL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.624481+00:00",
+        "url": "https://m.media-amazon.com/images/I/71r7QyYkZxL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.625488+00:00",
+        "url": "https://m.media-amazon.com/images/I/61qm+2koyBL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.627320+00:00",
+        "url": "https://m.media-amazon.com/images/I/71S4-NjoTDL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.628510+00:00",
+        "url": "https://m.media-amazon.com/images/I/71CEj9AzUgL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.629380+00:00",
+        "url": "https://m.media-amazon.com/images/I/71Km-MVfzvL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.630110+00:00",
+        "url": "https://m.media-amazon.com/images/I/51FCl+LNSAL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.631440+00:00",
+        "url": "https://m.media-amazon.com/images/I/51IFiSD+kCL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.635431+00:00",
+        "url": "https://m.media-amazon.com/images/I/7132SFCCmqL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.636712+00:00",
+        "url": "https://m.media-amazon.com/images/I/71K30PIVQmL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.637951+00:00",
+        "url": "https://m.media-amazon.com/images/I/71iZhpB2FpL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.639137+00:00",
+        "url": "https://m.media-amazon.com/images/I/71PNV23+hWL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.640192+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAUOct2024/RideOn._SY116_CB545223412_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.641116+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAUOct2024/BuildingConstruction._SY116_CB545223412_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.642330+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAUOct2024/DollDoll_House._SY116_CB545223412_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.643351+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAUOct2024/SwimmingPool._SY116_CB545223412_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.645051+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Playground_sets._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.648303+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_STEM_toys_or_learning_toys._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.651445+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Action_figure._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.652905+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Pretend_Play_Toys._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.654366+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Clothing._SY116_CB549022351_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.655644+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Trackers._SY116_CB549022351_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.656869+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Equipment._SY116_CB549022351_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.658059+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Deals_Fitness._SY116_CB549022351_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.659211+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Laptop._SY116_CB549022351_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.663568+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_PC._SY116_CB549022351_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.664489+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Hard_Drives._SY116_CB549022351_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.664989+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Monitors._SY116_CB549022351_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.665533+00:00",
+        "url": "https://m.media-amazon.com/images/I/61Gvw0-b0eL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.666260+00:00",
+        "url": "https://m.media-amazon.com/images/I/813JS2zoiPL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.666943+00:00",
+        "url": "https://m.media-amazon.com/images/I/61KCbJGpAFL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.668118+00:00",
+        "url": "https://m.media-amazon.com/images/I/81Cn1+lUraL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.668932+00:00",
+        "url": "https://m.media-amazon.com/images/I/71Si2QlAb3L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.670339+00:00",
+        "url": "https://m.media-amazon.com/images/I/71kHwy9jklL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.671358+00:00",
+        "url": "https://m.media-amazon.com/images/I/914ufIDbM1L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.672920+00:00",
+        "url": "https://m.media-amazon.com/images/I/613UCQXJDwL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.674194+00:00",
+        "url": "https://m.media-amazon.com/images/I/715RiaPa6tL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.675246+00:00",
+        "url": "https://m.media-amazon.com/images/I/718Tr1uB1OL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.675893+00:00",
+        "url": "https://m.media-amazon.com/images/I/71Y4-ItMNBL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.676362+00:00",
+        "url": "https://m.media-amazon.com/images/I/71tXcUdNE+L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.676637+00:00",
+        "url": "https://m.media-amazon.com/images/I/71T45lqe3zL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.676886+00:00",
+        "url": "https://m.media-amazon.com/images/I/713W0aBBUbL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.677580+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/Skincare_1x._SY116_CB563150139_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.678107+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/Makeup_1x._SY116_CB563150139_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.678541+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/Nail_1x._SY116_CB563150139_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.679030+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/Fragrance_1x._SY116_CB563150139_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.679509+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Make-up._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.680086+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Brushes._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.680977+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Sponges._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.682530+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Mirrors._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.684536+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/WomenWatches_1x._SY116_CB564394432_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.685676+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/MenWatches_1x._SY116_CB564394432_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.686296+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/GirlWatches_1x._SY116_CB564394432_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.686596+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/BoyWatches_1x._SY116_CB564394432_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.686853+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2021/June/Fuji_Quad_Apparel_1x._SY116_CB667159060_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.687103+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2021/June/Fuji_Quad_Hat_1x._SY116_CB667159060_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.687404+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2021/June/Fuji_Quad_Figure_1x._SY116_CB667159060_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.687856+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2021/June/Fuji_Quad_Mug_1x._SY116_CB667159063_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.688232+00:00",
+        "url": "https://m.media-amazon.com/images/I/71Mcspt-6AL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.688595+00:00",
+        "url": "https://m.media-amazon.com/images/I/61IQUadfGEL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.688849+00:00",
+        "url": "https://m.media-amazon.com/images/I/612HeyYXOnL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.689297+00:00",
+        "url": "https://m.media-amazon.com/images/I/61Cn1ooILhL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.689829+00:00",
+        "url": "https://m.media-amazon.com/images/I/51q7TPeMd9L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.690259+00:00",
+        "url": "https://m.media-amazon.com/images/I/71JnbwZyFoL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.690702+00:00",
+        "url": "https://m.media-amazon.com/images/I/51ubxqzNGIL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.691091+00:00",
+        "url": "https://m.media-amazon.com/images/I/51dXRXz2NYL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.691559+00:00",
+        "url": "https://m.media-amazon.com/images/I/61CJpNcMEvL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.692039+00:00",
+        "url": "https://m.media-amazon.com/images/I/81cYQ1dO5xL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.692508+00:00",
+        "url": "https://m.media-amazon.com/images/I/81C4oNZlQ+L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.693274+00:00",
+        "url": "https://m.media-amazon.com/images/I/91wQMp0CbqL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.693813+00:00",
+        "url": "https://m.media-amazon.com/images/I/61Q-xEkhQhL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.694135+00:00",
+        "url": "https://m.media-amazon.com/images/I/41rUoWKlCvL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.694384+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Desktops._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.694625+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_laptop._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.694865+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Hard_Drives._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.695183+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Accessories._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.695556+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Books._SY116_CB549022351_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.696531+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Fashion._SY116_CB549022351_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.696962+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Desktops._SY116_CB549022351_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.697289+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Beauty._SY116_CB549022351_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.697654+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/Backpack_1x._SY116_CB566100767_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.697990+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/TravelBag_1x._SY116_CB566100767_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.698270+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/Accessories_1x._SY116_CB566100767_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.698530+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/Handbags_1x._SY116_CB566100767_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.698983+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Kitchen._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.699293+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Home_decor._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.699723+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Dining._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.700329+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Smart_home._SY116_CB558654384_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.700788+00:00",
+        "url": "https://m.media-amazon.com/images/I/71aAw1Viq5L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.701368+00:00",
+        "url": "https://m.media-amazon.com/images/I/71ac4jq14lL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.701643+00:00",
+        "url": "https://m.media-amazon.com/images/I/71Vo32MVCWL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.701939+00:00",
+        "url": "https://m.media-amazon.com/images/I/81kOllW+c5L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.702179+00:00",
+        "url": "https://m.media-amazon.com/images/I/81dl0rWrTrL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.702370+00:00",
+        "url": "https://m.media-amazon.com/images/I/714Z2a48eDL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.704132+00:00",
+        "url": "https://m.media-amazon.com/images/I/71FYYNDXs0L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.704380+00:00",
+        "url": "https://m.media-amazon.com/images/G/01/personalization/ybh/loading-4x-gray._CB485916920_.gif",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.704642+00:00",
+        "url": "https://m.media-amazon.com/images/I/11ZxbGB3PBL.css?AUIClients/WebFlowIngressJs",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.779213+00:00",
+        "url": "https://m.media-amazon.com/images/I/61xJcNKKLXL.js?AUIClients/AmazonUIjQuery",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.883191+00:00",
+        "url": "https://m.media-amazon.com/images/I/01rGP6HIADL.js?AUIClients/GenericObservableJS",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.884999+00:00",
+        "url": "https://m.media-amazon.com/images/I/1108Y3EAdRL._RC%7C41ptSlCowWL.js_.js?AUIClients/AmazonGatewayAuiAssets",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:47.885581+00:00",
+        "url": "https://m.media-amazon.com/images/I/010ReP-mn8L.js?AUIClients/AmazonEmberModernFontAssets",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.050402+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/MAbi1rCjQI9H2y0.png",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.125750+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/ydDD9hnRfziI$y7.png",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.126270+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/ukXm5utlI1weDBc.gif",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.144432+00:00",
+        "url": "https://m.media-amazon.com/images/I/31V3bn3enqL.js?AUIClients/AmazonGatewayHerotatorJS",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.172249+00:00",
+        "url": "https://m.media-amazon.com/images/I/51rG04VN8cL._RC%7C711xEihqxGL.js,41VWJ7fRjuL.js,01QvReFeJyL.js,01kC46b9vjL.js,81J6Sc6QDZL.js,11KMaHMEpYL.js,41jBieyCvYL.js,01wXnKULArL.js,01+pnQJuQ0L.js,311S4pZ3B4L.js,51GC3iCVEKL.js,41GvVRH6GqL.js,41HIGRmiutL.js,11lw6J7z8iL.js,31xP+jauM-L.js,01VYGE8lGhL.js_.js?AUIClients/NavDesktopUberAsset",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.345607+00:00",
+        "url": "https://m.media-amazon.com/images/G/01/csm/showads.v2.js?adspot_=1",
+        "method": "GET",
+        "resource_type": "fetch",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.418105+00:00",
+        "url": "https://m.media-amazon.com/images/I/11+d9I1l9AL.js?xcp",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.418675+00:00",
+        "url": "https://m.media-amazon.com/images/I/11I0WXrZVoL._RC%7C11Y+5x+kkTL.js,51UDp8sBg1L.js,115zbyk371L.js,11GgN1+C7hL.js,01+z+uIeJ-L.js,01VRMV3FBdL.js,21NadQlXUWL.js,01vRf9id2EL.js,31on-La90vL.js,11a7qqY8xXL.js,11PZSUl3FLL.js,51C4kaFbiAL.js,11FhdH2HZwL.js,11wb9K3sw0L.js,11BrgrMAHUL.js,11GPhx42StL.js,21F6z4HaEVL.js,01Svfxfy8OL.js,61lbT4bHNWL.js,01ikBbTAneL.js,31xywoXPfpL.js,01qXJuwGmxL.js,01WlsjNmqIL.js,11F929pmpYL.js,31Zn4S+IOkL.js,01rpauTep4L.js,31rqCOnXDNL.js,011FfPwYqHL.js,21P5VvHf-XL.js,01pTq+jF06L.js,21kN0q4IA-L.js,0105nvqLd4L.js,11vb6P5C5AL.js,013Tv1XlDWL.js_.js?AUIClients/AmazonUI",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.419249+00:00",
+        "url": "https://m.media-amazon.com/images/I/516npEhK50L.js?AUIClients/CardJsRuntimeBuzzCopyBuild",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.419732+00:00",
+        "url": "https://m.media-amazon.com/images/I/81l7AwlRcDL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.420195+00:00",
+        "url": "https://m.media-amazon.com/images/I/61+hrZzQ18L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.420614+00:00",
+        "url": "https://m.media-amazon.com/images/I/71DxWxvCwlL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.421068+00:00",
+        "url": "https://m.media-amazon.com/images/I/61cDv-4cL4L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.421575+00:00",
+        "url": "https://m.media-amazon.com/images/I/61HHXRkRz6L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.422033+00:00",
+        "url": "https://m.media-amazon.com/images/I/71xDrqyNzuL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.422502+00:00",
+        "url": "https://m.media-amazon.com/images/I/51prbUuRLHL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.422908+00:00",
+        "url": "https://m.media-amazon.com/images/I/51cbxXRrunL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.423413+00:00",
+        "url": "https://m.media-amazon.com/images/I/71Z0LJPF5ML._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.423954+00:00",
+        "url": "https://m.media-amazon.com/images/I/61XQZj0DLuL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.424727+00:00",
+        "url": "https://m.media-amazon.com/images/I/71Xi7VrhcQL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.425512+00:00",
+        "url": "https://m.media-amazon.com/images/I/61SZv0sxiBL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.426366+00:00",
+        "url": "https://m.media-amazon.com/images/I/71wm42EtoNL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.427119+00:00",
+        "url": "https://m.media-amazon.com/images/I/61v3jWr-AlL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.428013+00:00",
+        "url": "https://m.media-amazon.com/images/I/71Gf93EDYML._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.428544+00:00",
+        "url": "https://m.media-amazon.com/images/I/51HbD2W7FtL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.429372+00:00",
+        "url": "https://m.media-amazon.com/images/I/5164giE9fFL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.429711+00:00",
+        "url": "https://m.media-amazon.com/images/I/71K00r5z4iL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.430045+00:00",
+        "url": "https://m.media-amazon.com/images/I/51nQJi7RvAL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.430493+00:00",
+        "url": "https://m.media-amazon.com/images/I/51QXqomzfdL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.430771+00:00",
+        "url": "https://m.media-amazon.com/images/I/71cBfxUjyYL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.432259+00:00",
+        "url": "https://m.media-amazon.com/images/I/41xbI2rY86L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.432777+00:00",
+        "url": "https://m.media-amazon.com/images/I/71nwcDS1+tL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.433688+00:00",
+        "url": "https://m.media-amazon.com/images/I/611qn2OlBdL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.434245+00:00",
+        "url": "https://m.media-amazon.com/images/I/51wX5vhTB4L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.434836+00:00",
+        "url": "https://m.media-amazon.com/images/I/41I8AN0RAgL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.435585+00:00",
+        "url": "https://m.media-amazon.com/images/I/71tGN2LBhrL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.435986+00:00",
+        "url": "https://m.media-amazon.com/images/I/81yXFAw10nL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.436318+00:00",
+        "url": "https://m.media-amazon.com/images/I/71Zg+lIkXeL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.436674+00:00",
+        "url": "https://m.media-amazon.com/images/I/81zJ8lQakWL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.437118+00:00",
+        "url": "https://m.media-amazon.com/images/I/81KAgUrXuiL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.437424+00:00",
+        "url": "https://m.media-amazon.com/images/I/91YrLTBnMcL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.437792+00:00",
+        "url": "https://m.media-amazon.com/images/I/71jRUHjJdHL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.438092+00:00",
+        "url": "https://m.media-amazon.com/images/I/71PeAunGK2L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.438374+00:00",
+        "url": "https://m.media-amazon.com/images/I/817HSkyd6KL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.438963+00:00",
+        "url": "https://m.media-amazon.com/images/I/71C+e6-kuhL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.439439+00:00",
+        "url": "https://m.media-amazon.com/images/I/61YO+aQShHL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.439640+00:00",
+        "url": "https://m.media-amazon.com/images/I/71qrR4g9KNL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.439809+00:00",
+        "url": "https://m.media-amazon.com/images/I/410gXei0VaL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.440125+00:00",
+        "url": "https://m.media-amazon.com/images/I/71xVUIO7rAL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.440295+00:00",
+        "url": "https://m.media-amazon.com/images/I/71Sc1WjCZGL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.440446+00:00",
+        "url": "https://m.media-amazon.com/images/I/71bH39w--iL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.440588+00:00",
+        "url": "https://m.media-amazon.com/images/I/81ls7DEceZL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.440733+00:00",
+        "url": "https://m.media-amazon.com/images/I/61bsoRCHpDL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.440901+00:00",
+        "url": "https://m.media-amazon.com/images/I/718bR-rIn6L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.441055+00:00",
+        "url": "https://m.media-amazon.com/images/I/71MQo8pHmBL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.441198+00:00",
+        "url": "https://m.media-amazon.com/images/I/514C1oU5mVL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.441522+00:00",
+        "url": "https://m.media-amazon.com/images/I/715Se8v8DWL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.441903+00:00",
+        "url": "https://m.media-amazon.com/images/I/71O6EsQ5lqL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.442263+00:00",
+        "url": "https://m.media-amazon.com/images/I/61+2FoWkcML._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.442679+00:00",
+        "url": "https://m.media-amazon.com/images/I/61F5elwBZYL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.443012+00:00",
+        "url": "https://m.media-amazon.com/images/I/519zemKb6NL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.443259+00:00",
+        "url": "https://m.media-amazon.com/images/I/71V-hFCug0L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.443557+00:00",
+        "url": "https://m.media-amazon.com/images/I/71ON1meCGlL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.444001+00:00",
+        "url": "https://m.media-amazon.com/images/I/71+7lZC--mL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.444340+00:00",
+        "url": "https://m.media-amazon.com/images/I/71aXlh7do4L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.444629+00:00",
+        "url": "https://m.media-amazon.com/images/I/71JxjmbExxL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.444901+00:00",
+        "url": "https://m.media-amazon.com/images/I/51B+pM14fYL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.446466+00:00",
+        "url": "https://m.media-amazon.com/images/I/71ZinfmfzKL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.447354+00:00",
+        "url": "https://m.media-amazon.com/images/I/51UQAhpL9ML._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.447915+00:00",
+        "url": "https://m.media-amazon.com/images/I/91QUv-fj6wL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.448477+00:00",
+        "url": "https://m.media-amazon.com/images/I/71Ld+1SBc5L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.448771+00:00",
+        "url": "https://m.media-amazon.com/images/I/81sdf5dSNWL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.448995+00:00",
+        "url": "https://m.media-amazon.com/images/I/715PTfsDBSL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.449277+00:00",
+        "url": "https://m.media-amazon.com/images/I/71IJ-tvb3BL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.449503+00:00",
+        "url": "https://m.media-amazon.com/images/I/71AV5hUea1L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.449697+00:00",
+        "url": "https://m.media-amazon.com/images/I/814Tfy4wXSL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.449940+00:00",
+        "url": "https://m.media-amazon.com/images/I/71PQgCMXmdL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.450268+00:00",
+        "url": "https://m.media-amazon.com/images/I/61WV2vIMfFL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.450621+00:00",
+        "url": "https://m.media-amazon.com/images/I/61YNVqrS8DL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.450917+00:00",
+        "url": "https://m.media-amazon.com/images/I/71skjKYoU5L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.451222+00:00",
+        "url": "https://m.media-amazon.com/images/I/61XfdAnwWlL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.451758+00:00",
+        "url": "https://m.media-amazon.com/images/I/61TzKC88syL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.453176+00:00",
+        "url": "https://m.media-amazon.com/images/I/81vt7dUQN+L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.453706+00:00",
+        "url": "https://m.media-amazon.com/images/I/71Sh+9LuMLL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.454172+00:00",
+        "url": "https://m.media-amazon.com/images/I/81y3wSgKZsL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.454448+00:00",
+        "url": "https://m.media-amazon.com/images/I/81TP0mwzOvL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.454733+00:00",
+        "url": "https://m.media-amazon.com/images/I/61EZHBoT44L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.454982+00:00",
+        "url": "https://m.media-amazon.com/images/I/61uhxiVJqCL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.455225+00:00",
+        "url": "https://m.media-amazon.com/images/I/81QQODF3Z7L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.455461+00:00",
+        "url": "https://m.media-amazon.com/images/I/71dRHWPOzbL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.455736+00:00",
+        "url": "https://m.media-amazon.com/images/I/71DbE2888ZL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.455984+00:00",
+        "url": "https://m.media-amazon.com/images/I/71ATs+d5P7L._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.456208+00:00",
+        "url": "https://m.media-amazon.com/images/I/6114KYBIyhL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.456443+00:00",
+        "url": "https://m.media-amazon.com/images/I/71cGfyr+NSL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.456719+00:00",
+        "url": "https://m.media-amazon.com/images/I/61rGWwyFDjL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.456941+00:00",
+        "url": "https://m.media-amazon.com/images/I/71l3AVZuJOL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.457149+00:00",
+        "url": "https://m.media-amazon.com/images/I/61h-Ps0VuOL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.457455+00:00",
+        "url": "https://m.media-amazon.com/images/I/61keNeEq3oL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.457670+00:00",
+        "url": "https://m.media-amazon.com/images/I/61-dLAjK5gL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.457990+00:00",
+        "url": "https://m.media-amazon.com/images/I/61wDa7Ea5TL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.458226+00:00",
+        "url": "https://m.media-amazon.com/images/I/71VnLc7G4OL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.458434+00:00",
+        "url": "https://m.media-amazon.com/images/I/71TOeU6yOoL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.458728+00:00",
+        "url": "https://m.media-amazon.com/images/I/618-c7v6svL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.458959+00:00",
+        "url": "https://m.media-amazon.com/images/I/71L4SatfVuL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.459156+00:00",
+        "url": "https://m.media-amazon.com/images/I/616DMGhopPL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.459342+00:00",
+        "url": "https://m.media-amazon.com/images/I/613elQwoUkL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.459667+00:00",
+        "url": "https://m.media-amazon.com/images/I/5134nknNJxL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.460051+00:00",
+        "url": "https://m.media-amazon.com/images/I/511Y76uGwYL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.460380+00:00",
+        "url": "https://m.media-amazon.com/images/I/61XgEJAjEoL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.460664+00:00",
+        "url": "https://m.media-amazon.com/images/I/71HbBqb22EL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.460923+00:00",
+        "url": "https://m.media-amazon.com/images/I/71TjwMNgQvL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.461149+00:00",
+        "url": "https://m.media-amazon.com/images/I/71bWPGQeQEL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.461513+00:00",
+        "url": "https://m.media-amazon.com/images/I/714DZnjreeL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.461851+00:00",
+        "url": "https://m.media-amazon.com/images/I/71DIZOrjCkL._AC_SY200_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.510447+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/hlZiO0xl6zRhrXo.png",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.510669+00:00",
+        "url": "https://www.amazon.com/hokuto/suggestions?pageType=Gateway&siteVariant=DESKTOP&alias=aps&languageOfPreference=en_US&_=1789462848489",
+        "method": "GET",
+        "resource_type": "xhr",
+        "domain": "www.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.511212+00:00",
+        "url": "https://www.amazon.com/empty.gif?1789462848462",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.603472+00:00",
+        "url": "https://m.media-amazon.com/images/I/71SNuk+nlDL._RC%7C81kCF8wuZEL.js,410X6e4fxpL.js_.js?AUIClients/IdentityBaseAssets",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.604079+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/x6ok$LYiGGUKJXl.png",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.604621+00:00",
+        "url": "https://www.amazon.com/portal-migration/hz/glow/get-rendered-toaster?pageType=Gateway&aisTransitionState=null&rancorLocationSource=IP_GEOLOCATION&isB2B=false&_=1789462848591",
+        "method": "GET",
+        "resource_type": "xhr",
+        "domain": "www.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.655370+00:00",
+        "url": "https://m.media-amazon.com/images/I/51qBW1NnWnL.css?xcp",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.655881+00:00",
+        "url": "https://m.media-amazon.com/images/I/512bU93rrIL._SX1500_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.656345+00:00",
+        "url": "https://m.media-amazon.com/images/I/61p+AmQBgRL._SX1500_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.894822+00:00",
+        "url": "https://m.media-amazon.com/images/I/71qcoYgEhzL._SX3000_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.904679+00:00",
+        "url": "https://m.media-amazon.com/images/I/619geyiQI5L._SX3000_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:48.936389+00:00",
+        "url": "https://unagi-na.amazon.com/1/events/com.amazon.eel.katal.metrics.core.nexus",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "unagi-na.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.024026+00:00",
+        "url": "https://m.media-amazon.com/images/I/61Yx5-N155L._SX3000_.jpg",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.233184+00:00",
+        "url": "https://unagi.amazon.com/1/events/com.amazon.csm.csa.prod",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "unagi.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.233588+00:00",
+        "url": "https://fls-na.amazon.com/1/batch/1/OP/ATVPDKIKX0DER:133-4275929-3057059:FFVMRMWXHAAE03S6ST9Y$uedata=s:%2Frd%2Fuedata%3Fld%26v%3D0.361591.0%26id%3DFFVMRMWXHAAE03S6ST9Y%26sw%3D1280%26sh%3D720%26vw%3D1280%26vh%3D720%26m%3D1%26sc%3DFFVMRMWXHAAE03S6ST9Y%26ue%3D11%26bb%3D848%26ns%3D906%26ne%3D1022%26cf%3D1100%26be%3D1254%26fp%3D1034%26fcp%3D1034%26af%3D1347%26fn%3D1347%26pc%3D2107%26tc%3D-334%26na_%3D-334%26ul_%3D-32%26_ul%3D-32%26rd_%3D-1789462847037%26_rd%3D-1789462847037%26fe_%3D-331%26lk_%3D-331%26_lk%3D-331%26co_%3D-331%26_co%3D-331%26sc_%3D-1789462847037%26rq_%3D-325%26rs_%3D-48%26_rs%3D549%26dl_%3D-17%26di_%3D1387%26de_%3D1387%26_de%3D1388%26_dc%3D2107%26ld_%3D2107%26_ld%3D-1789462847037%26ntd%3D-1%26ty%3D1%26rc%3D0%26hob%3D2%26hoe%3D11%26ld%3D2108%26t%3D1789462849145%26ctb%3D1%26rt%3Dcf%3A57-4-7-46-1-0-1_af%3A127-6-7-113-2-0-1_ld%3A246-10-8-225-4-0-0%26csmtags%3Daui%7Caui%3Aaui_build_date%3A3.26.7-2026-09-11%7Cnavbar%7CgwCFImgCache%7CFWCIMEnabled%7Cfls-na-amazon-com%7Cak_cdn_fr%7Cak_cdn_mp%7Cadblk_no%7CfourColumn%7CthreeColumnRevised%7CflexLayout%7CcssGridLayout%7Caui%3Acss%3Anetwork%7Caui%3Ajs%3Anetwork%7Caui%3Asw%3Apage_proxy%3Ano_ctrl%7Caui%3Aajax%26viz%3Dvisible%3A10%26pty%3DGateway%26spty%3Ddesktop%26pti%3Ddesktop%26tid%3DFFVMRMWXHAAE03S6ST9Y%26aftb%3D1%26lob%3D1:2114",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "fls-na.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.234698+00:00",
+        "url": "https://unagi.amazon.com/1/events/com.amazon.csm.csa.prod",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "unagi.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.241875+00:00",
+        "url": "https://unagi.amazon.com/1/events/com.amazon.csm.csa.prod",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "unagi.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.245412+00:00",
+        "url": "https://unagi.amazon.com/1/events/com.amazon.csm.customsg.prod",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "unagi.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.245849+00:00",
+        "url": "https://images-na.ssl-images-amazon.com/images/I/215h87l68bL.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "images-na.ssl-images-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.246574+00:00",
+        "url": "https://m.media-amazon.com/images/I/313wAT6Iy2L._SY160_.jpg",
+        "method": "HEAD",
+        "resource_type": "xhr",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.246930+00:00",
+        "url": "https://m.media-amazon.com/images/I/21W7-lndINL._SY75_.jpg",
+        "method": "HEAD",
+        "resource_type": "xhr",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.247252+00:00",
+        "url": "https://m.media-amazon.com/images/I/21B-NkA9p-L._SY75_.jpg",
+        "method": "HEAD",
+        "resource_type": "xhr",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.247590+00:00",
+        "url": "https://m.media-amazon.com/images/I/217GQ1a2QzL._SY75_.jpg",
+        "method": "HEAD",
+        "resource_type": "xhr",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.247903+00:00",
+        "url": "https://m.media-amazon.com/images/I/41ZPiDU6woL._AC_SY200_.jpg",
+        "method": "HEAD",
+        "resource_type": "xhr",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.248210+00:00",
+        "url": "https://m.media-amazon.com/images/I/61UEXxKIlrL._AC_SY200_.jpg",
+        "method": "HEAD",
+        "resource_type": "xhr",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.248711+00:00",
+        "url": "https://m.media-amazon.com/images/I/61kqPiVuSAL._AC_SY200_.jpg",
+        "method": "HEAD",
+        "resource_type": "xhr",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.249089+00:00",
+        "url": "https://m.media-amazon.com/images/I/71r7QyYkZxL._AC_SY200_.jpg",
+        "method": "HEAD",
+        "resource_type": "xhr",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.249440+00:00",
+        "url": "https://m.media-amazon.com/images/I/61qm+2koyBL._AC_SY200_.jpg",
+        "method": "HEAD",
+        "resource_type": "xhr",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.249756+00:00",
+        "url": "https://m.media-amazon.com/images/I/71S4-NjoTDL._AC_SY200_.jpg",
+        "method": "HEAD",
+        "resource_type": "xhr",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.250099+00:00",
+        "url": "https://m.media-amazon.com/images/I/71CEj9AzUgL._AC_SY200_.jpg",
+        "method": "HEAD",
+        "resource_type": "xhr",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.250443+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/YixBCot3QJnxh4p.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.250748+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/pDxWAF1pBB0dzGB.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.251009+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/KFPk-9IF4FqAqY-.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.251294+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/Dv1WQ5DdeMS5qP7.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.251588+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/VjTR4RqBzY0mUYx.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.251863+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/WOnTLzkiaEccV7F.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.252168+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/2SazJx$EeTHfhMN.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.252497+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/ozb5-CLHQWI6Soc.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.252830+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/KwhNPG8Jz-Vz2X7.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.253133+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/lZemoC3awOEEzLR.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.253291+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/NvWNxKhmDbgI1lq.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.253437+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/1Ep1kWVX5g73xrY.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.253638+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/pnZF3$c0rgepEUt.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.253793+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/Wdqa3S7nfGc3Naj.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.253927+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/-w6hwcDxlefrOYI.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.254054+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/gyrV-mLs7VcgiFC.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.254180+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/8AuIu4whVB5EMoJ.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.254331+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/MexTn601PAhMvAn.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.254705+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/rlTCFdyUZFR9mQI.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.255050+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/ukoYNzKrqDRxhTq.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.255351+00:00",
+        "url": "https://m.media-amazon.com/images/S/sash/1yLvxs7jafx7AW$.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "m.media-amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.255565+00:00",
+        "url": "https://unagi.amazon.com/1/events/com.amazon.csm.csa.prod",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "unagi.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.255828+00:00",
+        "url": "https://fls-na.amazon.com/1/batch/1/OP/ATVPDKIKX0DER:133-4275929-3057059:FFVMRMWXHAAE03S6ST9Y$uedata=s:%2Frd%2Fuedata%3Fat%26v%3D0.361591.0%26id%3DFFVMRMWXHAAE03S6ST9Y%26m%3D1%26sc%3Dcsa%3Avl50%26vl50%3D1987%26pc%3D2201%26at%3D2201%26t%3D1789462849238%26csmtags%3Daui%3Asw%3Abrowser%3Aregister%3Asupported%26pty%3DGateway%26spty%3Ddesktop%26pti%3Ddesktop%26tid%3DFFVMRMWXHAAE03S6ST9Y%26aftb%3D1%26lob%3D1:2201",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "fls-na.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.256085+00:00",
+        "url": "https://fls-na.amazon.com/1/batch/1/OP/ATVPDKIKX0DER:133-4275929-3057059:FFVMRMWXHAAE03S6ST9Y$uedata=s:%2Frd%2Fuedata%3Fat%26v%3D0.361591.0%26id%3DFFVMRMWXHAAE03S6ST9Y%26m%3D1%26sc%3Dcsa%3Avl90%26vl90%3D1987%26pc%3D2203%26at%3D2203%26t%3D1789462849240%26pty%3DGateway%26spty%3Ddesktop%26pti%3Ddesktop%26tid%3DFFVMRMWXHAAE03S6ST9Y%26aftb%3D1%26lob%3D1:2203",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "fls-na.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.256650+00:00",
+        "url": "https://fls-na.amazon.com/1/batch/1/OP/ATVPDKIKX0DER:133-4275929-3057059:FFVMRMWXHAAE03S6ST9Y$uedata=s:%2Frd%2Fuedata%3Fat%26v%3D0.361591.0%26id%3DFFVMRMWXHAAE03S6ST9Y%26m%3D1%26sc%3Dcsa%3Avl100%26vl100%3D1987%26pc%3D2203%26at%3D2203%26t%3D1789462849240%26pty%3DGateway%26spty%3Ddesktop%26pti%3Ddesktop%26tid%3DFFVMRMWXHAAE03S6ST9Y%26aftb%3D1%26lob%3D1:2203",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "fls-na.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.257115+00:00",
+        "url": "https://fls-na.amazon.com/1/batch/1/OP/ATVPDKIKX0DER:133-4275929-3057059:FFVMRMWXHAAE03S6ST9Y$uedata=s:%2Frd%2Fuedata%3Fat%26v%3D0.361591.0%26id%3DFFVMRMWXHAAE03S6ST9Y%26m%3D1%26sc%3Dcsa%3Alcp%26lcp%3D1158%26pc%3D2204%26at%3D2204%26t%3D1789462849241%26pty%3DGateway%26spty%3Ddesktop%26pti%3Ddesktop%26tid%3DFFVMRMWXHAAE03S6ST9Y%26aftb%3D1%26lob%3D1:2204",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "fls-na.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.333259+00:00",
+        "url": "https://unagi.amazon.com/1/events/com.amazon.csm.nexusclient.prod",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "unagi.amazon.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:00:49.405302+00:00",
+        "url": "https://m.media-amazon.com/images/G/01/javascripts/lib/popover/images/snake._CB485935611_.gif",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "m.media-amazon.com"
+    }
+]

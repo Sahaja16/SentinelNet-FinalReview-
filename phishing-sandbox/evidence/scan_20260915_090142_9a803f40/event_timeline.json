@@ -1,0 +1,132 @@
+[
+    {
+        "timestamp": "2026-09-15T09:01:42.468238+00:00",
+        "event": "scan_started",
+        "details": {
+            "scan_id": "scan_20260915_090142_9a803f40",
+            "url": "https://www.instagram.com"
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:42.736782+00:00",
+        "event": "browser_starting",
+        "details": {
+            "browser": "chromium",
+            "headless": true
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:42.880541+00:00",
+        "event": "browser_started",
+        "details": {
+            "browser": "chromium"
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:42.924066+00:00",
+        "event": "navigation_started",
+        "details": {
+            "url": "https://www.instagram.com"
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:44.652614+00:00",
+        "event": "navigation_completed",
+        "details": {
+            "submitted_url": "https://www.instagram.com",
+            "final_url": "https://www.instagram.com/",
+            "redirect_count": 0
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:44.661851+00:00",
+        "event": "page_loaded",
+        "details": {
+            "url": "https://www.instagram.com/",
+            "title": "Instagram",
+            "domain": "www.instagram.com"
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.590498+00:00",
+        "event": "screenshot_created",
+        "details": {
+            "file": "screenshot.png"
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.656446+00:00",
+        "event": "html_saved",
+        "details": {
+            "file": "page.html"
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.718245+00:00",
+        "event": "links_analyzed",
+        "details": {
+            "total_links": 18,
+            "external_links": 10
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.732073+00:00",
+        "event": "forms_analyzed",
+        "details": {
+            "total_forms": 1,
+            "external_forms": 0
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.750175+00:00",
+        "event": "form_fields_analyzed",
+        "details": {
+            "password_fields": 1,
+            "email_fields": 0,
+            "username_fields": 0,
+            "payment_fields": 0,
+            "login_related_fields": 1
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.754538+00:00",
+        "event": "scripts_analyzed",
+        "details": {
+            "total_scripts": 61,
+            "external_scripts": 20
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.758734+00:00",
+        "event": "page_text_analyzed",
+        "details": {
+            "page_text_length": 811,
+            "urgency_word_count": 0,
+            "credential_word_count": 3
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.758803+00:00",
+        "event": "network_analysis_completed",
+        "details": {
+            "total_requests": 34,
+            "unique_domains": 3,
+            "external_domains": 2
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.758805+00:00",
+        "event": "download_analysis_completed",
+        "details": {
+            "download_count": 0
+        }
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.758807+00:00",
+        "event": "scan_completed",
+        "details": {
+            "scan_id": "scan_20260915_090142_9a803f40",
+            "final_url": "https://www.instagram.com/"
+        }
+    }
+]

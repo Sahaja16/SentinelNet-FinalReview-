@@ -1,0 +1,240 @@
+[
+    {
+        "timestamp": "2026-09-15T09:01:42.935409+00:00",
+        "url": "https://www.instagram.com/",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "www.instagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.590967+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v5/yL/l/0,cross/Dm25n0P5LqAMwE4SdjsIHCF8momuZ_hrPfgQe914iiBfONMKn3YhINqU49pVNahkCkGzNiZ9AWV5Gs97xFZK--hB.css",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.592757+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4/yx/r/SsNaJcrmaRU.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.595551+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4iV4b4/yj/l/en_US/XmUNJs5uC041DfJX9-hacARXKMn9TMFjM-6WbiBCT8LXoMaDFORh7F3S9sQi2-5GQGjhox1n-Pk11e0qnL2dG90HsKRmwkg6fWCRtKQGwG0ihE-Qx8lcabVTDOwgx-s7CoHnsVjQqltBeBhrWYOAv6SoDVph1swGHhSx_h2otzgdunJlmSYSlxu50UmUcr6BPouu8F0_LFF41H11nxhceZaR68thKqLYr_uYLTacPlfAVsTAuun_h8ECZYBY4JZCcc2ZP1Mq1M6-mtkWZlEbA8xtVANryZQrvVBNY3dA-M7xahNNmo79Admh5DEndjkKeHWrECl3_n.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.596329+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4ic6V4/yp/l/en_US/kAs3x7stayyBr_sT94SjLao4hB9DYw3IDTxj0zRjDb7q66kX4eJDxi63UXmKK535bBe5KclQt8HsG7dmse5Kk-2tJ6n96bZpxQUJvBW_JJiBq2yWr65qRUzSWXEP44yrdgE80TbIn-CVkfdSp6cU7MixV20_uye9hpj8k.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.596810+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4ix-z4/yu/l/en_US/wPpHA7VgMNX.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.597176+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4iBG94/y8/l/en_US/nZBS3hTTKtj0roy8OKv9CmiVtsfDP_SYF1Ut0jEWncjGSR_169Kn2AOA7NezpHXgttpeNUmV6E67Hn4SEVucnelje9vneaD4bHgLGFH8Ug8wma7ySFlKTjgUR-AMUuK2ufRhSS1OrajkDar.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.597473+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4/y7/r/yJPR_5zfT_P.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.597765+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4/yz/r/so7TvjF8gr6.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.598253+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4iYf14/yk/l/en_US/wLYmEBgpPIv.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.598656+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4iAkj4/yl/l/en_US/JLxZ-KgaQSg.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.632049+00:00",
+        "url": "https://www.instagram.com/ajax/qm/?__a=1&__user=0&__comet_req=7&jazoest=22115",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "www.instagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.682974+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4iP_G4/yr/l/en_US/xab-Bh2585p.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.683588+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4inh_4/yT/l/en_US/JHLCn3E9yBD9-dBS8IpxGAQUHQlfhgj8zs1wM94cLJpafLHbNLMWmrsE0Pktu170ve3Nc30dHCikm-Q6aNodDiMD5HsuiCTJd5SOQEKEXaGJ8DwBsqEPHSH1YNvnmk7jwSVrzE4xYn60F-AaMkd1CPMwg_6BzgyT8wIXeTjjJUNSMOrBZUKwq77A6aTraTw8LD94AUXRwDHCkV8R1onn-JtdZ7PJ775NzKCi2ScrsOfCedTPWK7a817LCfIEJxYiBYz5S8KjCFM-z_0Q2ncATCB6ghfjDQwNPdLlL_jGYNh9-DZBIN8j5Wu6jBGHRQaCndvTeBZ7UO.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.684192+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4iP-T4/y6/l/en_US/lodPy4TCAJEiFGHh9ozlMIumykuIVVSs2-sr-nTrW7j9nLtysZp4wRJvB5xGE3lpbD5pBHQr6OgPbx6Fvss_EVcXJJDchOYIvREyxdkJx4O5NrWpsLFeNguDWfknyPRau9DUxGqs4TOcBKx.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.767785+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/yO/r/Ny6hrBVLYjl.webp",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:43.768517+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.092673+00:00",
+        "url": "https://www.instagram.com/ajax/bz?__a=1&__ccg=EXCELLENT&__comet_req=7&__crn=comet.igweb.PolarisCAAIGLoginHomepageRoute&__d=www&__hs=20711.HYP%3Ainstagram_web_pkg.2.1...0&__hsi=7685684646970776527&__req=1&__rev=1047548844&__s=trexoj%3Alxyi4b%3A476u7h&__spin_b=trunk&__spin_r=1047548844&__spin_t=1789462903&__user=0&dpr=1&jazoest=22115&lsd=AdSNbL6g04oeJxF4vQQF4H_1GU8&ph=C3",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "www.instagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.120663+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/y9/r/1GOXakOP6QP.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.121614+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/yQ/r/-pkMfchyeAZ.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.163422+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4/yz/r/gLo1VEzvk5uC_OJ3ZA4zE_eOaLe0ih2Pq.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.164117+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4idBq4/yR/l/en_US/AItCCiF16QG.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.164777+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4iQvT4/yO/l/en_US/NvQDRPc1XxN.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.165272+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4/yj/r/1ZyMH4gRFc1.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.165547+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4ijWG4/yy/l/en_US/4ZNVFxw0vLR.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.165767+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4i7M54/y1/l/en_US/650kY9gBber.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.165980+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4/yQ/r/phhshD5-sc1.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.166196+00:00",
+        "url": "https://static.cdninstagram.com/rsrc.php/v4/yP/r/rrCxjEFdRGj.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.cdninstagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.166487+00:00",
+        "url": "https://www.instagram.com/ajax/bulk-route-definitions/",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "www.instagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.276264+00:00",
+        "url": "https://www.facebook.com/ig_xsite_user_info/",
+        "method": "GET",
+        "resource_type": "xhr",
+        "domain": "www.facebook.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.391843+00:00",
+        "url": "https://www.facebook.com/ig_xsite_user_obid/",
+        "method": "GET",
+        "resource_type": "xhr",
+        "domain": "www.facebook.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.392332+00:00",
+        "url": "https://www.instagram.com/ajax/bz?__a=1&__ccg=EXCELLENT&__comet_req=7&__crn=comet.igweb.PolarisCAAIGLoginHomepageRoute&__d=www&__hs=20711.HYP%3Ainstagram_web_pkg.2.1...0&__hsi=7685684646970776527&__req=3&__rev=1047548844&__s=trexoj%3Alxyi4b%3A476u7h&__spin_b=trunk&__spin_r=1047548844&__spin_t=1789462903&__user=0&dpr=1&jazoest=22115&lsd=AdSNbL6g04oeJxF4vQQF4H_1GU8&ph=C3&qpl_active_flow_ids=516759801",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "www.instagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.570105+00:00",
+        "url": "https://www.instagram.com/ajax/bulk-route-definitions/",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "www.instagram.com"
+    },
+    {
+        "timestamp": "2026-09-15T09:01:45.570317+00:00",
+        "url": "https://www.instagram.com/ajax/bulk-route-definitions/",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "www.instagram.com"
+    }
+]
