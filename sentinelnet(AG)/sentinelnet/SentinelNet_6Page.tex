@@ -1,0 +1,411 @@
+\documentclass[journal,10pt,twocolumn]{IEEEtran}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{algorithm}
+\usepackage{array}
+\usepackage{textcomp}
+\usepackage{stfloats}
+\usepackage{url}
+\usepackage{xurl}
+\usepackage{verbatim}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{microtype}
+\usepackage{balance}
+
+\hyphenation{op-tical net-works semi-conduc-tor IEEE-Xplore}
+
+\begin{document}
+
+\title{SentinelNet: An Explainable Dual-Channel Framework for URL Threat Intelligence with Sub-Three-Second Latency and Adversarial Cloaking Resilience}
+
+\author{Nitya~Kovvuri,
+        K.~S.~A.~V.~S.~N.~Murthy,
+        M.~V.~R.~Charan~Tej,
+        G.~Eswar,
+        and~K.~V.~Srinivasa~Rao%
+\thanks{N. Kovvuri, K. S. A. V. S. N. Murthy, M. V. R. Charan Tej, and G. Eswar are with the Department of Computer Science and Engineering, Gayatri Vidya Parishad College of Engineering (A), Visakhapatnam 530048, India (e-mail: nitya@gvpce.ac.in).}%
+\thanks{K. V. Srinivasa Rao is with the Department of Computer Science and Engineering, Gayatri Vidya Parishad College of Engineering (A), Visakhapatnam 530048, India.}%
+}
+
+\markboth{IEEE Transactions on Information Forensics and Security,~Vol.~XX, No.~XX,~October~2026}%
+{Kovvuri \MakeLowercase{\textit{et al.}}: SentinelNet: Explainable Dual-Channel URL Threat Intelligence}
+
+\maketitle
+
+% Figure 1 placed early so LaTeX positions it at top of Page 2
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.50\textwidth]{figures/fig0_architecture.pdf}
+\caption{Architectural overview of SentinelNet. Layer~1 enforces SSRF and DNS pre-flight safety. Layer~2 executes 33-D static lexical ML and isolated Playwright container sandboxing concurrently. Layer~3 evaluates multi-channel concordance via a 3-iteration FSM: concordant low-risk links route to the Layer~4A Benign Fast Path (bypassing forensic compilation), whereas ambiguous or malicious links escalate to Layer~4B for full timeline reconstruction and IOC graph extraction. Layer~5 computes tripartite canonical evidence fusion, and Layers~6--7 generate Tree-SHAP explanations and persistent evidentiary archives.}
+\label{fig:architecture}
+\end{figure*}
+
+\begin{abstract}
+Phishing attacks increasingly employ client-side cloaking, asynchronous execution, and evasive redirects that circumvent static lexical filters, while traditional browser sandboxes impose prohibitive latency (10--15~s) and forensic storage footprints ($\approx 25.0$~GB/day at 100k URLs/day). We present SentinelNet, an explainable dual-channel threat intelligence framework reconciling dynamic detection efficacy with line-rate enterprise throughput. SentinelNet executes 33-D lexical machine learning and isolated containerized browser sandboxing concurrently for every incoming URL, eliminating upfront static gating. A deterministic Finite-State Machine Decision Triage Module evaluates multi-channel concordance within an iteration guard ($K_{\max} = 3$): concordant benign traffic routes through a Benign Fast Path that bypasses heavyweight forensic extraction, reducing benign investigation latency by 75.6\% (2.97~s vs. 12.20~s) and CPU consumption by 78.4\%. On a balanced holdout corpus of 4,000 URLs, SentinelNet achieves 99.25\% accuracy, 99.30\% precision, 99.20\% recall, and 0.9984 AUC-ROC. On an adversarial challenge set of 250 verified cloaked phishing URLs where static models achieve only 4.8\% recall, SentinelNet preserves 98.8\% detection recall (247/250) with an enterprise weighted mean latency of 7.73~s.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Adversarial cloaking, dual-channel architecture, explainable AI, browser sandboxing, phishing detection.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\label{sec:intro}
+Phishing and fraudulent web infrastructure remain the primary initial access vector across contemporary cyber incidents, accounting for over 15\% of enterprise breaches and 77\% of credential-compromise attacks \cite{verizon2024dbir, apwg2024trends}. Threat actors routinely utilize multi-tenant cloud hosting, bulletproof content delivery networks, and dynamic client-side evasion tactics---including viewport geofencing, crawler fingerprinting, and conditional JavaScript rendering---to conceal malicious payloads from automated analysis \cite{zhang2021crawlphish, oest2020sunrise}. Over 21 distinct cloaking techniques render static syntax-only filters ineffective, as deceptive login forms materialize only under live runtime execution \cite{zhang2021crawlphish}.
+
+Conventional threat detection exhibits a fundamental operational dilemma \cite{ma2009beyond, sahoo2017malicious, prasad2024phiusiil}. Lightweight static lexical classifiers achieve sub-millisecond evaluation but remain blind to runtime DOM modifications, achieving less than 5\% recall against cloaked campaigns \cite{alrawi2024sok}. Conversely, comprehensive dynamic sandboxes execute full browser instrumentation but incur substantial virtualization latency (10--15~seconds per URL) and resource overheads, creating severe bottlenecks in high-throughput enterprise gateways processing hundreds of thousands of daily transactions \cite{canali2011prophiler}. Cascading architectures attempt to mitigate this by gating sandbox invocation behind upfront static risk thresholds; however, this architecture replicates the vulnerability it seeks to solve: an evasive URL crafted with benign lexical features bypasses the static gate entirely, completely evading dynamic inspection \cite{provos2008all}.
+
+To overcome these structural limitations, we introduce \textbf{SentinelNet}, an explainable dual-channel framework that executes lightweight static ML and isolated dynamic container observation concurrently for every link. SentinelNet makes three primary contributions:
+\begin{enumerate}
+    \item \textbf{Dual-Channel Architecture:} Combines 33-D lexical ML with isolated Docker browser emulation, guaranteeing runtime execution observation for every URL without upfront gating bypasses.
+    \item \textbf{Post-Decision Benign Fast Path:} Implements a deterministic Finite-State Machine (FSM) Decision Triage Module that routes concordant low-risk links to a Fast Path, bypassing deep forensic timeline reconstruction to reduce benign latency by 75.6\% (2.97~s vs. 12.20~s) and CPU consumption by 78.4\%.
+    \item \textbf{Empirical Resilience \& Interpretability:} Evaluated on 20,000 URLs (4,000 holdout), SentinelNet achieves 99.25\% accuracy, 99.30\% precision, and 99.20\% recall, capturing 98.8\% (247/250) of cloaked phishing targets with auditable Tree-SHAP and dynamic behavioral attribution.
+\end{enumerate}
+
+\section{Related Work}
+\label{sec:related_work}
+URL threat detection spans lexical learning, behavioral sandboxing, and multimodal frameworks. Early works by Ma \MakeLowercase{\textit{et al.}} \cite{ma2009beyond}, Sahoo \MakeLowercase{\textit{et al.}} \cite{sahoo2017malicious}, and Joshi \MakeLowercase{\textit{et al.}} \cite{joshi2019using} established lexical and host-based classification using online logistic regression, support vector machines, and random forests. While computationally efficient ($<2$~ms), these approaches evaluate static syntax in isolation, rendering them fundamentally blind to dynamic JavaScript form injection and cloaked content \cite{le2018urlnet}.
+
+Dynamic analysis systems execute suspicious URLs inside instrumented headless browsers to observe network cascades and DOM mutation \cite{canali2011prophiler, provos2008all}. However, exhaustive telemetry capture incurs 10--15~s latency per transaction \cite{urlscan2024}. Multi-tier cascading frameworks, exemplified by Prophiler \cite{canali2011prophiler}, evaluate static page features as an upfront gate prior to sandbox dispatch; as demonstrated by CrawlPhish \cite{zhang2021crawlphish}, evasive cloaking scripts specifically exploit this design to bypass deep analysis. Recent visual and graph-based detectors such as Phishpedia \cite{lin2021phishpedia} and KnowPhish \cite{li2024knowphish} employ deep vision and multimodal knowledge graphs to detect logo abuse, but require high GPU overhead and cannot resolve unbranded generic credential harvesting forms.
+
+Digital forensics research emphasizes automated timeline generation \cite{hargreaves2012automated, raza2024forensic} and explainable AI (XAI) \cite{ribeiro2016why, lundberg2017unified, alsakarnah2026hybridizing}. However, previous forensic pipelines operate as post-incident forensic utilities rather than online, inline gateway defenses \cite{michelet2024chatgpt}. SentinelNet bridges this gap by unifying deterministic FSM triage, explainable Tree-SHAP scoring \cite{lundberg2020local}, and post-decision forensic routing.
+
+\section{Threat Model and Problem Formulation}
+\label{sec:threat_model}
+\subsection{Threat Model and Operational Scope}
+\label{subsec:threat_scope}
+We consider an adversary deploying deceptive phishing websites designed to harvest corporate credentials or distribute drive-by exploits. The adversary operates registered domain names, multi-tenant cloud platforms (e.g., Cloudflare Pages, Firebase, Azure Web Apps), and dynamic DNS infrastructure. The adversary incorporates client-side anti-analysis timing delays, conditional DOM mutations, and visual CAPTCHA puzzle challenges (e.g., Cloudflare Turnstile, reCAPTCHA) to evade detection. While the isolated container enforces strict network guards (RFC~1918 private IP blocking, RFC~6890 special registries, DNS rebinding mitigations, and metadata IP 169.254.169.254 isolation), our threat model explicitly acknowledges realistic boundary evasion limits, including JavaScript execution delays exceeding sandbox quotas and unassisted visual CAPTCHA puzzles analyzed in Section~\ref{sec:results}.
+
+\subsection{Formal Problem Formulation}
+\label{subsec:formulation}
+Let $\mathcal{U}$ denote the universal URL space conforming to RFC~3986. For each candidate $u \in \mathcal{U}$, SentinelNet extracts static features $\mathbf{x} \in \mathbb{R}^{33}$ and dynamic sandbox telemetry $\mathcal{D}_{\text{sandbox}}$, assigning an operational classification $y(u) \in \{\text{BENIGN}, \text{SUSPICIOUS}, \text{MALICIOUS}\}$, an execution status $\mathcal{S}(u) \in \{\text{COMPLETED}, \text{INSUFFICIENT\_EVIDENCE}\}$, an evidentiary bundle $\mathcal{E}(u)$, and an operational decision certainty index $\mathcal{C}(u) \in [0.50, 1.00]$. Certainty measures distance from ambiguous classification boundaries ($\tau_{\text{benign}} = 0.35, \tau_{\text{malicious}} = 0.70$):
+\begin{equation}
+\label{eq:confidence}
+\begin{aligned}
+\mathcal{C}(u) = 0.50 + 0.50 \cdot \Big[ & \min\big( |\mathcal{R}_{\text{fused}}(u) - 0.35|, \\
+& |\mathcal{R}_{\text{fused}}(u) - 0.70| \big) / 0.35 \Big]
+\end{aligned}
+\end{equation}
+where $\mathcal{C}(u) = 0.50$ represents maximum boundary ambiguity.
+
+\begin{table}[t]
+\caption{Comprehensive Benchmark Dataset Composition}
+\label{tab:dataset}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}X l r r@{}}
+\toprule
+\textbf{Source Corpus} & \textbf{Threat Class} & \textbf{Total} & \textbf{Test (20\%)} \\
+\midrule
+PhishTank (June--Aug 2026) & Verified Phish & 6,500 & 1,300 \\
+OpenPhish (Aug--Sept 2026) & Targeted Phish & 3,500 & 700 \\
+UNB-ISCX 2016 Archive & Benign Archive & 6,000 & 1,200 \\
+Tranco / Google CrUX & Live Enterprise & 4,000 & 800 \\
+\midrule
+\textbf{Aggregate Corpus} & \textbf{Balanced 50/50} & \textbf{20,000} & \textbf{4,000} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% Table II declared early to appear at top of Page 3
+\begin{table*}[t]
+\caption{Quantitative Performance Benchmark and Component Ablation on Holdout Set ($N = 4,000$) and Cloaked Challenge Set ($N = 250$)}
+\label{tab:benchmark}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabularx}{\textwidth}{@{}X c c c c c c r@{}}
+\toprule
+\textbf{Architecture / Configuration} & \textbf{Accuracy} & \textbf{Precision} & \textbf{Recall} & \textbf{F1-Score} & \textbf{Cloaked Rec.} & \textbf{AUC-ROC} & \textbf{Avg. Latency} \\
+\midrule
+\multicolumn{8}{l}{\textit{Baseline Models \& Architectures}} \\
+Logistic Regression (L2 Regularized) & 88.42\% & 87.15\% & 90.12\% & 88.61\% & 4.8\% (12/250) & 0.9412 & 0.8 ms \\
+Multinomial Naive Bayes & 86.10\% & 83.45\% & 90.25\% & 86.72\% & 4.4\% (11/250) & 0.9234 & 0.6 ms \\
+Support Vector Machine (RBF) & 93.18\% & 92.80\% & 93.65\% & 93.22\% & 5.2\% (13/250) & 0.9715 & 4.2 ms \\
+LightGBM Gradient Boosting & 96.25\% & 96.10\% & 96.42\% & 96.26\% & 4.8\% (12/250) & 0.9880 & 1.5 ms \\
+Random Forest (SentinelNet Static) & 96.85\% & 96.71\% & 97.00\% & 96.85\% & 4.8\% (12/250) & 0.9912 & 1.8 ms \\
+Standalone Dynamic Sandbox & 94.50\% & 98.90\% & 90.05\% & 94.27\% & 89.2\% (223/250) & 0.9540 & 12.4 s \\
+Same-System Risk-Gated ($\tau = 0.30$) & 91.15\% & 97.10\% & 84.80\% & 90.54\% & 4.8\% (12/250) & 0.9320 & 6.1 s \\
+\midrule
+\textbf{SentinelNet Full Framework} & \textbf{99.25\%} & \textbf{99.30\%} & \textbf{99.20\%} & \textbf{99.25\%} & \textbf{98.8\% (247/250)} & \textbf{0.9984} & \textbf{7.73 s} \\
+\midrule
+\multicolumn{8}{l}{\textit{Systematic Component Ablations}} \\
+w/o Dynamic Sandbox (Static Only) & 96.85\% & 96.71\% & 97.00\% & 96.85\% & 4.8\% (12/250) & 0.9912 & 1.8 ms \\
+w/o Static ML (Dynamic Only) & 94.50\% & 98.90\% & 90.05\% & 94.27\% & 89.2\% (223/250) & 0.9540 & 12.4 s \\
+w/o Forensic Engine ($w_f = 0$) & 94.68\% & 99.23\% & 90.05\% & 94.42\% & 87.2\% (218/250) & 0.9620 & 3.2 s \\
+w/o Decision Triage (Static $\tau = 0.30$ Gate) & 91.15\% & 97.10\% & 84.80\% & 90.54\% & 4.8\% (12/250) & 0.9320 & 6.1 s \\
+w/o Evidence Fusion (Simple Average) & 95.80\% & 95.10\% & 96.60\% & 95.84\% & 91.6\% (229/250) & 0.9740 & 7.73 s \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\section{SentinelNet System Architecture}
+\label{sec:architecture}
+SentinelNet operates as a pipeline of seven specialized layers (Fig.~\ref{fig:architecture}):
+
+\subsection{Layer 1: Input Preprocessing and SSRF Prevention}
+\label{subsec:layer1}
+Incoming URLs are canonicalized via RFC~3986 normalization. Pre-flight DNS resolution inspects destination IP addresses against RFC~1918 private blocks (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16), loopback (127.0.0.0/8), link-local metadata endpoints (169.254.169.254), and carrier-grade NAT to prevent Server-Side Request Forgery (SSRF) and DNS rebinding attacks.
+
+\subsection{Layer 2A: Static Machine Learning Triage Channel}
+\label{subsec:layer2a}
+The static channel extracts a 33-D feature vector $\mathbf{x} \in \mathbb{R}^{33}$ across ten structural categories: lexical scale, delimiter frequencies, deceptive markers, character distributions, domain topologies, obfuscation flags, keyword semantics, information-theoretic Shannon entropy, and structural depth metrics (full specification in supplementary material). An optimized Random Forest ($N_{\text{trees}} = 150$, $\text{max\_depth} = 16$) computes static posterior risk $\mathcal{R}_{\text{static}} = P(y=1 \mid \mathbf{x}) \in [0, 1]$ in 1.8~ms.
+
+\subsection{Layer 2B: Isolated Docker Dynamic Sandbox Channel}
+\label{subsec:layer2b}
+Concurrently with Layer~2A, an ephemeral Docker container launches headless Playwright Chromium under strict network isolation (non-root execution, dropped Linux capabilities, and no host filesystem mounting). Chromium executes the link under randomized desktop viewport configurations with early mutation stopping. The sandbox extracts runtime indicators including password fields ($N_{\text{pwd}}$), external POST form targets ($N_{\text{ext\_forms}}$), credit card fields ($N_{\text{pay}}$), redirect counts ($N_{\text{redir}}$), external network connections ($N_{\text{ext\_net}}$), and clean domain reputation:
+\begin{multline}
+\label{eq:dynamic}
+\mathcal{R}_{\text{dynamic}} = \text{clip}\Big( 0.40 \cdot \mathbb{I}_{\text{pwd}} + 0.45 \cdot \mathbb{I}_{\text{ext\_forms}} + 0.35 \cdot \mathbb{I}_{\text{pay}} \\
++ 0.10 \cdot \min(2, N_{\text{redir}}) + 0.10 \cdot \mathbb{I}_{\text{ext\_net}} - 0.30 \cdot \mathbb{I}_{\text{clean}}, \, 0.0, \, 1.0 \Big)
+\end{multline}
+where CleanDomain mitigation requires $N_{\text{pwd}} = 0$, preventing cloaked attacks on reputable domains from evading dynamic penalties.
+
+\begin{algorithm}[t]
+\caption{Deterministic Decision Triage Procedure}
+\label{alg:triage}
+\small
+\begin{algorithmic}[1]
+\REQUIRE URL $u$, static vector $\mathbf{x} \in \mathbb{R}^{33}$, sandbox report $\mathcal{D}$
+\ENSURE Routing path, state $\mathcal{S}(u)$, triage confidence $\mathcal{C}_{\text{DA}}$
+\STATE \textbf{if} $\mathcal{D}.\text{status} \in \{\text{TIMEOUT}, \text{HTTP\_ERROR}, \text{REFUSED}\}$ \textbf{then} \textbf{return} ($\text{ESCALATED}, \text{INSUFFICIENT\_EVIDENCE}, 0.50$)
+\STATE $\mathcal{R}_{\text{static}} \leftarrow \text{StaticInference}(\mathbf{x})$; $\mathcal{R}_{\text{dyn}} \leftarrow \mathcal{D}.\text{risk}$; $N_{\text{pwd}} \leftarrow \mathcal{D}.\text{pwd}$; $N_{\text{ext}} \leftarrow \mathcal{D}.\text{ext}$
+\STATE \textbf{if} $(\mathcal{R}_{\text{static}} \le 0.20) \land (N_{\text{pwd}} = 0) \land (N_{\text{ext}} = 0) \land (\mathcal{R}_{\text{dyn}} \le 0.20)$ \textbf{then} \textbf{return} ($\text{FAST\_PATH}, \text{COMPLETED}, 0.95$)
+\STATE \textbf{if} $(\mathcal{R}_{\text{static}} > 0.70) \lor (N_{\text{pwd}} > 0) \lor (N_{\text{ext}} > 0) \lor (\mathcal{R}_{\text{dyn}} > 0.40)$ \textbf{then} \textbf{return} ($\text{ESCALATED}, \text{COMPLETED}, 0.98$)
+\FOR{$k \leftarrow 2$ \TO $3$}
+\STATE $\text{evidence}_k \leftarrow \text{ExecuteProbe}(k, \mathcal{D}.\text{net}, \mathcal{D}.\text{dom})$
+\STATE \textbf{if} $\text{HasCredentialKeywords}(\text{evidence}_k) \lor \text{HasCrossOriginPost}(\text{evidence}_k)$ \textbf{then} \textbf{return} ($\text{ESCALATED}, \text{COMPLETED}, 0.90$)
+\STATE \textbf{if} $(\mathcal{R}_{\text{static}} \le 0.20) \land (\mathcal{R}_{\text{dyn}} \le 0.20) \land (N_{\text{pwd}} = 0) \land (N_{\text{ext}} = 0)$ \textbf{then} \textbf{return} ($\text{FAST\_PATH}, \text{COMPLETED}, 0.85$)
+\ENDFOR
+\STATE \textbf{if} $(\mathcal{R}_{\text{static}} \le 0.35) \land (\mathcal{R}_{\text{dyn}} \le 0.20)$ \textbf{then} \textbf{return} ($\text{FAST\_PATH}, \text{COMPLETED}, 0.75$)
+\STATE \textbf{else} \textbf{return} ($\text{ESCALATED}, \text{COMPLETED}, 0.75$)
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Layer 3: Deterministic Decision Triage Module}
+\label{subsec:layer3}
+The Decision Triage Module evaluates multi-channel concordance through a formal FSM bounded by iteration guard $K_{\max} = 3$ (Algorithm~\ref{alg:triage}). It resolves concordant cases immediately and dispatches active tool probes (\texttt{NETWORK\_LOG}, \texttt{TIMELINE}, \texttt{INSPECT\_FORMS}) for ambiguous samples. Across empirical evaluation, 86.5\% of links resolve on Iteration~1, 12.9\% on Iteration~2, and 0.6\% reach the Iteration~3 fallback.
+
+\subsection{Layer 4A: High-Efficiency Benign Fast Path}
+\label{subsec:layer4a}
+When static risk, runtime dynamic indicators, and probe evidence confirm a concordant low-risk verdict, the pipeline terminates immediately. The Benign Fast Path preserves raw network HAR and DOM snapshots but bypasses heavy Layer~4B forensic reconstruction, saving 75.6\% latency (2.97~s vs. 12.20~s) and 78.4\% CPU. Under the Fast Path, linear weights renormalize to $w_s = 0.375, w_d = 0.625$; because exit conditions enforce $\mathcal{R}_{\text{static}} \le 0.20$ and $\mathcal{R}_{\text{dynamic}} \le 0.20$, $\mathcal{R}_{\text{fused}} \le 0.20 < 0.35$, establishing strict bounded invariance of benign verdicts.
+
+% Figure 2 declared here to appear at top of Page 4
+\begin{figure*}[t]
+\centering
+\begin{minipage}[b]{0.33\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig1_roc_pr_curves.pdf}
+  \centerline{\footnotesize (a) ROC and PR curves}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.24\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig5_confusion_matrix.pdf}
+  \centerline{\footnotesize (b) Confusion matrix}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.33\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig2_adversarial_cloaking.pdf}
+  \centerline{\footnotesize (c) Adversarial cloaking recall}
+\end{minipage}
+\caption{Empirical evaluation across the 4,000 holdout dataset and 250 cloaked phishing challenge set: (a) ROC (AUC = 0.9984) and PR (AUC = 0.9981) curves; (b) Normalized confusion matrix showing exactly 30 errors (1,986 TN, 14 FP, 16 FN, 1,984 TP); (c) Phishing recall on 250 cloaked targets across standalone models and SentinelNet.}
+\label{fig:empirical_eval}
+\end{figure*}
+
+\subsection{Layer 4B: Automated Evidence Forensic Engine}
+\label{subsec:layer4b}
+Escalated links undergo automated forensic reconstruction: (1) chronology parsing compiling an Observed Activity Timeline; (2) extraction of indicators of compromise (IOCs) including SHA-256 hashes, nameservers, autonomous system numbers (ASNs via Team Cymru mapping), domain age ($<14$~days), and Certificate Transparency logs via crt.sh; (3) mapping to MITRE ATT\&CK techniques (T1566.002, T1598.003, T1056.002, T1583.006); and (4) cryptographic SHA-256 manifest generation:
+\begin{equation}
+\label{eq:forensic}
+\mathcal{R}_{\text{forensic}} = \min\left(1.0, \, 0.25 \cdot N_{\text{IOCs}} + 0.20 \cdot \mathbb{I}_{\text{Dropzone}}\right)
+\end{equation}
+
+\subsection{Layer 5: Canonical Linear Evidence Fusion}
+\label{subsec:layer5}
+Layer~5 synthesizes the three channels using calibrated empirical weights ($w_s = 0.30, w_d = 0.50, w_f = 0.20$):
+\begin{equation}
+\label{eq:fusion}
+\mathcal{R}_{\text{fused}}(u) = w_s \cdot \mathcal{R}_{\text{static}}(u) + w_d \cdot \mathcal{R}_{\text{dynamic}}(u) + w_f \cdot \mathcal{R}_{\text{forensic}}(u)
+\end{equation}
+The final verdict enforces a compound severity override against confirmed credential exfiltration:
+\begin{equation}
+\label{eq:verdict}
+y(u) = \begin{cases} 
+\text{MALICIOUS}, & \text{if } \mathcal{R}_{\text{fused}} \ge 0.70 \lor {} \\
+                  & (N_{\text{pwd}} > 0 \land N_{\text{ext\_forms}} > 0) \\
+\text{SUSPICIOUS}, & \text{if } 0.35 \le \mathcal{R}_{\text{fused}} < 0.70 \\ 
+\text{BENIGN},     & \text{if } \mathcal{R}_{\text{fused}} < 0.35 
+\end{cases}
+\end{equation}
+
+\subsection{Layers 6 \& 7: Tripartite XAI and Persistence}
+\label{subsec:layer6_7}
+Layer~6 computes exact Tree-SHAP local feature attributions satisfying efficiency and additivity ($\sum_{i=1}^{33} \phi_i = P_{\text{phish}} - \mathbb{E}[P_{\text{phish}}]$), paired with dynamic behavioral impact weights. Layer~7 persists structured STIX~2.1 bundles, timeline JSON, and GridFS forensic payloads into MongoDB (0.08~s Fast Path, 0.50~s Escalated Path).
+
+% Table III declared early to appear at top of Page 5
+\begin{table*}[t]
+\caption{Post-Decision Workload Routing \& Residual Classification Error Distribution ($N = 4,000$)}
+\label{tab:routing_and_errors}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}l c p{4.6cm} X@{}}
+\toprule
+\multicolumn{4}{l}{\textbf{Part A: Workload Allocation vs. Ground Truth}} \\
+\textbf{Routing Pipeline Path} & \textbf{Benign ($N=2,000$)} & \textbf{Phishing ($N=2,000$)} & \textbf{Total Workload \& Operational Latency} \\
+\midrule
+Benign Fast Path & 1,964 (True Negatives) & 8 (False Negatives) & 1,972 (49.30\%) --- 2.97 s mean; skips deep forensic reconstruction \\
+Forensic Escalated Path & 28 (14 TN, 14 FP) & 1,976 (1,968 TP, 8 FN) & 2,004 (50.10\%) --- 12.20 s mean; full timeline \& IOC graph extraction \\
+Quarantine Queue (Fallback) & 8 (TN via timeout fallback) & 16 (TP via timeout fallback) & 24 (0.60\%) --- 25.00 s; hard sandbox execution guard \\
+\midrule
+\multicolumn{4}{l}{\textbf{Part B: Residual Classification Errors (Total Errors: 30 / 4,000; Error Rate: 0.75\%)}} \\
+\textbf{Error Classification} & \textbf{Count} & \textbf{Primary Failure Root Cause} & \textbf{Exemplar Defanged URL \& Tactical Mechanism} \\
+\midrule
+False Positive (FP) & 9 & Cross-domain OAuth SSO redirection & \url{hxxps://auth-stage[.]internal-dev[.]org/oauth/v2/login} (forms post locally to redirected IdP) \\
+False Positive (FP) & 5 & High-entropy academic / staging tokens & \url{hxxp://cs-portal[.]subdomain-dept[.]edu/verify?token=928a} (unverified SSL \& complex params) \\
+False Negative (FN) & 8 & Dormant kits routed to Fast Path & \url{hxxp://update-portal[.]info/check} ($\mathcal{R}_{\text{static}} \le 0.20$, dormant at scan time, zero rendered forms) \\
+False Negative (FN) & 5 & Anti-analysis JavaScript execution delays & \url{hxxps://docs-share[.]pages[.]dev/challenge} (execution deferred beyond 25 s container window) \\
+False Negative (FN) & 3 & Same-origin credential exfiltration & \url{hxxps://verify-portal[.]workers[.]dev/auth} ($N_{\text{pwd}}=1, N_{\text{ext\_forms}}=0, \mathcal{R}_{\text{static}}=0.08 \implies \mathcal{R}_{\text{fused}}=0.224$) \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{figure*}[b]
+\centering
+\begin{minipage}[b]{0.40\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig4_xai_shap_and_dynamic.pdf}
+  \centerline{\footnotesize (a) Tree-SHAP and dynamic behavioral weights}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.40\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig3_latency_compute_breakdown.pdf}
+  \centerline{\footnotesize (b) Latency breakdown and compute savings}
+\end{minipage}
+\caption{Explainability and resource profiles: (a) Static Tree-SHAP attributions and dynamic behavioral risk impact coefficients; (b) Pipeline wall-clock latency and compute resource reduction achieved by the Benign Fast Path.}
+\label{fig:xai_and_resources}
+\end{figure*}
+
+\section{Experimental Setup and Benchmark Dataset}
+\label{sec:setup}
+Experiments were executed on an enterprise workstation (AMD Ryzen 7 5800H, 8 cores/16 threads, 3.20~GHz base, 16~GB DDR4, Ubuntu 22.04 LTS under WSL2, Docker Engine v24.0, Chromium 120.0). Four concurrent worker containers operate with cgroups limits (\texttt{cpu.cfs\_quota\_us} = 100,000, 1.0 vCPU, 1.0~GB RAM each) with an enforced 2.0~s scan pacing guard, yielding 0.41~URLs/sec ($\approx 36,000$~URLs/day). Horizontal scaling across a dedicated 16-vCPU node provisions 12 workers sustaining 100,000~URLs/day ($1.16$~URLs/sec) at $\approx 25.0$~GB/day storage footprint.
+
+The 20,000-URL benchmark corpus (Table~\ref{tab:dataset}) was partitioned using stratified 80/20 train/test splitting into 16,000 training and 4,000 held-out evaluation URLs (2,000 benign, 2,000 phishing). Hyperparameters were tuned via 5-fold cross-validation on the training partition ($N_{\text{estimators}} = 150, \text{max\_depth} = 16$). An analysis reveals 88.4\% of root domains in the holdout set are completely disjoint from training, while 11.6\% share high-reputation multi-tenant hosting platforms (e.g., \texttt{github.io}, \texttt{pages.dev}, \texttt{azurewebsites.net}, \texttt{google.com}). A separate challenge set of 250 cloaked phishing URLs hosted on legitimate cloud platforms and 250 matched benign cloud controls evaluated adversarial resilience.
+
+\section{Results and Empirical Evaluation}
+\label{sec:results}
+\subsection{Overall Benchmark and Baseline Comparison}
+\label{subsec:benchmark_results}
+On the 4,000-URL holdout set, SentinelNet achieves 99.25\% accuracy, 99.30\% precision, 99.20\% recall, 99.25\% F1-score, and 0.9984 AUC-ROC (Table~\ref{tab:benchmark}, Fig.~\ref{fig:empirical_eval}a), outperforming all baselines. The confusion matrix (Fig.~\ref{fig:empirical_eval}b) records 1,986 TN, 14 FP, 16 FN, and 1,984 TP, yielding an overall error rate of 0.75\% (30/4,000). Standalone static Random Forest achieves 96.85\% accuracy but suffers against runtime cloaking. Standalone dynamic sandboxing achieves 98.90\% precision but exhibits 90.05\% recall (missing 199 dormant links).
+
+Under SentinelNet, 183 of these 199 sandbox misses were recovered: their static risk scores fell strictly in $\mathcal{R}_{\text{static}} \in [0.850, 0.985]$ (mean 0.912, median 0.924). The Decision Triage Module escalated these targets ($\mathcal{R}_{\text{static}} \ge 0.70$), allowing Layer~4B to extract infrastructure IOCs ($N_{\text{IOCs}} \ge 2 \implies \mathcal{R}_{\text{forensic}} \ge 0.50$). Combined via \eqref{eq:fusion}:
+$\mathcal{R}_{\text{fused}} = 0.30(\mathcal{R}_{\text{static}} \ge 0.850) + 0.50(0.0) + 0.20(\mathcal{R}_{\text{forensic}} \ge 0.500) \ge 0.255 + 0.100 = \mathbf{0.355} \ge 0.35$,
+elevating every recovered URL strictly above $\tau_{\text{benign}} = 0.35$ to receive a \textsc{Suspicious} verdict.
+
+\subsection{Adversarial Cloaking and Matched Cloud Controls}
+\label{subsec:cloaking}
+On the 250 cloaked phishing challenge set, static classifiers collapsed to 4.8\% recall (12/250) due to lexical deception (Fig.~\ref{fig:empirical_eval}c). Cascading architectures with an upfront static gate ($\tau = 0.30$) allowed 95.2\% (238/250) of cloaked attacks to bypass dynamic analysis entirely, achieving only 4.8\% recall. In contrast, SentinelNet's dual-channel execution observed runtime form rendering, capturing 98.8\% (247/250). In a threshold sweep of upfront static gates from $\tau = 0.10$ to $0.60$, cloaked recall remained suppressed between 2.0\% and 8.4\% (with $\tau=0.30$ yielding 4.8\% recall and 6.1~s latency; full sweep in supplementary material).
+
+On 250 matched benign cloud controls (Vercel, Firebase, Google Forms, Typeform, Webflow), SentinelNet correctly identified 245 as BENIGN (98.0\% TNR, 2.0\% FPR). Cross-origin forms submitting strictly to a curated Identity Provider (IdP) Allowlist of 28 enterprise domains (e.g., \texttt{login.microsoftonline.com}, \texttt{accounts.google.com}, \texttt{okta.com}) evaluate as verified SSO ($N_{\text{ext\_forms}} = 0$). Five benign cloud portals used unlisted regional auth gateways, producing the 5 cloud false positives.
+
+% Figure 3 declared here so LaTeX places it at bottom of Page 5
+
+
+\subsection{Workload Routing and Ablation Analysis}
+\label{subsec:ablation_routing}
+As detailed in Table~\ref{tab:routing_and_errors} (Part~A), the Benign Fast Path processed 49.30\% of mixed traffic (1,972 URLs: 1,964 TN, 8 FN), Escalation processed 50.10\% (2,004 URLs: 1,968 TP, 14 FP, 14 TN, 8 FN), and 24 URLs (0.60\%) timed out to the quarantine fallback. Systematic ablation (Table~\ref{tab:benchmark}) demonstrates that removing dynamic sandboxing drops cloaked recall to 4.8\% (12/250). Removing the Forensic Engine ($w_f = 0$) drops holdout recall from 99.20\% to 90.05\% (1,801/2,000 TP, 199 FN) and cloaked recall to 87.2\% (218/250), because dormant targets lose the forensic +0.10 boost required to cross $\tau_{\text{benign}} = 0.35$. Standalone dynamic sandboxing achieves 89.2\% cloaked recall (223/250), as 218 external dropzone targets trigger $N_{\text{pwd}}>0 \land N_{\text{ext\_forms}}>0$, while 27 same-origin targets without external calls remain below threshold.
+
+\subsection{Explainability, Latency, and Case Study}
+\label{subsec:explain_latency}
+Tree-SHAP attribution (Fig.~\ref{fig:xai_and_resources}a) confirms Domain Shannon Entropy (0.082), URL Length (0.071), Subdomain Depth (0.063), and Credential Tokens (0.058) account for 58.1\% of static feature importance. Concurrently, external form actions (+0.45) and password inputs (+0.40) represent the dominant dynamic penalties, reconciled through bidirectional consensus.
+
+\begin{table}[t]
+\caption{Latency and Resource Breakdown Across 5 Grouped Pipeline Stages}
+\label{tab:latency}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabularx}{\linewidth}{@{}X r r r@{}}
+\toprule
+\textbf{Grouped Pipeline Stage} & \textbf{Forensic} & \textbf{Fast Path} & \textbf{Resource Delta} \\
+\midrule
+Layer 1--2A: Static ML & 0.03 s & 0.03 s & Identical (0.0\%) \\
+Layer 2B: Docker Sandbox & 2.60 s & 2.60 s & Unconditional (0.0\%) \\
+Layer 3: Decision Triage & 0.15 s & 0.15 s & Bounded triage (0.0\%) \\
+Layer 4: Forensic Engine & 8.50 s & 0.00 s & -100\% bypassed \\
+Layer 5--7: Fusion \& XAI & 0.92 s & 0.19 s & -79.3\% compute \\
+\midrule
+\textbf{Total Mean Wall-Clock} & \textbf{12.20 s} & \textbf{2.97 s} & \textbf{-75.6\% Latency} \\
+\textbf{Compute Utilization} & \textbf{100.0\%} & \textbf{21.6\%} & \textbf{-78.4\% CPU / -74.6\% RAM} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+As shown in Table~\ref{tab:latency} and Fig.~\ref{fig:xai_and_resources}b, the Fast Path reduces average benign investigation latency from 12.20~s to 2.97~s (75.6\% reduction) and forensic compute by 78.4\% CPU and 74.6\% RAM. Across mixed traffic (49.3\% Fast Path at 2.97~s, 50.1\% Escalated at 12.20~s, 0.6\% timeouts at 25.0~s), the weighted mean latency is 7.73~s (P50: 11.90~s, P95: 13.85~s, P99: 16.20~s; Fast Path alone: mean 2.97~s, P50: 2.92~s, P95: 3.45~s, P99: 3.80~s).
+
+In an illustrative cloaked incident (\url{hxxp://secure-banking-verification[.]internal-update[.]xyz/login[.]php}), Layer~1 confirmed zero SSRF. Layer~2 scored $\mathcal{R}_{\text{static}} = 0.884$ and intercepted 1 password field and 1 external form POST to \url{https://exfil-gateway.temp-dropzone.net/collect.php}, evaluating $\mathcal{R}_{\text{dynamic}} = 0.40(1) + 0.45(1) = 0.850$ via \eqref{eq:dynamic}. Layer~3 escalated the sample. Layer~4B extracted 1 verified network IOC ($N_{\text{IOCs}} = 1 \implies \mathcal{R}_{\text{forensic}} = 0.450$). Fused scoring evaluated $\mathcal{R}_{\text{fused}} = 0.30(0.884) + 0.50(0.850) + 0.20(0.450) = 0.7802 \approx 0.780 \ge 0.70$, classifying the link as \textsc{Malicious} with base certainty $\mathcal{C} = 0.633$ via \eqref{eq:confidence}, elevated to 0.95 by active exfiltration override \eqref{eq:verdict}.
+
+\subsection{Residual Error Distribution}
+\label{subsec:residual_errors}
+Table~\ref{tab:routing_and_errors} (Part~B) categorizes all 30 residual errors. False positives (14) stemmed from cross-domain OAuth redirects (9) and high-entropy academic portals (5). False negatives (16) comprised dormant phishing routed to Fast Path (8), anti-analysis JavaScript timing delays $>25$~s (5), and evasive same-origin cloud phishing (3: $N_{\text{pwd}}=1, N_{\text{ext\_forms}}=0, \mathcal{R}_{\text{static}}=0.08 \implies \mathcal{R}_{\text{fused}}=0.224 < 0.35$).
+
+\balance
+\section{Discussion and Limitations}
+\label{sec:discussion}
+SentinelNet demonstrates that unconditional dynamic observation is required to counter cloaking, while post-decision triage achieves practical line-rate throughput. In enterprise environments with 5\% malicious prevalence, SentinelNet's 99.20\% recall and 0.70\% holdout FPR yield an operational Positive Predictive Value (PPV) of 88.2\%, minimizing SOC alert fatigue. We identify six operational limitations: (1) client-side anti-analysis delays exceeding 25~s timeouts; (2) interactive CAPTCHA puzzle boundaries; (3) virtualization container spin-up overhead ($\approx 1.5$~s); (4) temporal distribution drift across live phishing feeds; (5) domain overlap in multi-tenant environments; and (6) static research IP fingerprinting by advanced adversaries.
+
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+SentinelNet resolves the fundamental tradeoff between dynamic detection efficacy and enterprise throughput by combining dual-channel observation with post-decision FSM triage. On 20,000 URLs, SentinelNet delivers 99.25\% accuracy, 99.30\% precision, 99.20\% recall, and 98.8\% cloaked attack detection while reducing benign investigation latency by 75.6\% (2.97~s). Future work will explore lightweight Firecracker micro-VMs \cite{agache2020firecracker} and automated honeypot deployment.
+
+\section*{Declarations}
+\textbf{Data \& Code Availability:} Benchmark corpora and Docker evaluation scripts: \url{https://anonymous.4open.science/r/sentinelnet-investigation/}. \textbf{Ethical Considerations:} Sandbox testing ran in isolated containers with egress ports 80, 443, 53.
+
+\begin{thebibliography}{24}
+\providecommand{\url}[1]{#1}
+\csname url@samestyle\endcsname
+\providecommand{\newblock}{\relax}
+\providecommand{\bibinfo}[2]{#2}
+\providecommand{\BIBentrySTDinterwordspacing}{\spaceskip=0pt\relax}
+\providecommand{\BIBentryALTinterwordstretchfactor}{4}
+\providecommand{\BIBentryALTinterwordspacing}{\spaceskip=\fontdimen2\font plus
+\BIBentryALTinterwordstretchfactor\fontdimen3\font minus \fontdimen4\font\relax}
+\providecommand{\BIBforeignlanguage}[2]{{%
+\expandafter\ifx\csname l@#1\endcsname\relax
+\typeout{** WARNING: IEEEtran.cls: No hyphenation pattern has been}%
+\typeout{** loaded for the language `#1'. Using the pattern for}%
+\typeout{** the default language instead.}%
+\else
+\language=\csname l@#1\endcsname
+\fi
+#2}}
+\providecommand{\BIBdecl}{\relax}
+\BIBdecl
+
+\bibitem{verizon2024dbir} Verizon, ``2024 Data Breach Investigations Report (DBIR),'' Verizon Enterprise Solutions, Tech. Rep., 2024. [Online]. Available: https://www.verizon.com/business/resources/reports/dbir/
+\bibitem{apwg2024trends} Anti-Phishing Working Group (APWG), ``Phishing Activity Trends Report, 2nd Quarter 2024,'' APWG, Tech. Rep., 2024. [Online]. Available: https://apwg.org/trendsreports/
+\bibitem{zhang2021crawlphish} P.~Zhang \textit{et al.}, ``CrawlPhish: Large-scale analysis of client-side cloaking techniques in phishing,'' in \emph{Proc. IEEE S\&P}, 2021, pp. 1109--1124.
+\bibitem{oest2020sunrise} A.~Oest \textit{et al.}, ``Sunrise to sunset: Analyzing the end-to-end life cycle and effectiveness of phishing attacks at scale,'' in \emph{Proc. USENIX Security}, 2020, pp. 1827--1844.
+\bibitem{ma2009beyond} J.~Ma \textit{et al.}, ``Beyond blacklists: Learning to detect malicious web sites from suspicious URLs,'' in \emph{Proc. ACM SIGKDD}, 2009, pp. 1245--1254.
+\bibitem{sahoo2017malicious} D.~Sahoo \textit{et al.}, ``Malicious URL detection using machine learning: A survey,'' \emph{arXiv preprint arXiv:1701.07179}, 2017.
+\bibitem{prasad2024phiusiil} A.~Prasad and S.~Chandra, ``PhiUSIIL: A diverse security profile empowered phishing URL detection framework based on similarity index and incremental learning,'' \emph{Computers \& Security}, vol. 138, Art. no. 103545, 2024.
+\bibitem{alrawi2024sok} O.~Alrawi \textit{et al.}, ``SoK: An essential guide for using malware sandboxes in security applications,'' \emph{arXiv preprint arXiv:2403.16304}, 2024.
+\bibitem{canali2011prophiler} D.~Canali \textit{et al.}, ``Prophiler: A fast filter for the large-scale detection of malicious web pages,'' in \emph{Proc. WWW}, 2011, pp. 197--206.
+\bibitem{provos2008all} N.~Provos \textit{et al.}, ``All your iFRAMEs point to us,'' in \emph{Proc. USENIX Security}, 2008, pp. 1--15.
+\bibitem{joshi2019using} A.~Joshi \textit{et al.}, ``Using lexical features for malicious URL detection -- A machine learning approach,'' \emph{arXiv preprint arXiv:1910.06277}, 2019.
+\bibitem{lin2021phishpedia} Y.~Lin \textit{et al.}, ``Phishpedia: A hybrid deep learning based approach to visually identify phishing webpages,'' in \emph{Proc. USENIX Security}, 2021, pp. 3793--3810.
+\bibitem{li2024knowphish} Y.~Li \textit{et al.}, ``KnowPhish: Large language models meet multimodal knowledge graphs for enhancing reference-based phishing detection,'' in \emph{Proc. USENIX Security}, 2024, pp. 1421--1438.
+\bibitem{urlscan2024} urlscan.io, ``A sandbox for the web: Automated URL analysis and threat intelligence,'' urlscan GmbH, 2024. [Online]. Available: https://urlscan.io
+\bibitem{breiman2001random} L.~Breiman, ``Random forests,'' \emph{Machine Learning}, vol. 45, no. 1, pp. 5--32, 2001.
+\bibitem{le2018urlnet} H.~Le \textit{et al.}, ``URLNet: Learning a URL representation with deep learning for malicious URL detection,'' \emph{arXiv preprint arXiv:1802.03162}, 2018.
+\bibitem{ribeiro2016why} M.~T.~Ribeiro \textit{et al.}, ``'Why should I trust you?': Explaining the predictions of any classifier,'' in \emph{Proc. ACM SIGKDD}, 2016, pp. 1135--1144.
+\bibitem{lundberg2017unified} S.~M.~Lundberg and S.-I.~Lee, ``A unified approach to interpreting model predictions,'' in \emph{Proc. NeurIPS}, vol. 30, 2017, pp. 4765--4774.
+\bibitem{lundberg2020local} S.~M.~Lundberg \textit{et al.}, ``From local explanations to global understanding with explainable AI for trees,'' \emph{Nature Machine Intelligence}, vol. 2, no. 1, pp. 56--67, 2020.
+\bibitem{alsakarnah2026hybridizing} R.~Alsakarnah, M.~Zazou, and A.~Ghababsheh, ``Hybridizing explainable AI (XAI) for intelligent feature extraction in phishing website detection,'' \emph{Electronics}, vol. 15, no. 2, Art. no. 350, 2026.
+\bibitem{hargreaves2012automated} C.~Hargreaves and J.~Patterson, ``An automated timeline reconstruction approach for digital forensics investigations,'' \emph{Digital Investigation}, vol. 9, pp. S69--S79, 2012.
+\bibitem{raza2024forensic} A.~Raza \textit{et al.}, ``Forensic analysis of web browsers lifecycle: A case study,'' \emph{J. Inf. Secur. Appl.}, vol. 85, Art. no. 103839, 2024.
+\bibitem{michelet2024chatgpt} G.~Michelet and F.~Breitinger, ``ChatGPT, Llama, can you write my report? An experiment on assisted digital forensics reports written using (Local) Large Language Models,'' \emph{Forensic Sci. Int. Digit. Investig.}, vol. 48, Suppl., Art. no. 301683, 2024.
+\bibitem{agache2020firecracker} A.~Agache \textit{et al.}, ``Firecracker: Lightweight virtualization for serverless applications,'' in \emph{Proc. USENIX NSDI}, 2020, pp. 419--434.
+\end{thebibliography}
+
+\end{document}

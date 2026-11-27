@@ -1,0 +1,56 @@
+[
+  {
+    "id": "req-1",
+    "timestamp": "2026-09-18T07:09:29.384901+00:00",
+    "url": "https://www.wikipedia.org/",
+    "method": "GET",
+    "resource_type": "document",
+    "domain": "www.wikipedia.org",
+    "is_external": false
+  },
+  {
+    "id": "req-2",
+    "timestamp": "2026-09-18T07:09:29.670169+00:00",
+    "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikipedia-logo-v2.png",
+    "method": "GET",
+    "resource_type": "image",
+    "domain": "www.wikipedia.org",
+    "is_external": false
+  },
+  {
+    "id": "req-3",
+    "timestamp": "2026-09-18T07:09:29.711903+00:00",
+    "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/js/index-7ecb9c7f8e.js",
+    "method": "GET",
+    "resource_type": "script",
+    "domain": "www.wikipedia.org",
+    "is_external": false
+  },
+  {
+    "id": "req-4",
+    "timestamp": "2026-09-18T07:09:29.712193+00:00",
+    "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/js/gt-ie9-507b16b6be.js",
+    "method": "GET",
+    "resource_type": "script",
+    "domain": "www.wikipedia.org",
+    "is_external": false
+  },
+  {
+    "id": "req-5",
+    "timestamp": "2026-09-18T07:09:30.169327+00:00",
+    "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/img/sprite-e49fbf32.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "domain": "www.wikipedia.org",
+    "is_external": false
+  },
+  {
+    "id": "req-6",
+    "timestamp": "2026-09-18T07:09:30.188806+00:00",
+    "url": "https://www.wikipedia.org/static/favicon/wikipedia.ico",
+    "method": "GET",
+    "resource_type": "other",
+    "domain": "www.wikipedia.org",
+    "is_external": false
+  }
+]

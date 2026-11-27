@@ -1,0 +1,20 @@
+[
+  {
+    "id": "req-1",
+    "timestamp": "2026-09-19T06:56:40.321777+00:00",
+    "url": "https://httpbin.org/redirect/5",
+    "method": "GET",
+    "resource_type": "document",
+    "domain": "httpbin.org",
+    "is_external": false
+  },
+  {
+    "id": "req-2",
+    "timestamp": "2026-09-19T06:56:41.310377+00:00",
+    "url": "https://httpbin.org/relative-redirect/4",
+    "method": "GET",
+    "resource_type": "document",
+    "domain": "httpbin.org",
+    "is_external": false
+  }
+]

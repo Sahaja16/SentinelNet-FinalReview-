@@ -1,0 +1,74 @@
+[
+  {
+    "id": "req-1",
+    "timestamp": "2026-09-17T17:27:17.368765+00:00",
+    "url": "https://www.amazon.com/",
+    "method": "GET",
+    "resource_type": "document",
+    "domain": "www.amazon.com",
+    "is_external": false
+  },
+  {
+    "id": "req-2",
+    "timestamp": "2026-09-17T17:27:17.442323+00:00",
+    "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/challenge.js",
+    "method": "GET",
+    "resource_type": "script",
+    "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com",
+    "is_external": true
+  },
+  {
+    "id": "req-3",
+    "timestamp": "2026-09-17T17:27:17.924023+00:00",
+    "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/inputs?client=browser",
+    "method": "GET",
+    "resource_type": "fetch",
+    "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com",
+    "is_external": true
+  },
+  {
+    "id": "req-4",
+    "timestamp": "2026-09-17T17:27:18.117141+00:00",
+    "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/report",
+    "method": "POST",
+    "resource_type": "fetch",
+    "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com",
+    "is_external": true
+  },
+  {
+    "id": "req-5",
+    "timestamp": "2026-09-17T17:27:18.377228+00:00",
+    "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/inputs?client=browser",
+    "method": "GET",
+    "resource_type": "fetch",
+    "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com",
+    "is_external": true
+  },
+  {
+    "id": "req-6",
+    "timestamp": "2026-09-17T17:27:18.413871+00:00",
+    "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/report",
+    "method": "POST",
+    "resource_type": "fetch",
+    "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com",
+    "is_external": true
+  },
+  {
+    "id": "req-7",
+    "timestamp": "2026-09-17T17:27:19.693178+00:00",
+    "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/inputs?client=browser",
+    "method": "GET",
+    "resource_type": "fetch",
+    "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com",
+    "is_external": true
+  },
+  {
+    "id": "req-8",
+    "timestamp": "2026-09-17T17:27:19.735319+00:00",
+    "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/report",
+    "method": "POST",
+    "resource_type": "fetch",
+    "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com",
+    "is_external": true
+  }
+]

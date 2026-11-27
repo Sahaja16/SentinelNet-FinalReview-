@@ -1,0 +1,70 @@
+{
+  "submitted_url": "https://www.wikipedia.org/",
+  "final_url": "https://www.wikipedia.org/",
+  "page_title": "Wikipedia",
+  "duration_seconds": 5.21,
+  "redirect_count": 0,
+  "redirect_chain": [
+    "https://www.wikipedia.org/"
+  ],
+  "network_request_count": 6,
+  "external_network_requests": 0,
+  "forms_detected": 1,
+  "external_forms": 0,
+  "password_fields": 0,
+  "payment_fields": 0,
+  "scripts_detected": 4,
+  "external_domains": [],
+  "screenshot_saved": true,
+  "html_saved": true,
+  "forms_detail": [
+    {
+      "form_index": 1,
+      "action": "//www.wikipedia.org/search-redirect.php",
+      "method": "GET",
+      "is_external": false,
+      "has_password": false,
+      "has_payment": false,
+      "fields": [
+        "hidden",
+        "search",
+        "hidden"
+      ]
+    }
+  ],
+  "scripts_detail": [
+    {
+      "src": "",
+      "is_inline": true,
+      "domain": ""
+    },
+    {
+      "src": "",
+      "is_inline": true,
+      "domain": ""
+    },
+    {
+      "src": "portal/wikipedia.org/assets/js/index-7ecb9c7f8e.js",
+      "is_inline": false,
+      "domain": ""
+    },
+    {
+      "src": "portal/wikipedia.org/assets/js/gt-ie9-507b16b6be.js",
+      "is_inline": false,
+      "domain": ""
+    }
+  ],
+  "behavioral_actions": [
+    "Launched isolated sandbox session with authentic browser fingerprinting",
+    "Successfully reached landing URL: https://www.wikipedia.org/",
+    "Captured full visual rendering screenshot (92 KB)",
+    "Intercepted 5 runtime session cookies",
+    "Analyzed 1 interactive forms and 4 script tags"
+  ],
+  "cookies_count": 5,
+  "security_headers": {
+    "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+    "server": "ATS/9.2.15"
+  },
+  "error": null
+}

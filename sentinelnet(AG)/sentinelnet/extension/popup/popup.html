@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SentinelNet Protection</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <span class="shield-icon">🛡️</span>
+        <span class="brand-title">SENTINEL<span class="accent">NET</span></span>
+      </div>
+      <span id="conn-badge" class="conn-badge online">SOC ONLINE</span>
+    </header>
+
+    <!-- Main Card -->
+    <div class="card">
+      <div class="field-group">
+        <label class="label">ACTIVE TARGET</label>
+        <div id="target-url" class="url-display" title="Current tab URL">Detecting active page...</div>
+      </div>
+
+      <div class="metrics-row">
+        <div class="metric-box">
+          <span class="metric-label">SCAN ID</span>
+          <span id="scan-id" class="metric-val">--</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-label">PIPELINE STATUS</span>
+          <span id="scan-status" class="metric-val status-idle">IDLE</span>
+        </div>
+      </div>
+
+      <!-- Threat Alert Banner -->
+      <div id="threat-banner" class="threat-banner hidden">
+        <div class="threat-icon">⚠️</div>
+        <div class="threat-content">
+          <div id="threat-title" class="threat-title">THREAT DETECTED</div>
+          <div id="threat-desc" class="threat-desc">This website exhibits deceptive characteristics.</div>
+        </div>
+      </div>
+
+      <div class="verdict-row">
+        <span class="label">VERDICT:</span>
+        <span id="verdict-tag" class="verdict-tag tag-none">UNSCANNED</span>
+      </div>
+
+      <div class="progress-bar-container">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+    </div>
+
+    <!-- Actions -->
+    <div class="actions">
+      <button id="btn-scan" class="btn btn-secondary">🔍 Rescan Current Tab</button>
+      <button id="btn-view" class="btn btn-primary" disabled>📊 View SOC Analysis</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span>Risk-Adaptive Hybrid Threat Detection</span>
+      <a href="http://localhost:5173/dashboard" target="_blank" class="footer-link">Dashboard</a>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

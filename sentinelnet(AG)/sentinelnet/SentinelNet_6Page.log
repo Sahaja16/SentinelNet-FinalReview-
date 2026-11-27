@@ -1,0 +1,581 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.7.8)  21 OCT 2026 11:34
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./SentinelNet_6Page.tex
+(SentinelNet_6Page.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/ieeetran\IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+\@IEEEtrantmpdimenA=\dimen140
+\@IEEEtrantmpdimenB=\dimen141
+\@IEEEtrantmpdimenC=\dimen142
+\@IEEEtrantmpcountA=\count187
+\@IEEEtrantmpcountB=\count188
+\@IEEEtrantmpcountC=\count189
+\@IEEEtrantmptoksA=\toks17
+LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 5
+03.
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/psnfss\ot1ptm.fd
+File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
+)
+-- Using 8.5in x 11in (letter) paper.
+-- Using PDF output.
+\@IEEEnormalsizeunitybaselineskip=\dimen143
+-- This is a 10 point document.
+\CLASSINFOnormalsizebaselineskip=\dimen144
+\CLASSINFOnormalsizeunitybaselineskip=\dimen145
+\IEEEnormaljot=\dimen146
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <5> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <5> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <7> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <8> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <9> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <9> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <10> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <11> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <11> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <12> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <12> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <17> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <17> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <20> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <20> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <24> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <24> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+\IEEEquantizedlength=\dimen147
+\IEEEquantizedlengthdiff=\dimen148
+\IEEEquantizedtextheightdiff=\dimen149
+\IEEEilabelindentA=\dimen150
+\IEEEilabelindentB=\dimen151
+\IEEEilabelindent=\dimen152
+\IEEEelabelindent=\dimen153
+\IEEEdlabelindent=\dimen154
+\IEEElabelindent=\dimen155
+\IEEEiednormlabelsep=\dimen156
+\IEEEiedmathlabelsep=\dimen157
+\IEEEiedtopsep=\skip48
+\c@section=\count190
+\c@subsection=\count191
+\c@subsubsection=\count192
+\c@paragraph=\count193
+\c@IEEEsubequation=\count194
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\c@figure=\count195
+\c@table=\count196
+\@IEEEeqnnumcols=\count197
+\@IEEEeqncolcnt=\count198
+\@IEEEsubeqnnumrollback=\count199
+\@IEEEquantizeheightA=\dimen158
+\@IEEEquantizeheightB=\dimen159
+\@IEEEquantizeheightC=\dimen160
+\@IEEEquantizeprevdepth=\dimen161
+\@IEEEquantizemultiple=\count266
+\@IEEEquantizeboxA=\box51
+\@IEEEtmpitemindent=\dimen162
+\IEEEPARstartletwidth=\dimen163
+\c@IEEEbiography=\count267
+\@IEEEtranrubishbin=\box52
+) (C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2023/05/13 v2.17o AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/amsmath\amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks18
+\ex@=\dimen164
+))
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen165
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count268
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count269
+\leftroot@=\count270
+LaTeX Info: Redefining \overline on input line 399.
+LaTeX Info: Redefining \colon on input line 410.
+\classnum@=\count271
+\DOTSCASE@=\count272
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 722.
+LaTeX Info: Redefining \Big on input line 723.
+LaTeX Info: Redefining \bigg on input line 724.
+LaTeX Info: Redefining \Bigg on input line 725.
+\big@size=\dimen166
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count273
+LaTeX Info: Redefining \bmod on input line 905.
+LaTeX Info: Redefining \pmod on input line 910.
+LaTeX Info: Redefining \smash on input line 940.
+LaTeX Info: Redefining \relbar on input line 970.
+LaTeX Info: Redefining \Relbar on input line 971.
+\c@MaxMatrixCols=\count274
+\dotsspace@=\muskip16
+\c@parentequation=\count275
+\dspbrk@lvl=\count276
+\tag@help=\toks19
+\row@=\count277
+\column@=\count278
+\maxfields@=\count279
+\andhelp@=\toks20
+\eqnshift@=\dimen167
+\alignsep@=\dimen168
+\tagshift@=\dimen169
+\tagwidth@=\dimen170
+\totwidth@=\dimen171
+\lineht@=\dimen172
+\@envbody=\toks21
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks22
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/algorithms\algorithmic.s
+ty
+Package: algorithmic 2009/08/24 v0.1 Document Style `algorithmic'
+ (C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/base\ifthen.sty
+Package: ifthen 2022/04/13 v1.1d Standard LaTeX ifthen package (DPC)
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks23
+)
+\c@ALC@unique=\count280
+\c@ALC@line=\count281
+\c@ALC@rem=\count282
+\c@ALC@depth=\count283
+\ALC@tlm=\skip54
+\algorithmicindent=\skip55
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/algorithms\algorithm.sty
+Package: algorithm 2009/08/24 v0.1 Document Style `algorithm' - floating enviro
+nment
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count284
+\float@exts=\toks24
+\float@box=\box55
+\@float@everytoks=\toks25
+\@floatcapt=\box56
+)
+\@float@every@algorithm=\toks26
+\c@algorithm=\count285
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/tools\array.sty
+Package: array 2023/10/16 v2.5g Tabular extension package (FMi)
+\col@sep=\dimen173
+\ar@mcellbox=\box57
+\extrarowheight=\dimen174
+\NC@list=\toks27
+\extratabsurround=\skip56
+\backup@length=\skip57
+\ar@cellbox=\box58
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/base\textcomp.sty
+Package: textcomp 2020/02/02 v2.0n Standard LaTeX package
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/sttools\stfloats.sty
+Package: stfloats 2025/06/18 v3.4 Improve float mechanism and baselineskip sett
+ings
+\@dblbotnum=\count286
+\c@dblbotnumber=\count287
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/url\url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+) (xurl.sty
+Package: xurl 2022/01/09 v 0.10 modify URL breaks
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/tools\verbatim.sty
+Package: verbatim 2023-11-06 v1.5v LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks28
+\verbatim@line=\toks29
+\verbatim@in@stream=\read2
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/graphics\graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/graphics\graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/graphics\trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/graphics-cfg\graphics.cf
+g
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen175
+\Gin@req@width=\dimen176
+) (C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/cite\cite.sty
+LaTeX Info: Redefining \cite on input line 302.
+LaTeX Info: Redefining \nocite on input line 332.
+Package: cite 2015/02/27  v 5.5
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen177
+\lightrulewidth=\dimen178
+\cmidrulewidth=\dimen179
+\belowrulesep=\dimen180
+\belowbottomsep=\dimen181
+\aboverulesep=\dimen182
+\abovetopsep=\dimen183
+\cmidrulesep=\dimen184
+\cmidrulekern=\dimen185
+\defaultaddspace=\dimen186
+\@cmidla=\count288
+\@cmidlb=\count289
+\@aboverulesep=\dimen187
+\@belowrulesep=\dimen188
+\@thisruleclass=\count290
+\@lastruleclass=\count291
+\@thisrulewidth=\dimen189
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/tools\tabularx.sty
+Package: tabularx 2023/07/08 v2.11c `tabularx' package (DPC)
+\TX@col@width=\dimen190
+\TX@old@table=\dimen191
+\TX@old@col=\dimen192
+\TX@target=\dimen193
+\TX@delta=\dimen194
+\TX@cols=\count292
+\TX@ftn=\toks30
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/microtype\microtype.sty
+Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
+
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count293
+)
+\MT@toks=\toks31
+\MT@tempbox=\box59
+\MT@count=\count294
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1084.
+LaTeX Info: Redefining \leftprotrusion on input line 1085.
+\MT@prot@toks=\toks32
+LaTeX Info: Redefining \rightprotrusion on input line 1104.
+LaTeX Info: Redefining \textls on input line 1449.
+\MT@outer@kern=\dimen195
+LaTeX Info: Redefining \microtypecontext on input line 2053.
+LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
+\MT@listname@count=\count295
+
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/microtype\microtype-pdft
+ex.def
+File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
+
+LaTeX Info: Redefining \lsstyle on input line 944.
+LaTeX Info: Redefining \lslig on input line 944.
+\MT@outer@space=\skip58
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/microtype\microtype.cfg
+File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
+)
+LaTeX Info: Redefining \microtypesetup on input line 3065.
+) (C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/preprint\balance.sty
+Package: balance 1999/02/23 4.3 (PWD)
+\oldvsize=\dimen196
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/l3backend\l3backend-pdft
+ex.def
+File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count296
+\l__pdf_internal_box=\box60
+) (SentinelNet_6Page.aux)
+\openout1 = `SentinelNet_6Page.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+
+-- Lines per column: 58 (exact).
+
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/context/base/mkii\supp-pdf.mki
+i
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count297
+\scratchdimen=\dimen197
+\scratchbox=\box61
+\nofMPsegments=\count298
+\nofMParguments=\count299
+\everyMPshowfont=\toks33
+\MPscratchCnt=\count300
+\MPscratchDim=\dimen198
+\MPnumerator=\count301
+\makeMPintoPDFobject=\count302
+\everyMPtoPDFconversion=\toks34
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/epstopdf-pkg\epstopdf-ba
+se.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/00miktex\epstopdf-sys.cf
+g
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+LaTeX Info: Redefining \microtypecontext on input line 21.
+Package microtype Info: Applying patch `item' on input line 21.
+Package microtype Info: Applying patch `toc' on input line 21.
+Package microtype Info: Applying patch `eqnum' on input line 21.
+Package microtype Info: Applying patch `footnote' on input line 21.
+Package microtype Info: Applying patch `verbatim' on input line 21.
+LaTeX Info: Redefining \microtypesetup on input line 21.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+Package microtype Info: Patching command `\showhyphens'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of interword spacing.
+Package microtype Info: No adjustment of character kerning.
+ (C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/microtype\mt-ptm.cfg
+File: mt-ptm.cfg 2006/04/20 v1.7 microtype config. file: Times (RS)
+)
+<figures/fig0_architecture.pdf, id=1, 522.33676pt x 317.98799pt>
+File: figures/fig0_architecture.pdf Graphic file (type pdf)
+<use figures/fig0_architecture.pdf>
+Package pdftex.def Info: figures/fig0_architecture.pdf  used on input line 42.
+(pdftex.def)             Requested size: 258.0pt x 157.0673pt.
+ (C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/microtype\mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msa on input line 48.
+
+
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/microtype\mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 48.
+
+
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/microtype\mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+)
+[1{C:/Users/Nitya/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/Ni
+tya/OneDrive/Documents/Downloads/fonts/enc/dvips/base/8r.enc}
+
+
+] [2 <./figures/fig0_architecture.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 179--180
+[] []\OT1/ptm/b/n/9 (+20) if $[]\OT1/cmr/m/n/9 ([][]) \OMS/cmsy/m/n/9 _
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 179--180
+[]\OT1/cmr/m/n/9 ([][])$ \OT1/ptm/b/n/9 (+20) then re-turn
+ []
+
+
+Underfull \hbox (badness 4543) in paragraph at lines 182--183
+[] []\OT1/ptm/b/n/9 (+20) if $\OT1/cmr/m/n/9 (\OMS/cmsy/m/n/9 R[] ^^T \OT1/cmr/
+m/n/9 0\OML/cmm/m/it/9 :\OT1/cmr/m/n/9 35) \OMS/cmsy/m/n/9 ^ \OT1/cmr/m/n/9 (\O
+MS/cmsy/m/n/9 R[] ^^T \OT1/cmr/m/n/9 0\OML/cmm/m/it/9 :\OT1/cmr/m/n/9 20)$ \OT1
+/ptm/b/n/9 (+20) then re-turn
+ []
+
+LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 1
+89.
+(C:\Users\Nitya\OneDrive\Documents\Downloads\tex/latex/psnfss\ot1pcr.fd
+File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
+)
+Underfull \hbox (badness 1902) in paragraph at lines 189--190
+\OT1/pcr/m/n/10 TIMELINE\OT1/ptm/m/n/10 (+20) , \OT1/pcr/m/n/10 INSPECT_FORMS\O
+T1/ptm/m/n/10 (+20) ) for am-bigu-ous sam-ples.
+ []
+
+<figures/fig1_roc_pr_curves.pdf, id=219, 817.12779pt x 318.5068pt>
+File: figures/fig1_roc_pr_curves.pdf Graphic file (type pdf)
+<use figures/fig1_roc_pr_curves.pdf>
+Package pdftex.def Info: figures/fig1_roc_pr_curves.pdf  used on input line 200
+.
+(pdftex.def)             Requested size: 170.28094pt x 66.37323pt.
+<figures/fig5_confusion_matrix.pdf, id=220, 424.38754pt x 362.19955pt>
+File: figures/fig5_confusion_matrix.pdf Graphic file (type pdf)
+<use figures/fig5_confusion_matrix.pdf>
+Package pdftex.def Info: figures/fig5_confusion_matrix.pdf  used on input line 
+205.
+(pdftex.def)             Requested size: 123.84283pt x 105.69286pt.
+<figures/fig2_adversarial_cloaking.pdf, id=221, 621.57028pt x 334.09004pt>
+File: figures/fig2_adversarial_cloaking.pdf Graphic file (type pdf)
+<use figures/fig2_adversarial_cloaking.pdf>
+Package pdftex.def Info: figures/fig2_adversarial_cloaking.pdf  used on input l
+ine 210.
+(pdftex.def)             Requested size: 170.28094pt x 91.52074pt.
+
+Underfull \vbox (badness 1286) has occurred while \output is active []
+
+ [3]
+<figures/fig4_xai_shap_and_dynamic.pdf, id=231, 816.85112pt x 332.51666pt>
+File: figures/fig4_xai_shap_and_dynamic.pdf Graphic file (type pdf)
+<use figures/fig4_xai_shap_and_dynamic.pdf>
+Package pdftex.def Info: figures/fig4_xai_shap_and_dynamic.pdf  used on input l
+ine 278.
+(pdftex.def)             Requested size: 206.39685pt x 84.01686pt.
+<figures/fig3_latency_compute_breakdown.pdf, id=232, 816.69116pt x 318.06267pt>
+
+File: figures/fig3_latency_compute_breakdown.pdf Graphic file (type pdf)
+<use figures/fig3_latency_compute_breakdown.pdf>
+Package pdftex.def Info: figures/fig3_latency_compute_breakdown.pdf  used on in
+put line 283.
+(pdftex.def)             Requested size: 206.39685pt x 80.37933pt.
+
+[4 <./figures/fig1_roc_pr_curves.pdf> <./figures/fig5_confusion_matrix.pdf> <./
+figures/fig2_adversarial_cloaking.pdf>]
+Underfull \hbox (badness 2401) in paragraph at lines 310--311
+\OT1/ptm/m/n/10 (+20) rectly iden-ti-fied 245 as BE-NIGN (98.0% TNR, 2.0%
+ []
+
+
+Underfull \hbox (badness 3039) in paragraph at lines 310--311
+\OT1/ptm/m/n/10 (+20) FPR). Cross-origin forms sub-mit-ting strictly to a cu-
+ []
+
+
+Underfull \hbox (badness 5985) in paragraph at lines 310--311
+\OT1/ptm/m/n/10 (+20) rated Iden-tity Provider (IdP) Al-lowlist of 28 en-ter-
+ []
+
+
+Underfull \hbox (badness 3792) in paragraph at lines 310--311
+\OT1/ptm/m/n/10 (+20) prise do-mains (e.g., \OT1/pcr/m/n/10 login.microsoftonli
+ne.com\OT1/ptm/m/n/10 (+20) ,
+ []
+
+[5 <./figures/fig4_xai_shap_and_dynamic.pdf> <./figures/fig3_latency_compute_br
+eakdown.pdf>] [6] (SentinelNet_6Page.aux)
+ ***********
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 7205 strings out of 474486
+ 116846 string characters out of 5744225
+ 1967542 words of memory out of 5000000
+ 29009 multiletter control sequences out of 15000+600000
+ 621668 words of font info for 361 fonts, out of 8000000 for 9000
+ 1145 hyphenation exceptions out of 8191
+ 57i,16n,65p,1454b,544s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/Nitya/OneDrive/Documents/Downloads/fonts/type1/public/amsfonts/cm/c
+mbx10.pfb><C:/Users/Nitya/OneDrive/Documents/Downloads/fonts/type1/public/amsfo
+nts/cm/cmbx9.pfb><C:/Users/Nitya/OneDrive/Documents/Downloads/fonts/type1/publi
+c/amsfonts/cm/cmex10.pfb><C:/Users/Nitya/OneDrive/Documents/Downloads/fonts/typ
+e1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Nitya/OneDrive/Documents/Downloads/f
+onts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/Nitya/OneDrive/Documents/Down
+loads/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/Nitya/OneDrive/Documen
+ts/Downloads/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/Nitya/OneDrive/
+Documents/Downloads/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/Nitya/On
+eDrive/Documents/Downloads/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/N
+itya/OneDrive/Documents/Downloads/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/U
+sers/Nitya/OneDrive/Documents/Downloads/fonts/type1/public/amsfonts/cm/cmr7.pfb
+><C:/Users/Nitya/OneDrive/Documents/Downloads/fonts/type1/public/amsfonts/cm/cm
+r8.pfb><C:/Users/Nitya/OneDrive/Documents/Downloads/fonts/type1/public/amsfonts
+/cm/cmr9.pfb><C:/Users/Nitya/OneDrive/Documents/Downloads/fonts/type1/public/am
+sfonts/cm/cmsy10.pfb><C:/Users/Nitya/OneDrive/Documents/Downloads/fonts/type1/p
+ublic/amsfonts/cm/cmsy8.pfb><C:/Users/Nitya/OneDrive/Documents/Downloads/fonts/
+type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/Nitya/OneDrive/Documents/Downloads
+/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Users/Nitya/OneDrive/Docume
+nts/Downloads/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/Nitya/OneDrive/Docum
+ents/Downloads/fonts/type1/urw/times/utmb8a.pfb><C:/Users/Nitya/OneDrive/Docume
+nts/Downloads/fonts/type1/urw/times/utmbi8a.pfb><C:/Users/Nitya/OneDrive/Docume
+nts/Downloads/fonts/type1/urw/times/utmr8a.pfb><C:/Users/Nitya/OneDrive/Documen
+ts/Downloads/fonts/type1/urw/times/utmri8a.pfb>
+Output written on SentinelNet_6Page.pdf (6 pages, 596976 bytes).
+PDF statistics:
+ 860 PDF objects out of 1000 (max. 8388607)
+ 0 named destinations out of 1000 (max. 500000)
+ 72223 words of extra memory for PDF output out of 74296 (max. 10000000)
+

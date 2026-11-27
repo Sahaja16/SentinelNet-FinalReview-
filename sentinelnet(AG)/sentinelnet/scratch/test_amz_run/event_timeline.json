@@ -1,0 +1,92 @@
+[
+  {
+    "id": "event-1",
+    "timestamp": "2026-09-17T17:27:16.579671+00:00",
+    "event_type": "navigation_started",
+    "description": "Dynamic sandbox initiated visit to https://www.amazon.com/",
+    "severity": "info",
+    "evidence_reference": "event_timeline.json:event-1",
+    "source": "browser"
+  },
+  {
+    "id": "event-2",
+    "timestamp": "2026-09-17T17:27:17.442406+00:00",
+    "event_type": "external_request_observed",
+    "description": "External network communication to 1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com (script)",
+    "severity": "warning",
+    "evidence_reference": "event_timeline.json:event-2",
+    "source": "browser"
+  },
+  {
+    "id": "event-3",
+    "timestamp": "2026-09-17T17:27:17.924058+00:00",
+    "event_type": "external_request_observed",
+    "description": "External network communication to 1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com (fetch)",
+    "severity": "warning",
+    "evidence_reference": "event_timeline.json:event-3",
+    "source": "browser"
+  },
+  {
+    "id": "event-4",
+    "timestamp": "2026-09-17T17:27:17.930505+00:00",
+    "event_type": "dom_content_loaded",
+    "description": "Page DOM loaded successfully: ''",
+    "severity": "info",
+    "evidence_reference": "event_timeline.json:event-4",
+    "source": "browser"
+  },
+  {
+    "id": "event-5",
+    "timestamp": "2026-09-17T17:27:18.117159+00:00",
+    "event_type": "external_request_observed",
+    "description": "External network communication to 1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com (fetch)",
+    "severity": "warning",
+    "evidence_reference": "event_timeline.json:event-5",
+    "source": "browser"
+  },
+  {
+    "id": "event-6",
+    "timestamp": "2026-09-17T17:27:18.377248+00:00",
+    "event_type": "external_request_observed",
+    "description": "External network communication to 1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com (fetch)",
+    "severity": "warning",
+    "evidence_reference": "event_timeline.json:event-6",
+    "source": "browser"
+  },
+  {
+    "id": "event-7",
+    "timestamp": "2026-09-17T17:27:18.413891+00:00",
+    "event_type": "external_request_observed",
+    "description": "External network communication to 1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com (fetch)",
+    "severity": "warning",
+    "evidence_reference": "event_timeline.json:event-7",
+    "source": "browser"
+  },
+  {
+    "id": "event-8",
+    "timestamp": "2026-09-17T17:27:19.693212+00:00",
+    "event_type": "external_request_observed",
+    "description": "External network communication to 1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com (fetch)",
+    "severity": "warning",
+    "evidence_reference": "event_timeline.json:event-8",
+    "source": "browser"
+  },
+  {
+    "id": "event-9",
+    "timestamp": "2026-09-17T17:27:19.735344+00:00",
+    "event_type": "external_request_observed",
+    "description": "External network communication to 1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com (fetch)",
+    "severity": "warning",
+    "evidence_reference": "event_timeline.json:event-9",
+    "source": "browser"
+  },
+  {
+    "id": "event-10",
+    "timestamp": "2026-09-17T17:27:22.936433+00:00",
+    "event_type": "sandbox_completed",
+    "description": "Sandbox execution concluded in 6.36s",
+    "severity": "info",
+    "evidence_reference": "event_timeline.json:event-10",
+    "source": "browser"
+  }
+]

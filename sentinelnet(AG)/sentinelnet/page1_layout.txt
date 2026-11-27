@@ -1,0 +1,64 @@
+IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026                                                    1
+
+
+
+
+    SentinelNet: An Explainable Dual-Channel
+   Framework for URL Threat Intelligence with
+Sub-Three-Second Latency and Adversarial Cloaking
+                   Resilience
+         Nitya Kovvuri, K. S. A. V. S. N. Murthy, M. V. R. Charan Tej, G. Eswar, and K. V. Srinivasa Rao
+
+
+
+   Abstract—Phishing attacks increasingly employ client-side cloak-         cloaked campaigns [8]. Conversely, comprehensive dynamic
+ing, asynchronous execution, and evasive redirects that circumvent          sandboxes execute full browser instrumentation but incur
+static lexical filters, while traditional browser sandboxes impose          substantial virtualization latency (10–15 seconds per URL)
+prohibitive latency (10–15 s) and forensic storage footprints
+(≈ 25.0 GB/day at 100k URLs/day). We present SentinelNet, an                and resource overheads, creating severe bottlenecks in high-
+explainable dual-channel threat intelligence framework reconciling          throughput enterprise gateways processing hundreds of thou-
+dynamic detection efficacy with line-rate enterprise throughput.            sands of daily transactions [9]. Cascading architectures attempt
+SentinelNet executes 33-D lexical machine learning and isolated             to mitigate this by gating sandbox invocation behind upfront
+containerized browser sandboxing concurrently for every incoming            static risk thresholds; however, this architecture replicates
+URL, eliminating upfront static gating. A deterministic Finite-
+State Machine Decision Triage Module evaluates multi-channel                the vulnerability it seeks to solve: an evasive URL crafted
+concordance within an iteration guard (Kmax = 3): concordant                with benign lexical features bypasses the static gate entirely,
+benign traffic routes through a Benign Fast Path that bypasses              completely evading dynamic inspection [10].
+heavyweight forensic extraction, reducing benign investigation                 To overcome these structural limitations, we introduce
+latency by 75.6% (2.97 s vs. 12.20 s) and CPU consumption by                SentinelNet, an explainable dual-channel framework that
+78.4%. On a balanced holdout corpus of 4,000 URLs, SentinelNet
+achieves 99.25% accuracy, 99.30% precision, 99.20% recall, and              executes lightweight static ML and isolated dynamic container
+0.9984 AUC-ROC. On an adversarial challenge set of 250 verified             observation concurrently for every link. SentinelNet makes
+cloaked phishing URLs where static models achieve only 4.8%                 three primary contributions:
+recall, SentinelNet preserves 98.8% detection recall (247/250) with            1) Dual-Channel Architecture: Combines 33-D lexical ML
+an enterprise weighted mean latency of 7.73 s.
+                                                                                  with isolated Docker browser emulation, guaranteeing
+   Index Terms—Adversarial cloaking, dual-channel architecture,                    runtime execution observation for every URL without
+explainable AI, browser sandboxing, phishing detection.                            upfront gating bypasses.
+                                                                               2) Post-Decision Benign Fast Path: Implements a deter-
+                           I. I NTRODUCTION                                        ministic Finite-State Machine (FSM) Decision Triage
+                                                                                   Module that routes concordant low-risk links to a Fast
+   Phishing and fraudulent web infrastructure remain the pri-                      Path, bypassing deep forensic timeline reconstruction to
+mary initial access vector across contemporary cyber incidents,                    reduce benign latency by 75.6% (2.97 s vs. 12.20 s) and
+accounting for over 15% of enterprise breaches and 77% of                          CPU consumption by 78.4%.
+credential-compromise attacks [1], [2]. Threat actors routinely                3) Empirical Resilience & Interpretability: Evaluated
+utilize multi-tenant cloud hosting, bulletproof content delivery                   on 20,000 URLs (4,000 holdout), SentinelNet achieves
+networks, and dynamic client-side evasion tactics—including                        99.25% accuracy, 99.30% precision, and 99.20% recall,
+viewport geofencing, crawler fingerprinting, and conditional                       capturing 98.8% (247/250) of cloaked phishing targets
+JavaScript rendering—to conceal malicious payloads from au-                       with auditable Tree-SHAP and dynamic behavioral
+tomated analysis [3], [4]. Over 21 distinct cloaking techniques                    attribution.
+render static syntax-only filters ineffective, as deceptive login
+forms materialize only under live runtime execution [3].                                         II. R ELATED W ORK
+   Conventional threat detection exhibits a fundamental oper-                  URL threat detection spans lexical learning, behavioral
+ational dilemma [5]–[7]. Lightweight static lexical classifiers sandboxing, and multimodal frameworks. Early works by Ma
+achieve sub-millisecond evaluation but remain blind to runtime et al. [5], Sahoo et al. [6], and Joshi et al. [11] established
+DOM modifications, achieving less than 5% recall against lexical and host-based classification using online logistic
+                                                                            regression, support vector machines, and random forests. While
+   N. Kovvuri, K. S. A. V. S. N. Murthy, M. V. R. Charan Tej, and G. Eswar
+are with the Department of Computer Science and Engineering, Gayatri Vidya computationally efficient (< 2 ms), these approaches evaluate
+Parishad College of Engineering (A), Visakhapatnam 530048, India (e-mail: static syntax in isolation, rendering them fundamentally blind
+nitya@gvpce.ac.in).                                                         to dynamic JavaScript form injection and cloaked content [16].
+   K. V. Srinivasa Rao is with the Department of Computer Science and Engi-
+neering, Gayatri Vidya Parishad College of Engineering (A), Visakhapatnam      Dynamic analysis systems execute suspicious URLs inside
+530048, India.                                                              instrumented headless browsers to observe network cascades
+

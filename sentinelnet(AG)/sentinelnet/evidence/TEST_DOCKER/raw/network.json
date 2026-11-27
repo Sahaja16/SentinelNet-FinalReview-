@@ -1,0 +1,11 @@
+[
+  {
+    "id": "req-1",
+    "timestamp": "2026-09-19T06:56:00.354303+00:00",
+    "url": "https://httpbin.org/html",
+    "method": "GET",
+    "resource_type": "document",
+    "domain": "httpbin.org",
+    "is_external": false
+  }
+]

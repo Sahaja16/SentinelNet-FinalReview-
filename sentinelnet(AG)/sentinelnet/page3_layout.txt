@@ -1,0 +1,84 @@
+IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026                                                                                                       3
+
+
+
+
+                                          Static ML Channel                                       Fast Path
+                                                                                                   (49.3%)           Benign Fast Path
+                                          33-D Lexical Extraction               Decision Triage                        Skip Forensic Engine
+                                         Random Forest Ensemble                  Deterministic FSM                   w_s=0.375, w_d=0.625
+         Candidate URL                   (5-Fold CV, n=150, d=16)              (K_max = 3 iterations)                 (-78.4% CPU Savings)
+                                              R_static in [0, 1]                                                     Seal SHA-256 Manifest
+                                                                                  Concordance Check
+
+
+
+
+                                                                                                                                                     Fast Path Bypass (Telemetry & Hashes)
+               u in U                                                       |R_static - R_dynamic| <= 0.35
+             (RFC 3986)                                                          Bounded Tool Probes:
+            Pre-flight DNS                   Docker Sandbox                     FETCH_NETWORK_LOG
+            & SSRF Guard                                                            FETCH_TIMELINE
+                                          Headless Chromium 120                 C_da in [0.50, 1.00]           Evidence Forensic Engine
+                                            (Playwright, rootless)                                             Observed Activity Timeline
+                                           Egress: 80/443/53 only                                                Dropzone & IOC Graph
+                                                                                                 Escalated      MITRE ATT&CK Mapping
+                                             R_dynamic in [0, 1]                                   (50.1%) (T1598.003, T1056.002, T1566.002)
+                                                                                                                     R_forensic in [0, 1]
+                                                                                                                         Forensic Signals
+                          Timeout / Error
+                        (Quarantine Queue)
+                                                                          Canonical Linear Evidence Fusion & Tripartite XAI
+       Operational Status                                                  R_fused = w_s*R_static + w_d*R_dynamic + w_f*R_forensic
+                                                                          Canonical Threat Verdict: { BENIGN, SUSPICIOUS, MALICIOUS }
+         INSUFFICIENT_EVID.
+         (24 URLs in Holdout)                                        Tripartite XAI: Tree-SHAP Lexical + Dynamic Rule Weights + Cross-Check Matrix
+                                                                                  MongoDB Persistent Record Sealed with SHA-256 Digest
+
+
+
+
+Fig. 1. Architectural overview of SentinelNet. Layer 1 enforces SSRF and DNS pre-flight safety. Layer 2 executes 33-D static lexical ML and isolated
+Playwright container sandboxing concurrently. Layer 3 evaluates multi-channel concordance via a 3-iteration FSM: concordant low-risk links route to the
+Layer 4A Benign Fast Path (bypassing forensic compilation), whereas ambiguous or malicious links escalate to Layer 4B for full timeline reconstruction and
+IOC graph extraction. Layer 5 computes tripartite canonical evidence fusion, and Layers 6–7 generate Tree-SHAP explanations and persistent evidentiary
+archives.
+
+
+F. Layer 4B: Automated Evidence Forensic Engine                                 H. Layers 6 & 7: Tripartite XAI and Persistence
+   Escalated links undergo automated forensic reconstruc-                          Layer 6 computes exact Tree-SHAP local
+                                                                                                                      P33feature attributions
+tion: (1) chronology parsing compiling an Observed Activity                     satisfying efficiency and additivity ( i=1 ϕi = Pphish −
+Timeline; (2) extraction of indicators of compromise (IOCs)                     E[Pphish ]), paired with dynamic behavioral impact weights.
+including SHA-256 hashes, nameservers, autonomous system                        Layer 7 persists structured STIX 2.1 bundles, timeline JSON,
+numbers (ASNs via Team Cymru mapping), domain age                               and GridFS forensic payloads into MongoDB (0.08 s Fast Path,
+(< 14 days), and Certificate Transparency logs via crt.sh;                      0.50 s Escalated Path).
+(3) mapping to MITRE ATT&CK techniques (T1566.002,
+T1598.003, T1056.002, T1583.006); and (4) cryptographic
+                                                                                  V. E XPERIMENTAL S ETUP AND B ENCHMARK DATASET
+SHA-256 manifest generation:
+                                                                           Experiments were executed on an enterprise workstation
+      Rforensic = min (1.0, 0.25 · NIOCs + 0.20 · IDropzone )           (3)
+                                                                        (AMD Ryzen 7 5800H, 8 cores/16 threads, 3.20 GHz base,
+                                                                        16 GB DDR4, Ubuntu 22.04 LTS under WSL2, Docker Engine
+G. Layer 5: Canonical Linear Evidence Fusion                            v24.0, Chromium 120.0). Four concurrent worker containers
+                                                                        operate with cgroups limits (cpu.cfs_quota_us = 100,000,
+  Layer 5 synthesizes the three channels using calibrated
+                                                                        1.0 vCPU, 1.0 GB RAM each) with an enforced 2.0 s scan
+empirical weights (ws = 0.30, wd = 0.50, wf = 0.20):
+                                                                        pacing guard, yielding 0.41 URLs/sec (≈ 36, 000 URLs/day).
+Rfused (u) = ws · Rstatic (u) + wd · Rdynamic (u) + wf · Rforensic (u) Horizontal scaling across a dedicated 16-vCPU node provisions
+                                                                    (4) 12 workers sustaining 100,000 URLs/day (1.16 URLs/sec) at
+The final verdict enforces a compound severity override against ≈ 25.0 GB/day storage footprint.
+confirmed credential exfiltration:                                         The 20,000-URL benchmark corpus (Table I) was partitioned
+                                                                       using stratified 80/20 train/test splitting into 16,000 training and
+         MALICIOUS, if Rfused ≥ 0.70 ∨ (Npwd > 0 ∧ Next forms
+                                                                              0)
+                                                                            >held-out
+                                                                        4,000            evaluation URLs (2,000 benign, 2,000 phishing).
+y(u) = SUSPICIOUS, if 0.35 ≤ Rfused < 0.70                              Hyperparameters      were tuned via 5-fold cross-validation on
+         
+         
+           BENIGN,             if Rfused < 0.35                         the training partition (Nestimators = 150, max depth = 16). An
+                                                                    (5) analysis reveals 88.4% of root domains in the holdout set are
+

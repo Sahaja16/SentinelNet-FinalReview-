@@ -1,0 +1,70 @@
+IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026                                                                         7
+
+
+
+                           TABLE IV                                                   Learning to detect malicious web sites from suspicious URLs,” in Proc.
+ L ATENCY AND R ESOURCE B REAKDOWN ACROSS 5 G ROUPED P IPELINE                        15th ACM SIGKDD Int. Conf. Knowledge Discovery and Data Mining
+                            S TAGES                                                   (KDD), 2009, pp. 1245–1254.
+                                                                                  [6] D. Sahoo, C. Liu, and S. C. H. Hoi, “Malicious URL detection using
+ Grouped Full Forensic         Fast Path                   Resource Delta             machine learning: A survey,” arXiv preprint arXiv:1701.07179, 2017.
+ Pipeline                                                                         [7] A. Prasad and S. Chandra, “PhiUSIIL: A diverse security profile
+ Stage                                                                                empowered phishing URL detection framework based on similarity index
+                                                                                      and incremental learning,” Computers & Security, vol. 138, Art. no.
+ Layer               0.03 s        0.03 s                  Identical (0.0%)           103545, 2024.
+ 1–2A:                                                                            [8] O. Alrawi, M. Y. Wong, A. Avgetidis, K. Valakuzhy, B. V. Adjibi,
+ Prepro-                                                                              K. Karakatsanis, M. Ahamad, D. Blough, F. Monrose, and M. Anton-
+ cessing                                                                              akakis, “SoK: An essential guide for using malware sandboxes in security
+ & Static                                                                             applications,” arXiv preprint arXiv:2403.16304, 2024.
+ ML                                                                               [9] D. Canali, M. Cova, G. Vigna, and C. Kruegel, “Prophiler: A fast filter
+ Layer               2.60 s        2.60 s            Unconditional (0.0%)             for the large-scale detection of malicious web pages,” in Proc. 20th Int.
+ 2B:                                                                                  Conf. World Wide Web (WWW), 2011, pp. 197–206.
+ Docker                                                                          [10] N. Provos, P. Mavrommatis, M. A. Rajab, and F. Monrose, “All your
+ Sand-                                                                                iFRAMEs point to us,” in Proc. 17th USENIX Security Symp., 2008, pp.
+ box                                                                                  1–15.
+ Execu-                                                                          [11] A. Joshi, L. Lloyd, P. Westin, and S. Seethapathy, “Using lexical features
+ tion                                                                                 for malicious URL detection – A machine learning approach,” arXiv
+ Layer               0.15 s        0.15 s           Bounded triage (0.0%)             preprint arXiv:1910.06277, 2019.
+ 3: De-                                                                          [12] Y. Lin, R. Liu, D. M. Divakaran, J. Y. Ng, Q. Z. Chan, Y. Lu, Y. Si,
+ cision                                                                               F. Zhang, and J. S. Dong, “Phishpedia: A hybrid deep learning based
+ Triage                                                                               approach to visually identify phishing webpages,” in Proc. 30th USENIX
+ Loop                                                                                 Security Symp., 2021, pp. 3793–3810.
+ Layer               8.50 s        0.00 s                  -100% bypassed        [13] Y. Li, C. Huang, S. Deng, M. L. Lock, T. Cao, N. Oo, H. W. Lim,
+ 4: Auto-                                                                             and B. Hooi, “KnowPhish: Large language models meet multimodal
+ mated                                                                                knowledge graphs for enhancing reference-based phishing detection,” in
+ Foren-                                                                               Proc. 33rd USENIX Security Symp., 2024, pp. 1421–1438.
+ sic                                                                             [14] urlscan.io, “A sandbox for the web: Automated URL analysis and threat
+ Engine                                                                               intelligence,” urlscan GmbH, 2024. [Online]. Available: https://urlscan.io
+ Layer               0.92 s        0.19 s                  -79.3% compute        [15] L. Breiman, “Random forests,” Machine Learning, vol. 45, no. 1, pp.
+ 5–7:                                                                                 5–32, 2001.
+ Fusion,                                                                         [16] H. Le, Q. Pham, D. Sahoo, and S. C. H. Hoi, “URLNet: Learning a
+ XAI &                                                                                URL representation with deep learning for malicious URL detection,”
+ Persis-                                                                              arXiv preprint arXiv:1802.03162, 2018.
+ tence                                                                           [17] M. T. Ribeiro, S. Singh, and C. Guestrin, “’Why should I trust you?’:
+                                                                                      Explaining the predictions of any classifier,” in Proc. 22nd ACM SIGKDD
+ Total             12.20 s         2.97 s                 -75.6% Latency              Int. Conf. Knowledge Discovery and Data Mining (KDD), 2016, pp. 1135–
+ Mean                                                                                 1144.
+ Wall-                                                                           [18] S. M. Lundberg and S.-I. Lee, “A unified approach to interpreting model
+ Clock                                                                                predictions,” in Advances in Neural Information Processing Systems
+ La-                                                                                  (NeurIPS), vol. 30, 2017, pp. 4765–4774.
+ tency                                                                           [19] S. M. Lundberg, G. Erion, H. Chen, A. DeGrave, J. M. Prutkin,
+ Measured          100.0%         21.6%      -78.4% CPU / -74.6% RAM                  B. Nair, R. Katz, M. Himmelfarb, N. Bansal, and S.-I. Lee, “From
+ Com-                                                                                 local explanations to global understanding with explainable AI for trees,”
+ pute                                                                                 Nature Machine Intelligence, vol. 2, no. 1, pp. 56–67, 2020.
+ Utiliza-                                                                        [20] R. Alsakarnah, M. Zazou, and A. Ghababsheh, “Hybridizing explainable
+ tion                                                                                 AI (XAI) for intelligent feature extraction in phishing website detection,”
+                                                                                      Electronics, vol. 15, no. 2, Art. no. 350, 2026.
+                                                                                 [21] C. Hargreaves and J. Patterson, “An automated timeline reconstruction
+ [2] Anti-Phishing Working Group (APWG), “Phishing Activity Trends                    approach for digital forensics investigations,” Digital Investigation, vol.
+     Report, 2nd Quarter 2024,” APWG, Tech. Rep., 2024. [Online]. Available:          9, pp. S69–S79, 2012.
+     https://apwg.org/trendsreports/                                             [22] A. Raza, M. Hussain, H. Tahir, M. Zeeshan, M. A. Raja, and K.-H. Jung,
+ [3] P. Zhang, A. Oest, H. Cho, Z. Sun, R. Johnson, B. Wardman, S. Sarker,            “Forensic analysis of web browsers lifecycle: A case study,” Journal of
+     A. Kapravelos, T. Bao, R. Wang, Y. Shoshitaishvili, A. Doupe, and                Information Security and Applications, vol. 85, Art. no. 103839, 2024.
+     G.-J. Ahn, “CrawlPhish: Large-scale analysis of client-side cloaking        [23] G. Michelet and F. Breitinger, “ChatGPT, Llama, can you write my
+     techniques in phishing,” in Proc. IEEE Symp. Security and Privacy                report? An experiment on assisted digital forensics reports written using
+     (S&P), 2021, pp. 1109–1124.                                                      (Local) Large Language Models,” Forensic Science International: Digital
+ [4] A. Oest, Y. Safei, A. Doupe, G.-J. Ahn, B. Wardman, and G. Warner,               Investigation, vol. 48, Suppl., Art. no. 301683, 2024.
+     “Sunrise to sunset: Analyzing the end-to-end life cycle and effectiveness   [24] A. Agache, M. Marc, A. Voinescu, F. Sauer, S. Radu, and M. Lupu,
+     of phishing attacks at scale,” in Proc. 29th USENIX Security Symp., 2020,        “Firecracker: Lightweight virtualization for serverless applications,” in
+     pp. 1827–1844.                                                                   Proc. 17th USENIX Symp. Networked Systems Design and Implementation
+ [5] J. Ma, L. K. Saul, S. Savage, and G. M. Voelker, “Beyond blacklists:             (NSDI), 2020, pp. 419–434.
+

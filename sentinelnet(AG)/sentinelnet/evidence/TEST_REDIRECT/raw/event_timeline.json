@@ -1,0 +1,29 @@
+[
+  {
+    "id": "event-1",
+    "timestamp": "2026-09-19T06:56:39.444697+00:00",
+    "event_type": "navigation_started",
+    "description": "Dynamic sandbox initiated visit to https://httpbin.org/redirect/5",
+    "severity": "info",
+    "evidence_reference": "event_timeline.json:event-1",
+    "source": "browser"
+  },
+  {
+    "id": "event-2",
+    "timestamp": "2026-09-19T06:56:48.318697+00:00",
+    "event_type": "navigation_notice",
+    "description": "Navigation notice: Page.goto: Timeout 8000ms exceeded.\nCall log:\n  - navigating to \"https://httpbin",
+    "severity": "warning",
+    "evidence_reference": "event_timeline.json:event-2",
+    "source": "browser"
+  },
+  {
+    "id": "event-3",
+    "timestamp": "2026-09-19T06:56:48.424549+00:00",
+    "event_type": "sandbox_completed",
+    "description": "Sandbox execution concluded in 8.98s",
+    "severity": "info",
+    "evidence_reference": "event_timeline.json:event-3",
+    "source": "browser"
+  }
+]

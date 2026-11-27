@@ -1,0 +1,30 @@
+{
+  "submitted_url": "https://httpbin.org/redirect/5",
+  "final_url": "https://httpbin.org/redirect/5",
+  "page_title": "",
+  "duration_seconds": 8.98,
+  "redirect_count": 0,
+  "redirect_chain": [
+    "https://httpbin.org/redirect/5"
+  ],
+  "network_request_count": 2,
+  "external_network_requests": 0,
+  "forms_detected": 0,
+  "external_forms": 0,
+  "password_fields": 0,
+  "payment_fields": 0,
+  "scripts_detected": 0,
+  "external_domains": [],
+  "screenshot_saved": false,
+  "html_saved": false,
+  "forms_detail": [],
+  "scripts_detail": [],
+  "behavioral_actions": [
+    "Launched isolated sandbox session with authentic browser fingerprinting",
+    "Target connection limit reached: Navigation notice: Page.goto: Timeout 8000ms exceeded.\nCall ",
+    "Intercepted 0 runtime session cookies"
+  ],
+  "cookies_count": 0,
+  "security_headers": {},
+  "error": "Navigation notice: Page.goto: Timeout 8000ms exceeded.\nCall log:\n  - navigating to \"https://httpbin.org/redirect/5\", waiting until \"domcontentloaded\"\n"
+}

@@ -1,0 +1,73 @@
+IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026                                                                   6
+
+
+
+                                                                TABLE III
+                       P OST-D ECISION W ORKLOAD ROUTING R ESIDUAL C LASSIFICATION E RROR D ISTRIBUTION (N = 4, 000)
+
+ Part A: Workload Allocation vs. Ground Truth
+ Routing Pipeline Path           Benign (N = 2, 000)                 Phishing (N = 2, 000)                Total Workload      Operational Latency &
+                                                                                                                              Resource Allocation
+ Benign Fast Path                1,964 (True Negatives)                8 (False Negatives)                1,972 (49.30%)      2.97 s mean; skips deep
+                                                                                                                              forensic reconstruction
+ Forensic Escalated Path           28 (14 TN, 14 FP)                 1,976 (1,968 TP, 8 FN)               2,004 (50.10%)      12.20 s mean; full time-
+                                                                                                                              line & IOC graph extrac-
+                                                                                                                              tion
+ Quarantine Queue (Fallback)   8 (TN via timeout fallback)         16 (TP via timeout fallback)             24 (0.60%)        25.00 s; hard sandbox
+                                                                                                                              execution guard
+ Part B: Residual Classification Errors (Total Errors: 30 / 4,000; Error Rate: 0.75%)
+ Error Classification                     Count                    Primary Failure Root Cause             Exemplar  Defanged
+                                                                                                          URL     &  Tactical
+                                                                                                          Mechanism
+ False Positive (FP)                       9                  Cross-domain OAuth SSO redirection          hxxps://auth-stage[.]inte
+                                                                                                          rnal-dev[.]org/oauth/v2/l
+                                                                                                          ogin (forms post locally
+                                                                                                          to redirected IdP)
+ False Positive (FP)                       5                 High-entropy academic / staging tokens       hxxp://cs-portal[.]subd
+                                                                                                          omain-dept[.]edu/verify
+                                                                                                          ?token=928a (unverified
+                                                                                                          SSL & complex params)
+ False Negative (FN)                       8                     Dormant kits routed to Fast Path         hxxp://update-portal[.]in
+                                                                                                          fo/check (Rstatic ≤ 0.20,
+                                                                                                          dormant at scan time,
+                                                                                                          zero rendered forms)
+ False Negative (FN)                       5                 Anti-analysis JavaScript execution delays    hxxps://docs-share[.]pa
+                                                                                                          ges[.]dev/challenge (ex-
+                                                                                                          ecution deferred beyond
+                                                                                                          25 s container window)
+ False Negative (FN)                       3                    Same-origin credential exfiltration       hxxps://verify- porta
+                                                                                                          l[.]workers[.]dev/auth
+                                                                                                          (Npwd = 1, Next forms =
+                                                                                                          0, Rstatic = 0.08 =⇒
+                                                                                                          Rfused = 0.224)
+
+
+
+0.70, classifying the link as M ALICIOUS with base certainty               environments; and (6) static research IP fingerprinting by
+C = 0.633 via (1), elevated to 0.95 by active exfiltration                 advanced adversaries.
+override (5).
+                                                                                       VIII. C ONCLUSION AND F UTURE W ORK
+E. Residual Error Distribution
+                                                                              SentinelNet resolves the fundamental tradeoff between
+   Table III (Part B) categorizes all 30 residual errors. False            dynamic detection efficacy and enterprise throughput by
+positives (14) stemmed from cross-domain OAuth redirects                   combining dual-channel observation with post-decision FSM
+(9) and high-entropy academic portals (5). False negatives                 triage. On 20,000 URLs, SentinelNet delivers 99.25% accuracy,
+(16) comprised dormant phishing routed to Fast Path (8), anti-             99.30% precision, 99.20% recall, and 98.8% cloaked attack
+analysis JavaScript timing delays > 25 s (5), and evasive same-            detection while reducing benign investigation latency by 75.6%
+origin cloud phishing (3: Npwd = 1, Next forms = 0, Rstatic =              (2.97 s). Future work will explore lightweight Firecracker
+0.08 =⇒ Rfused = 0.224 < 0.35).                                            micro-VMs [24] and automated honeypot deployment.
+             VII. D ISCUSSION AND L IMITATIONS
+                                                                                                         D ECLARATIONS
+   SentinelNet demonstrates that unconditional dynamic ob-
+servation is required to counter cloaking, while post-decision                Data & Code Availability: Benchmark corpora and Docker
+triage achieves practical line-rate throughput. In enterprise              evaluation scripts are available at: https://anonymous.4open.
+environments with 5% malicious prevalence, SentinelNet’s                   science/r/sentinelnet-investigation/. Ethical Considerations:
+99.20% recall and 0.70% holdout FPR yield an operational                   Sandbox testing was conducted in isolated non-interactive
+Positive Predictive Value (PPV) of 88.2%, minimizing SOC                   containers with restricted outbound egress ports (80, 443, 53).
+alert fatigue. We identify six operational limitations: (1) client-
+side anti-analysis delays exceeding 25 s timeouts; (2) interactive                                        R EFERENCES
+CAPTCHA puzzle boundaries; (3) virtualization container
+                                                                            [1] Verizon, “2024 Data Breach Investigations Report (DBIR),” Ver-
+spin-up overhead (≈ 1.5 s); (4) temporal distribution drift                     izon Enterprise Solutions, Tech. Rep., 2024. [Online]. Available:
+across live phishing feeds; (5) domain overlap in multi-tenant                  https://www.verizon.com/business/resources/reports/dbir/
+

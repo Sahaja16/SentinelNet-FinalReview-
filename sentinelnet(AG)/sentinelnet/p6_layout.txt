@@ -1,0 +1,74 @@
+IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026                                                                   6
+
+
+
+                           TABLE IV                                                        VII. D ISCUSSION AND L IMITATIONS
+ L ATENCY AND R ESOURCE B REAKDOWN ACROSS 5 G ROUPED P IPELINE
+                            S TAGES                                        SentinelNet demonstrates that unconditional dynamic ob-
+                                                                        servation is required to counter cloaking, while post-decision
+Grouped Pipeline Stage Forensic Fast Path              Resource Delta triage achieves practical line-rate throughput. In enterprise
+Layer 1–2A: Static ML      0.03 s    0.03 s            Identical (0.0%) environments with 5% malicious prevalence, SentinelNet’s
+Layer 2B: Docker Sand-     2.60 s    2.60 s       Unconditional (0.0%) 99.20% recall and 0.70% holdout FPR yield an operational
+box
+Layer 3: Decision Triage   0.15 s    0.15 s      Bounded triage (0.0%) Positive Predictive Value (PPV) of 88.2%, minimizing SOC
+Layer 4: Forensic Engine   8.50 s    0.00 s            -100% bypassed alert fatigue. We identify six operational limitations: (1) client-
+Layer 5–7: Fusion & XAI    0.92 s    0.19 s            -79.3% compute side anti-analysis delays exceeding 25 s timeouts; (2) interactive
+Total Mean Wall-Clock 12.20 s       2.97 s            -75.6% Latency CAPTCHA puzzle boundaries; (3) virtualization container
+Compute Utilization      100.0%     21.6% -78.4% CPU / -74.6% RAM spin-up overhead (≈ 1.5 s); (4) temporal distribution drift
+                                                                        across live phishing feeds; (5) domain overlap in multi-tenant
+                                                                        environments; and (6) static research IP fingerprinting by
+τbenign = 0.35. Standalone dynamic sandboxing achieves 89.2% advanced adversaries.
+cloaked recall (223/250), as 218 external dropzone targets
+trigger Npwd > 0 ∧ Next forms > 0, while 27 same-origin targets                     VIII. C ONCLUSION AND F UTURE W ORK
+without external calls remain below threshold.
+                                                                           SentinelNet resolves the fundamental tradeoff between
+                                                                        dynamic detection efficacy and enterprise throughput by
+                                                                        combining dual-channel observation with post-decision FSM
+D. Explainability, Latency, and Case Study
+                                                                        triage. On 20,000 URLs, SentinelNet delivers 99.25% accuracy,
+   Tree-SHAP attribution (Fig. 3a) confirms Domain Shannon 99.30% precision, 99.20% recall, and 98.8% cloaked attack
+Entropy (0.082), URL Length (0.071), Subdomain Depth detection while reducing benign investigation latency by 75.6%
+(0.063), and Credential Tokens (0.058) account for 58.1% of (2.97 s). Future work will explore lightweight Firecracker
+static feature importance. Concurrently, external form actions micro-VMs [24] and automated honeypot deployment.
+(+0.45) and password inputs (+0.40) represent the dominant
+dynamic penalties, reconciled through bidirectional consensus.                                      D ECLARATIONS
+   As shown in Table IV and Fig. 3b, the Fast Path reduces                 Data & Code Availability: Benchmark corpora and Docker
+average benign investigation latency from 12.20 s to 2.97 s evaluation scripts are available at: https://anonymous.4open.
+(75.6% reduction) and forensic compute by 78.4% CPU and science/r/sentinelnet-investigation/. Ethical Considerations:
+74.6% RAM. Across mixed traffic (49.3% Fast Path at 2.97 s, Sandbox testing was conducted in isolated non-interactive
+50.1% Escalated at 12.20 s, 0.6% timeouts at 25.0 s), the containers with restricted outbound egress ports (80, 443, 53).
+weighted mean latency is 7.73 s (P50: 11.90 s, P95: 13.85 s,
+P99: 16.20 s; Fast Path alone: mean 2.97 s, P50: 2.92 s, P95:
+3.45 s, P99: 3.80 s).                                                                                 R EFERENCES
+   In an illustrative cloaked incident (hxxp://secure-banking-ver        [1] Verizon, “2024 Data Breach Investigations Report (DBIR),” Ver-
+                                                                             izon Enterprise Solutions, Tech. Rep., 2024. [Online]. Available:
+ification[.]internal-update[.]xyz/login[.]php), Layer 1 confirmed            https://www.verizon.com/business/resources/reports/dbir/
+zero SSRF. Layer 2 scored Rstatic = 0.884 and intercepted 1              [2] Anti-Phishing Working Group (APWG), “Phishing Activity Trends
+password field and 1 external form POST to https://exfil-gat                 Report, 2nd Quarter 2024,” APWG, Tech. Rep., 2024. [Online]. Available:
+                                                                             https://apwg.org/trendsreports/
+eway.temp-dropzone.net/collect.php, evaluating Rdynamic =
+                                                                         [3] P. Zhang et al., “CrawlPhish: Large-scale analysis of client-side cloaking
+0.40(1) + 0.45(1) = 0.850 via (2). Layer 3 escalated the                     techniques in phishing,” in Proc. IEEE Symp. Security and Privacy
+sample. Layer 4B extracted 1 verified network IOC (NIOCs =                   (S&P), 2021, pp. 1109–1124.
+1 =⇒ Rforensic = 0.450). Fused scoring evaluated Rfused =                [4] A. Oest et al., “Sunrise to sunset: Analyzing the end-to-end life cycle
+                                                                             and effectiveness of phishing attacks at scale,” in Proc. 29th USENIX
+0.30(0.884)+0.50(0.850)+0.20(0.450) = 0.7802 ≈ 0.780 ≥                       Security Symp., 2020, pp. 1827–1844.
+0.70, classifying the link as M ALICIOUS with base certainty             [5] J. Ma, L. K. Saul, S. Savage, and G. M. Voelker, “Beyond blacklists:
+C = 0.633 via (1), elevated to 0.95 by active exfiltration                   Learning to detect malicious web sites from suspicious URLs,” in Proc.
+                                                                             15th ACM SIGKDD Int. Conf. Knowledge Discovery and Data Mining
+override (5).                                                                (KDD), 2009, pp. 1245–1254.
+                                                                              [6] D. Sahoo, C. Liu, and S. C. H. Hoi, “Malicious URL detection using
+                                                                                  machine learning: A survey,” arXiv preprint arXiv:1701.07179, 2017.
+                                                                              [7] A. Prasad and S. Chandra, “PhiUSIIL: A diverse security profile
+E. Residual Error Distribution                                                    empowered phishing URL detection framework based on similarity index
+                                                                                  and incremental learning,” Computers & Security, vol. 138, Art. no.
+   Table III (Part B) categorizes all 30 residual errors. False                   103545, 2024.
+positives (14) stemmed from cross-domain OAuth redirects                      [8] O. Alrawi et al., “SoK: An essential guide for using malware sandboxes
+                                                                                  in security applications,” arXiv preprint arXiv:2403.16304, 2024.
+(9) and high-entropy academic portals (5). False negatives                    [9] D. Canali, M. Cova, G. Vigna, and C. Kruegel, “Prophiler: A fast filter
+(16) comprised dormant phishing routed to Fast Path (8), anti-                    for the large-scale detection of malicious web pages,” in Proc. 20th Int.
+analysis JavaScript timing delays > 25 s (5), and evasive same-                   Conf. World Wide Web (WWW), 2011, pp. 197–206.
+                                                                             [10] N. Provos, P. Mavrommatis, M. A. Rajab, and F. Monrose, “All your
+origin cloud phishing (3: Npwd = 1, Next forms = 0, Rstatic =                     iFRAMEs point to us,” in Proc. 17th USENIX Security Symp., 2008, pp.
+0.08 =⇒ Rfused = 0.224 < 0.35).                                                   1–15.
+

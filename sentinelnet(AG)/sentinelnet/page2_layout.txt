@@ -1,0 +1,69 @@
+IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026                                          2
+
+
+
+and DOM mutation [9], [10]. However, exhaustive telemetry A. Layer 1: Input Preprocessing and SSRF Prevention
+capture incurs 10–15 s latency per transaction [14]. Multi-tier      Incoming URLs are canonicalized via RFC 3986 normaliza-
+cascading frameworks, exemplified by Prophiler [9], evaluate tion. Pre-flight DNS resolution inspects destination IP addresses
+static page features as an upfront gate prior to sandbox dispatch; against RFC 1918 private blocks (10.0.0.0/8, 172.16.0.0/12,
+as demonstrated by CrawlPhish [3], evasive cloaking scripts 192.168.0.0/16), loopback (127.0.0.0/8), link-local metadata
+specifically exploit this design to bypass deep analysis. Recent endpoints (169.254.169.254), and carrier-grade NAT to prevent
+visual and graph-based detectors such as Phishpedia [12] and Server-Side Request Forgery (SSRF) and DNS rebinding
+KnowPhish [13] employ deep vision and multimodal knowledge attacks.
+graphs to detect logo abuse, but require high GPU overhead
+and cannot resolve unbranded generic credential harvesting B. Layer 2A: Static Machine Learning Triage Channel
+forms.                                                               The static channel extracts a 33-D feature vector x ∈ R33
+   Digital forensics research emphasizes automated timeline across ten structural categories: lexical scale, delimiter fre-
+generation [21], [22] and explainable AI (XAI) [17], [18], [20]. quencies, deceptive markers, character distributions, domain
+However, previous forensic pipelines operate as post-incident topologies, obfuscation flags, keyword semantics, information-
+forensic utilities rather than online, inline gateway defenses theoretic Shannon entropy, and structural depth metrics (full
+[23]. SentinelNet bridges this gap by unifying deterministic specification in supplementary material). An optimized Random
+FSM triage, explainable Tree-SHAP scoring [19], and post- Forest (Ntrees = 150, max depth = 16) computes static
+decision forensic routing.                                         posterior risk Rstatic = P (y = 1 | x) ∈ [0, 1] in 1.8 ms.
+
+   III. T HREAT M ODEL AND P ROBLEM F ORMULATION                 C. Layer 2B: Isolated Docker Dynamic Sandbox Channel
+A. Threat Model and Operational Scope                               Concurrently with Layer 2A, an ephemeral Docker container
+   We consider an adversary deploying deceptive phishing         launches     headless Playwright Chromium under strict network
+websites designed to harvest corporate credentials or distribute isolation   (non-root   execution, dropped Linux capabilities, and
+drive-by exploits. The adversary operates registered domain      no  host   filesystem    mounting). Chromium executes the link
+names, multi-tenant cloud platforms (e.g., Cloudflare Pages,     under   randomized     desktop    viewport configurations with early
+Firebase, Azure Web Apps), and dynamic DNS infrastructure.       mutation     stopping.   The   sandbox     extracts runtime indicators
+The adversary incorporates client-side anti-analysis timing      including     password   fields  (N pwd ), external    POST form targets
+delays, conditional DOM mutations, and visual CAPTCHA            (N ext forms ), credit card   fields  (N  pay ), redirect  counts (Nredir ),
+puzzle challenges (e.g., Cloudflare Turnstile, reCAPTCHA) to     external     network   connections      (N  ext net ), and  clean domain
+evade detection. While the isolated container enforces strict    reputation:
+                                                                                    
+network guards (RFC 1918 private IP blocking, RFC 6890 Rdynamic = clip 0.40·Ipwd +0.45·Iext forms +0.35·Ipay +0.10·min(2, Nredir )+0
+special registries, DNS rebinding mitigations, and metadata                                                                             (2)
+IP 169.254.169.254 isolation), our threat model explicitly where CleanDomain mitigation requires Npwd = 0, preventing
+acknowledges realistic boundary evasion limits, including cloaked attacks on reputable domains from evading dynamic
+JavaScript execution delays exceeding sandbox quotas and penalties.
+unassisted visual CAPTCHA puzzles analyzed in Section VI.
+                                                                 D. Layer 3: Deterministic Decision Triage Module
+B. Formal Problem Formulation                                       The Decision Triage Module evaluates multi-channel con-
+   Let U denote the universal URL space conforming to            cordance     through a formal FSM bounded by iteration guard
+RFC 3986. For each candidate u ∈ U, SentinelNet ex-              K max   =   3  (Algorithm 1). It resolves concordant cases imme-
+                             33
+tracts static features x ∈ R and dynamic sandbox teleme-         diately   and    dispatches active tool probes (NETWORK_LOG,
+try Dsandbox , assigning an operational classification y(u) ∈    TIMELINE,         INSPECT_FORMS) for ambiguous samples.
+{BENIGN, SUSPICIOUS, MALICIOUS}, an execution status             Across    empirical    evaluation, 86.5% of links resolve on It-
+S(u) ∈ {COMPLETED, INSUFFICIENT EVIDENCE}, an                    eration   1,  12.9%  on  Iteration 2, and 0.6% reach the Iteration 3
+evidentiary bundle E(u), and an operational decision certainty   fallback.
+index C(u) ∈ [0.50, 1.00]. Certainty measures distance from
+                                                                    E. Layer 4A: High-Efficiency Benign Fast Path
+ambiguous classification boundaries (τbenign = 0.35, τmalicious =
+0.70):                                                                 When static risk, runtime dynamic indicators, and probe
+                                                                   evidence confirm a concordant low-risk verdict, the pipeline
+                                                                    
+                      min(|Rfused (u) − 0.35|, |Rfused (u) − 0.70|) terminates immediately. The Benign Fast Path preserves
+C(u) = 0.50+0.50·
+                                           0.35                     raw network HAR and DOM snapshots but bypasses heavy
+                                                               (1)
+                                                                    Layer 4B forensic reconstruction, saving 75.6% latency (2.97 s
+where C(u) = 0.50 represents maximum boundary ambiguity.
+                                                                    vs. 12.20 s) and 78.4% CPU. Under the Fast Path, linear
+                                                                    weights renormalize to ws = 0.375, wd = 0.625; because
+        IV. S ENTINEL N ET S YSTEM A RCHITECTURE                    exit conditions enforce Rstatic ≤ 0.20 and Rdynamic ≤ 0.20,
+   SentinelNet operates as a pipeline of seven specialized layers Rfused ≤ 0.20 < 0.35, establishing strict bounded invariance
+(Fig. 1):                                                           of benign verdicts.
+

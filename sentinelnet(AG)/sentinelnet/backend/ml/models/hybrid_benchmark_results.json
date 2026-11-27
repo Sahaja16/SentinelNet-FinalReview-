@@ -1,0 +1,67 @@
+{
+  "url_only": {
+    "model": "URL-Only Baseline (33 features)",
+    "accuracy": 0.9,
+    "precision": 0.9073,
+    "recall": 0.8703,
+    "f1_score": 0.8884,
+    "auc_roc": 0.964,
+    "confusion_matrix": {
+      "tn": 753,
+      "fp": 61,
+      "fn": 89,
+      "tp": 597
+    }
+  },
+  "html_only": {
+    "model": "Static HTML-Only (27 features)",
+    "accuracy": 0.8433,
+    "precision": 0.8949,
+    "recall": 0.7449,
+    "f1_score": 0.813,
+    "auc_roc": 0.9267,
+    "confusion_matrix": {
+      "tn": 754,
+      "fp": 60,
+      "fn": 175,
+      "tp": 511
+    }
+  },
+  "hybrid_concatenated": {
+    "model": "Unified Hybrid Model (60 features)",
+    "accuracy": 0.894,
+    "precision": 0.9341,
+    "recall": 0.8265,
+    "f1_score": 0.877,
+    "auc_roc": 0.9733,
+    "confusion_matrix": {
+      "tn": 774,
+      "fp": 40,
+      "fn": 119,
+      "tp": 567
+    }
+  },
+  "hybrid_ensemble": {
+    "model": "Hybrid Ensemble (URL 0.45 + HTML 0.55)",
+    "accuracy": 0.9167,
+    "precision": 0.9561,
+    "recall": 0.8571,
+    "f1_score": 0.9039,
+    "auc_roc": 0.9792,
+    "confusion_matrix": {
+      "tn": 787,
+      "fp": 27,
+      "fn": 98,
+      "tp": 588
+    }
+  },
+  "cloaking_recovery": {
+    "total_url_misses_phish": 89,
+    "recovered_by_html_only": 63,
+    "html_recovery_rate": 0.7079,
+    "recovered_by_hybrid": 38,
+    "hybrid_recovery_rate": 0.427,
+    "recovered_by_ensemble": 46,
+    "ensemble_recovery_rate": 0.5169
+  }
+}

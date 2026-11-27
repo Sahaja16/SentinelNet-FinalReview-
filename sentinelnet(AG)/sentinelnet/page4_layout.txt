@@ -1,0 +1,76 @@
+IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026                                               4
+
+
+
+Algorithm 1 Deterministic Decision Triage Procedure                    and 0.9984 AUC-ROC (Table II, Fig. 2a), outperforming all
+Require: Candidate URL u, static vector x ∈ R33 , sandbox report       baselines. The confusion matrix (Fig. 2b) records 1,986 TN, 14
+    D                                                                  FP, 16 FN, and 1,984 TP, yielding an overall error rate of 0.75%
+Ensure: Routing path, operational state S(u), triage confidence CDA    (30/4,000). Standalone static Random Forest achieves 96.85%
+ 1: if D.status ∈ {TIMEOUT, HTTP ERROR, REFUSED} then
+ 2:    S(u)         ←        INSUFFICIENT EVIDENCE;          return    accuracy but suffers against runtime cloaking. Standalone
+    (ESCALATED, S(u), 0.50)                                            dynamic sandboxing achieves 98.90% precision but exhibits
+ 3: end if                                                             90.05% recall (missing 199 dormant links).
+ 4: Rstatic ← StaticInference(x); Rdyn ← D.risk; Npwd ← D.pwd;            Under SentinelNet, 183 of these 199 sandbox misses were
+    Next ← D.ext
+ 5: // Iteration 1: High-Confidence Concordance Check
+                                                                       recovered: their static risk scores fell strictly in Rstatic ∈
+ 6: if (Rstatic ≤ 0.20) ∧ (Npwd = 0) ∧ (Next = 0) ∧ (Rdyn ≤ 0.20)      [0.850, 0.985] (mean 0.912, median 0.924). The Decision
+    then                                                               Triage Module escalated these targets (Rstatic ≥ 0.70), allowing
+ 7:    S(u) ← COMPLETED; return (FAST PATH, S(u), 0.95)                Layer 4B to extract infrastructure IOCs (NIOCs ≥ 2 =⇒
+ 8: end if                                                             Rforensic ≥ 0.50). Combined via (4): Rfused = 0.30(Rstatic ≥
+ 9: if (Rstatic > 0.70) ∨ (Npwd > 0) ∨ (Next > 0) ∨ (Rdyn > 0.40)
+    then
+                                                                       0.850)+0.50(0.0)+0.20(Rforensic ≥ 0.500) ≥ 0.255+0.100 =
+10:    S(u) ← COMPLETED; return (ESCALATED, S(u), 0.98)                0.355 ≥ 0.35, elevating every recovered URL strictly above
+11: end if                                                             τbenign = 0.35 to receive a S USPICIOUS verdict.
+12: // Iterations 2 & 3: Bounded Probe Loop (0.20 < Rstatic ≤
+    0.70)
+13: for k ← 2 to 3 do
+14:    evidencek ← ExecuteProbe(k, D.net, D.dom)                       B. Adversarial Cloaking and Matched Cloud Controls
+15:    if              HasCredentialKeywords(evidencek )          ∨
+    HasCrossOriginPost(evidencek ) then                                   On the 250 cloaked phishing challenge set, static classifiers
+16:       S(u)              ←           COMPLETED;           return    collapsed to 4.8% recall (12/250) due to lexical deception
+    (ESCALATED, S(u), 0.90)                                            (Fig. 2c). Cascading architectures with an upfront static gate
+17:    end if                                                          (τ = 0.30) allowed 95.2% (238/250) of cloaked attacks to
+18:    if (Rstatic ≤ 0.20) ∧ (Rdyn ≤ 0.20) ∧ (Npwd = 0) ∧ (Next = 0)
+    then                                                               bypass dynamic analysis entirely, achieving only 4.8% recall. In
+19:       S(u) ← COMPLETED; return (FAST PATH, S(u), 0.85)             contrast, SentinelNet’s dual-channel execution observed runtime
+20:    end if                                                          form rendering, capturing 98.8% (247/250). In a threshold
+21: end for                                                            sweep of upfront static gates from τ = 0.10 to 0.60, cloaked
+22: // Iteration 3 Boundary Fallback
+                                                                       recall remained suppressed between 2.0% and 8.4% (with
+23: if (Rstatic ≤ 0.35) ∧ (Rdyn ≤ 0.20) then
+24:    return (FAST PATH, COMPLETED, 0.75)                             τ = 0.30 yielding 4.8% recall and 6.1 s latency; full sweep in
+25: else                                                               supplementary material).
+26:    return (ESCALATED, COMPLETED, 0.75)                                On 250 matched benign cloud controls (Vercel, Fire-
+27: end if                                                             base, Google Forms, Typeform, Webflow), SentinelNet cor-
+                                                                       rectly identified 245 as BENIGN (98.0% TNR, 2.0%
+                            TABLE I                                    FPR). Cross-origin forms submitting strictly to a cu-
+        C OMPREHENSIVE B ENCHMARK DATASET C OMPOSITION                 rated Identity Provider (IdP) Allowlist of 28 enter-
+ Source Corpus               Threat Class       Total   Test (20%)
+                                                                       prise domains (e.g., login.microsoftonline.com,
+                                                                       accounts.google.com, okta.com) evaluate as verified
+ PhishTank Feed (June–Aug    Verified Phish     6,500        1,300
+ 2026)                                                                 SSO (Next forms = 0). Five benign cloud portals used unlisted
+ OpenPhish Feed (Aug–Sept    Targeted Phish     3,500         700      regional auth gateways, producing the 5 cloud false positives.
+ 2026)
+ UNB-ISCX 2016 Archive       Benign Archive     6,000        1,200
+ Tranco / Google CrUX En-    Live Enterprise    4,000          800
+ terprise                                                              C. Workload Routing and Ablation Analysis
+ Aggregate Corpus            Balanced 50/50    20,000        4,000
+                                                               As detailed in Table III (Part A), the Benign Fast Path
+                                                            processed 49.30% of mixed traffic (1,972 URLs: 1,964 TN,
+completely disjoint from training, while 11.6% share high- 8 FN), Escalation processed 50.10% (2,004 URLs: 1,968 TP,
+reputation multi-tenant hosting platforms (e.g., github.io, 14 FP, 14 TN, 8 FN), and 24 URLs (0.60%) timed out to the
+pages.dev, azurewebsites.net, google.com). A quarantine fallback. Systematic ablation (Table II) demonstrates
+separate challenge set of 250 cloaked phishing URLs hosted that removing dynamic sandboxing drops cloaked recall to
+on legitimate cloud platforms and 250 matched benign cloud 4.8% (12/250). Removing the Forensic Engine (wf = 0)
+controls evaluated adversarial resilience.                  drops holdout recall from 99.20% to 90.05% (1,801/2,000
+                                                            TP, 199 FN) and cloaked recall to 87.2% (218/250), because
+                                                            dormant targets lose the forensic +0.10 boost required to cross
+        VI. R ESULTS AND E MPIRICAL E VALUATION
+                                                            τbenign = 0.35. Standalone dynamic sandboxing achieves 89.2%
+A. Overall Benchmark and Baseline Comparison                cloaked recall (223/250), as 218 external dropzone targets
+  On the 4,000-URL holdout set, SentinelNet achieves 99.25% trigger Npwd > 0 ∧ Next forms > 0, while 27 same-origin targets
+accuracy, 99.30% precision, 99.20% recall, 99.25% F1-score, without external calls remain below threshold.
+

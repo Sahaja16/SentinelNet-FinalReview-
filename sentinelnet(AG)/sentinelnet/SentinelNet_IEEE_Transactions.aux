@@ -1,0 +1,136 @@
+\relax 
+\citation{verizon2024dbir,apwg2024trends}
+\citation{zhang2021crawlphish,oest2020sunrise}
+\citation{ma2009beyond,sahoo2017malicious}
+\citation{zhang2021crawlphish,prasad2024phiusiil}
+\citation{oest2020sunrise,alrawi2024sok}
+\citation{alrawi2024sok,canali2011prophiler}
+\citation{canali2011prophiler}
+\citation{canali2011prophiler,provos2008all}
+\citation{zhang2021crawlphish}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{}\protected@file@percent }
+\citation{joshi2019using}
+\citation{ma2009beyond}
+\citation{sahoo2017malicious}
+\citation{canali2011prophiler}
+\citation{zhang2021crawlphish}
+\citation{lin2021phishpedia}
+\citation{li2024knowphish}
+\citation{urlscan2024}
+\citation{ma2009beyond}
+\citation{sahoo2017malicious}
+\citation{breiman2001random}
+\citation{le2018urlnet}
+\citation{prasad2024phiusiil}
+\citation{oest2020sunrise}
+\citation{zhang2021crawlphish}
+\citation{alrawi2024sok}
+\citation{canali2011prophiler}
+\citation{provos2008all}
+\citation{lin2021phishpedia}
+\citation{li2024knowphish}
+\citation{urlscan2024}
+\@writefile{toc}{\contentsline {section}{\numberline {II}Related Work}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-A}}Static URL-Based Phishing Detection}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-B}}Dynamic and Behavioral Sandbox Analysis}{2}{}\protected@file@percent }
+\citation{ribeiro2016why}
+\citation{lundberg2017unified}
+\citation{lundberg2020local}
+\citation{alsakarnah2026hybridizing}
+\citation{hargreaves2012automated,raza2024forensic}
+\citation{michelet2024chatgpt}
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Structured Comparison of Representative Prior Systems and SentinelNet}}{3}{}\protected@file@percent }
+\newlabel{tab:related_work}{{I}{3}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-C}}Hybrid and Multi-Source Detection Architectures}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-D}}Explainable AI and Digital Forensics in Cybersecurity}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-E}}Research Gap}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {III}Threat Model and Problem Formulation}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}Threat Model and Scope}{3}{}\protected@file@percent }
+\citation{rfc3986}
+\citation{fips1804}
+\citation{rfc3986,rfc1918,rfc6890}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}Formal Problem Formulation}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {IV}SentinelNet System Architecture}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}Layer 1: Input Preprocessing and Multi-Tier SSRF Guard}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}Layer 2A: Static Machine Learning Triage Channel}{4}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Architectural schematic of the SentinelNet framework. Incoming URLs undergo pre-flight SSRF filtering and concurrent dual-channel evaluation (33-D static lexical ML and isolated Docker Playwright sandbox). A deterministic FSM Decision Triage Module routes concordant benign links to the Fast Path (skipping forensic reconstruction while sealing raw artifacts with SHA-256) and escalates suspicious links to the Evidence Forensic Engine. Final verdicts are synthesized via Canonical Linear Evidence Fusion with Tripartite XAI.}}{5}{}\protected@file@percent }
+\newlabel{fig:arch}{{1}{5}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}Layer 2B: Isolated Docker Dynamic Sandbox Channel}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-D}}Layer 3: Deterministic Decision Triage Module (FSM)}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-E}}Layer 4A: High-Efficiency Benign Fast Path}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-F}}Layer 4B: Automated Evidence Forensic Engine}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-G}}Layer 5: Canonical Linear Evidence Fusion}{6}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Comprehensive Benchmark Dataset Composition}}{7}{}\protected@file@percent }
+\newlabel{tab:dataset}{{II}{7}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-H}}Layer 6 \& Layer 7: Tripartite XAI and Persistence}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {V}Experimental Setup and Benchmark Dataset}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-A}}Experimental Hardware and Environment}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-B}}Validation Protocol and Provenance}{7}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Quantitative Performance Benchmark on Holdout Set ($N = 4,000$ Balanced Disjoint URLs)}}{8}{}\protected@file@percent }
+\newlabel{tab:benchmark}{{III}{8}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Performance evaluation curves on the 4,000-URL holdout test set: (a) Receiver Operating Characteristic (ROC) curves, with SentinelNet achieving an AUC-ROC of 0.9984; (b) Precision-Recall (PR) curves, demonstrating high precision retention (PR-AUC = 0.9981) across operating thresholds.}}{8}{}\protected@file@percent }
+\newlabel{fig:roc_pr}{{2}{8}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Results and Empirical Evaluation}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-A}}Static ML Performance}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-B}}Dynamic Sandbox Findings and Cloud Control Evaluation}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-C}}Evidence Fusion Performance and Routing Cross-Tabulation}{9}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Confusion matrix of SentinelNet on the 4,000-URL holdout test set (2,000 benign, 2,000 phishing). The system achieves 1,986 True Negatives, 14 False Positives (0.70\%), 16 False Negatives (0.80\%), and 1,984 True Positives (99.20\% recall), confirming exactly 30 total classification errors.}}{9}{}\protected@file@percent }
+\newlabel{fig:cm}{{3}{9}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-D}}Comparative Evaluation: Same-System Risk Gating Sweep}{9}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces Post-Decision Workload Routing vs. Ground Truth Cross-Tabulation ($N = 4,000$)}}{10}{}\protected@file@percent }
+\newlabel{tab:crosstab}{{IV}{10}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Efficacy on 250 cloaked phishing URLs. Static classifiers and static-gated baselines ($\tau = 0.30$) detect only 4.8\% of attacks (12/250), as 238 links bypass dynamic emulation. SentinelNet's unconditional dual-channel architecture recovers 98.8\% of cloaked attacks (247/250).}}{10}{}\protected@file@percent }
+\newlabel{fig:cloaking}{{4}{10}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-E}}Systematic Component Ablation Study}{10}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-F}}Explainability Analysis}{10}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Tripartite Explainability Engine visualizations: (a) Static lexical feature attribution via Tree-SHAP computed in probability units, highlighting top predictive signals; (b) Calibrated dynamic behavioral rule weights assigning explicit penalties and mitigations (redirect weight calibrated to +0.10).}}{10}{}\protected@file@percent }
+\newlabel{fig:xai}{{5}{10}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-G}}Latency and Compute Resource Optimization}{10}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {V}{\ignorespaces Component Ablation Study on Holdout Set ($N = 4,000$) and Cloaked Subset ($N = 250$)}}{11}{}\protected@file@percent }
+\newlabel{tab:ablation}{{V}{11}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {VI}{\ignorespaces Latency and Compute Resource Breakdown by Pipeline Stage}}{11}{}\protected@file@percent }
+\newlabel{tab:latency}{{VI}{11}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Decision Triage dynamics: (a) FSM resolution convergence across iterations (86.5\% resolved on step 1, 12.9\% on step 2, 0.6\% on step 3); (b) Workload routing distribution across 4,000 holdout URLs (49.3\% Fast Path, 50.1\% Escalated, 0.6\% Insufficient Evidence).}}{11}{}\protected@file@percent }
+\newlabel{fig:fsm}{{6}{11}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Compute resource and latency optimization: (a) Wall-clock latency breakdown by pipeline stage; (b) Forensic CPU cycles (-78.4\%) and RAM heap allocation (-74.6\%) achieved by the Benign Fast Path compared to full forensic processing.}}{11}{}\protected@file@percent }
+\newlabel{fig:compute}{{7}{11}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-H}}Illustrative Incident Case Study: Evasive Credential Harvester}{11}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-I}}Detailed Residual Error Analysis}{11}{}\protected@file@percent }
+\citation{michelet2024chatgpt}
+\citation{agache2020firecracker}
+\bibcite{verizon2024dbir}{1}
+\@writefile{lot}{\contentsline {table}{\numberline {VII}{\ignorespaces Categorized Distribution of Residual Classification Errors on Holdout Set ($N = 4,000$)}}{12}{}\protected@file@percent }
+\newlabel{tab:errors}{{VII}{12}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Discussion and Limitations}{12}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VIII}Conclusion and Future Work}{12}{}\protected@file@percent }
+\bibcite{apwg2024trends}{2}
+\bibcite{zhang2021crawlphish}{3}
+\bibcite{oest2020sunrise}{4}
+\bibcite{ma2009beyond}{5}
+\bibcite{sahoo2017malicious}{6}
+\bibcite{prasad2024phiusiil}{7}
+\bibcite{alrawi2024sok}{8}
+\bibcite{canali2011prophiler}{9}
+\bibcite{provos2008all}{10}
+\bibcite{joshi2019using}{11}
+\bibcite{lin2021phishpedia}{12}
+\bibcite{li2024knowphish}{13}
+\bibcite{urlscan2024}{14}
+\bibcite{breiman2001random}{15}
+\bibcite{le2018urlnet}{16}
+\bibcite{ribeiro2016why}{17}
+\bibcite{lundberg2017unified}{18}
+\bibcite{lundberg2020local}{19}
+\bibcite{alsakarnah2026hybridizing}{20}
+\bibcite{hargreaves2012automated}{21}
+\bibcite{raza2024forensic}{22}
+\bibcite{michelet2024chatgpt}{23}
+\bibcite{rfc3986}{24}
+\bibcite{fips1804}{25}
+\bibcite{rfc1918}{26}
+\bibcite{rfc6890}{27}
+\bibcite{agache2020firecracker}{28}
+\@writefile{toc}{\contentsline {section}{References}{13}{}\protected@file@percent }
+\@writefile{loa}{\contentsline {algorithm}{\numberline {1}{\ignorespaces Deterministic Decision Triage and Evidence Routing Procedure}}{14}{}\protected@file@percent }
+\newlabel{alg:triage}{{1}{14}{}{}{}}
+\gdef \@abspage@last{14}

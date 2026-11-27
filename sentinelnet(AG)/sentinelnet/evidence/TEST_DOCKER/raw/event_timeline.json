@@ -1,0 +1,29 @@
+[
+  {
+    "id": "event-1",
+    "timestamp": "2026-09-19T06:55:59.417296+00:00",
+    "event_type": "navigation_started",
+    "description": "Dynamic sandbox initiated visit to https://httpbin.org/html",
+    "severity": "info",
+    "evidence_reference": "event_timeline.json:event-1",
+    "source": "browser"
+  },
+  {
+    "id": "event-2",
+    "timestamp": "2026-09-19T06:56:07.519997+00:00",
+    "event_type": "dom_content_loaded",
+    "description": "Page DOM loaded successfully: ''",
+    "severity": "info",
+    "evidence_reference": "event_timeline.json:event-2",
+    "source": "browser"
+  },
+  {
+    "id": "event-3",
+    "timestamp": "2026-09-19T06:56:07.806448+00:00",
+    "event_type": "sandbox_completed",
+    "description": "Sandbox execution concluded in 8.39s",
+    "severity": "info",
+    "evidence_reference": "event_timeline.json:event-3",
+    "source": "browser"
+  }
+]

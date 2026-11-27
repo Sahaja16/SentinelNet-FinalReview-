@@ -1,0 +1,54 @@
+{
+  "submitted_url": "https://www.amazon.com/",
+  "final_url": "https://www.amazon.com/",
+  "page_title": "",
+  "duration_seconds": 6.36,
+  "redirect_count": 0,
+  "redirect_chain": [
+    "https://www.amazon.com/"
+  ],
+  "network_request_count": 8,
+  "external_network_requests": 7,
+  "forms_detected": 0,
+  "external_forms": 0,
+  "password_fields": 0,
+  "payment_fields": 0,
+  "scripts_detected": 3,
+  "external_domains": [
+    "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com"
+  ],
+  "screenshot_saved": true,
+  "html_saved": true,
+  "forms_detail": [],
+  "scripts_detail": [
+    {
+      "src": "",
+      "is_inline": true,
+      "domain": ""
+    },
+    {
+      "src": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/challenge.js",
+      "is_inline": false,
+      "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com"
+    },
+    {
+      "src": "",
+      "is_inline": true,
+      "domain": ""
+    }
+  ],
+  "behavioral_actions": [
+    "Launched isolated sandbox session with authentic browser fingerprinting",
+    "Successfully reached landing URL (https://www.amazon.com/)",
+    "Simulated human mouse navigation and smooth vertical viewport scrolling",
+    "Allowed asynchronous client-side scripts, CSS rendering, and DOM mutations to complete",
+    "Captured full visual page rendering screenshot (1280x800 viewport)",
+    "Intercepted 0 runtime session cookies",
+    "Analyzed 0 interactive forms and 3 script tags"
+  ],
+  "cookies_count": 0,
+  "security_headers": {
+    "server": "CloudFront"
+  },
+  "error": null
+}

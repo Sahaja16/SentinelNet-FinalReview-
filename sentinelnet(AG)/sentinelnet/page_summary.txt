@@ -1,0 +1,28 @@
+=== PAGE 1 (Total lines: 82) ===
+  Top:    ['IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026', '1', 'SentinelNet: An Explainable Dual-Channel']
+  Bottom: ['cloaked phishing URLs where static models achieve only 4.8%', 'recall, SentinelNet preserves 98.8% detection recall (247/250) with', 'an enterprise weighted mean latency of 7.73 s.']
+
+=== PAGE 2 (Total lines: 135) ===
+  Top:    ['IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026', 'Static ML Channel', 'Candidate URL']
+  Bottom: ['IP 169.254.169.254 isolation), our threat model explicitly', 'SentinelNet operates as a pipeline of seven specialized layers', 'acknowledges realistic boundary evasion limits, including (Fig. 1):']
+
+=== PAGE 3 (Total lines: 196) ===
+  Top:    ['IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026', '3', 'TABLE II']
+  Bottom: ['When static risk, runtime dynamic indicators, and probe', 'evidence confirm a concordant low-risk verdict, the pipeline', 'terminates immediately. The Benign Fast Path preserves']
+
+=== PAGE 4 (Total lines: 227) ===
+  Top:    ['IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026', '4', '\x006\x00H\x00Q\x00W\x00L\x00Q\x00H\x00O\x001\x00H\x00W\x00\x03\x00+\x00R\x00O\x00G\x00R\x00X\x00W\x00\x03\x00(\x00Y\x00D\x00O\x00X\x00D\x00W\x00L\x00R\x00Q\x00\x03\x00&\x00R\x00Q\x00I\x00X\x00V\x00L\x00R\x00Q\x00\x03\x000\x00D\x00W\x00U\x00L\x00[']
+  Bottom: ['and GridFS forensic payloads into MongoDB (0.08 s Fast Path, Rforensic ≥ 0.50). Combined via (4): Rfused = 0.30(Rstatic ≥', '0.50 s Escalated Path).', '0.850)+0.50(0.0)+0.20(Rforensic ≥ 0.500) ≥ 0.255+0.100 =']
+
+=== PAGE 5 (Total lines: 251) ===
+  Top:    ['IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026', '5', 'TABLE III']
+  Bottom: ['(b) Latency breakdown and compute savings', 'Fig. 3. Explainability and resource profiles: (a) Static Tree-SHAP attributions and dynamic behavioral risk impact coefficients; (b) Pipeline wall-clock latency', 'and compute resource reduction achieved by the Benign Fast Path.']
+
+=== PAGE 6 (Total lines: 135) ===
+  Top:    ['IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026', 'TABLE IV', 'L ATENCY AND R ESOURCE B REAKDOWN ACROSS 5 G ROUPED P IPELINE']
+  Bottom: ['intelligence,” urlscan GmbH, 2024. [Online]. Available: https://urlscan.io', '[15] L. Breiman, “Random forests,” Machine Learning, vol. 45, no. 1, pp.', '5–32, 2001.']
+
+=== PAGE 7 (Total lines: 27) ===
+  Top:    ['IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY, VOL. XX, NO. XX, OCTOBER 2026', '[16] H. Le, Q. Pham, D. Sahoo, and S. C. H. Hoi, “URLNet: Learning a', 'URL representation with deep learning for malicious URL detection,”']
+  Bottom: ['48, Suppl., Art. no. 301683, 2024.', '[24] A. Agache et al., “Firecracker: Lightweight virtualization for serverless', 'applications,” in Proc. USENIX NSDI, 2020, pp. 419–434.']
+

@@ -1,0 +1,116 @@
+\relax 
+\citation{verizon2024dbir,apwg2024trends}
+\citation{zhang2021crawlphish,oest2020sunrise}
+\citation{zhang2021crawlphish}
+\citation{ma2009beyond,sahoo2017malicious,prasad2024phiusiil}
+\citation{alrawi2024sok}
+\citation{canali2011prophiler}
+\citation{provos2008all}
+\citation{ma2009beyond}
+\citation{sahoo2017malicious}
+\citation{joshi2019using}
+\citation{le2018urlnet}
+\citation{canali2011prophiler,provos2008all}
+\citation{urlscan2024}
+\citation{canali2011prophiler}
+\citation{zhang2021crawlphish}
+\citation{lin2021phishpedia}
+\citation{li2024knowphish}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{}\protected@file@percent }
+\newlabel{sec:intro}{{I}{1}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {II}Related Work}{1}{}\protected@file@percent }
+\newlabel{sec:related_work}{{II}{1}{}{}{}}
+\citation{hargreaves2012automated,raza2024forensic}
+\citation{ribeiro2016why,lundberg2017unified,alsakarnah2026hybridizing}
+\citation{michelet2024chatgpt}
+\citation{lundberg2020local}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Architectural overview of SentinelNet. Layer~1 enforces SSRF and DNS pre-flight safety. Layer~2 executes 33-D static lexical ML and isolated Playwright container sandboxing concurrently. Layer~3 evaluates multi-channel concordance via a 3-iteration FSM: concordant low-risk links route to the Layer~4A Benign Fast Path (bypassing forensic compilation), whereas ambiguous or malicious links escalate to Layer~4B for full timeline reconstruction and IOC graph extraction. Layer~5 computes tripartite canonical evidence fusion, and Layers~6--7 generate Tree-SHAP explanations and persistent evidentiary archives.}}{2}{}\protected@file@percent }
+\newlabel{fig:architecture}{{1}{2}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {III}Threat Model and Problem Formulation}{2}{}\protected@file@percent }
+\newlabel{sec:threat_model}{{III}{2}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}Threat Model and Operational Scope}{2}{}\protected@file@percent }
+\newlabel{subsec:threat_scope}{{\mbox  {III-A}}{2}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Comprehensive Benchmark Dataset Composition}}{2}{}\protected@file@percent }
+\newlabel{tab:dataset}{{I}{2}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}Formal Problem Formulation}{2}{}\protected@file@percent }
+\newlabel{subsec:formulation}{{\mbox  {III-B}}{2}{}{}{}}
+\newlabel{eq:confidence}{{1}{2}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {IV}SentinelNet System Architecture}{2}{}\protected@file@percent }
+\newlabel{sec:architecture}{{IV}{2}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}Layer 1: Input Preprocessing and SSRF Prevention}{2}{}\protected@file@percent }
+\newlabel{subsec:layer1}{{\mbox  {IV-A}}{2}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Quantitative Performance Benchmark and Component Ablation on Holdout Set ($N = 4,000$) and Cloaked Challenge Set ($N = 250$)}}{3}{}\protected@file@percent }
+\newlabel{tab:benchmark}{{II}{3}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}Layer 2A: Static Machine Learning Triage Channel}{3}{}\protected@file@percent }
+\newlabel{subsec:layer2a}{{\mbox  {IV-B}}{3}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}Layer 2B: Isolated Docker Dynamic Sandbox Channel}{3}{}\protected@file@percent }
+\newlabel{subsec:layer2b}{{\mbox  {IV-C}}{3}{}{}{}}
+\newlabel{eq:dynamic}{{2}{3}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-D}}Layer 3: Deterministic Decision Triage Module}{3}{}\protected@file@percent }
+\newlabel{subsec:layer3}{{\mbox  {IV-D}}{3}{}{}{}}
+\@writefile{loa}{\contentsline {algorithm}{\numberline {1}{\ignorespaces Deterministic Decision Triage Procedure}}{3}{}\protected@file@percent }
+\newlabel{alg:triage}{{1}{3}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-E}}Layer 4A: High-Efficiency Benign Fast Path}{3}{}\protected@file@percent }
+\newlabel{subsec:layer4a}{{\mbox  {IV-E}}{3}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Empirical evaluation across the 4,000 holdout dataset and 250 cloaked phishing challenge set: (a) ROC (AUC = 0.9984) and PR (AUC = 0.9981) curves; (b) Normalized confusion matrix showing exactly 30 errors (1,986 TN, 14 FP, 16 FN, 1,984 TP); (c) Phishing recall on 250 cloaked targets across standalone models and SentinelNet.}}{4}{}\protected@file@percent }
+\newlabel{fig:empirical_eval}{{2}{4}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-F}}Layer 4B: Automated Evidence Forensic Engine}{4}{}\protected@file@percent }
+\newlabel{subsec:layer4b}{{\mbox  {IV-F}}{4}{}{}{}}
+\newlabel{eq:forensic}{{3}{4}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-G}}Layer 5: Canonical Linear Evidence Fusion}{4}{}\protected@file@percent }
+\newlabel{subsec:layer5}{{\mbox  {IV-G}}{4}{}{}{}}
+\newlabel{eq:fusion}{{4}{4}{}{}{}}
+\newlabel{eq:verdict}{{5}{4}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-H}}Layers 6 \& 7: Tripartite XAI and Persistence}{4}{}\protected@file@percent }
+\newlabel{subsec:layer6_7}{{\mbox  {IV-H}}{4}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {V}Experimental Setup and Benchmark Dataset}{4}{}\protected@file@percent }
+\newlabel{sec:setup}{{V}{4}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Results and Empirical Evaluation}{4}{}\protected@file@percent }
+\newlabel{sec:results}{{VI}{4}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-A}}Overall Benchmark and Baseline Comparison}{4}{}\protected@file@percent }
+\newlabel{subsec:benchmark_results}{{\mbox  {VI-A}}{4}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-B}}Adversarial Cloaking and Matched Cloud Controls}{4}{}\protected@file@percent }
+\newlabel{subsec:cloaking}{{\mbox  {VI-B}}{4}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Post-Decision Workload Routing \& Residual Classification Error Distribution ($N = 4,000$)}}{5}{}\protected@file@percent }
+\newlabel{tab:routing_and_errors}{{III}{5}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-C}}Workload Routing and Ablation Analysis}{5}{}\protected@file@percent }
+\newlabel{subsec:ablation_routing}{{\mbox  {VI-C}}{5}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-D}}Explainability, Latency, and Case Study}{5}{}\protected@file@percent }
+\newlabel{subsec:explain_latency}{{\mbox  {VI-D}}{5}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Explainability and resource profiles: (a) Static Tree-SHAP attributions and dynamic behavioral risk impact coefficients; (b) Pipeline wall-clock latency and compute resource reduction achieved by the Benign Fast Path.}}{5}{}\protected@file@percent }
+\newlabel{fig:xai_and_resources}{{3}{5}{}{}{}}
+\citation{agache2020firecracker}
+\bibcite{verizon2024dbir}{1}
+\bibcite{apwg2024trends}{2}
+\bibcite{zhang2021crawlphish}{3}
+\bibcite{oest2020sunrise}{4}
+\bibcite{ma2009beyond}{5}
+\bibcite{sahoo2017malicious}{6}
+\bibcite{prasad2024phiusiil}{7}
+\bibcite{alrawi2024sok}{8}
+\bibcite{canali2011prophiler}{9}
+\bibcite{provos2008all}{10}
+\bibcite{joshi2019using}{11}
+\bibcite{lin2021phishpedia}{12}
+\bibcite{li2024knowphish}{13}
+\bibcite{urlscan2024}{14}
+\bibcite{breiman2001random}{15}
+\bibcite{le2018urlnet}{16}
+\bibcite{ribeiro2016why}{17}
+\bibcite{lundberg2017unified}{18}
+\bibcite{lundberg2020local}{19}
+\bibcite{alsakarnah2026hybridizing}{20}
+\bibcite{hargreaves2012automated}{21}
+\bibcite{raza2024forensic}{22}
+\bibcite{michelet2024chatgpt}{23}
+\bibcite{agache2020firecracker}{24}
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces Latency and Resource Breakdown Across 5 Grouped Pipeline Stages}}{6}{}\protected@file@percent }
+\newlabel{tab:latency}{{IV}{6}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-E}}Residual Error Distribution}{6}{}\protected@file@percent }
+\newlabel{subsec:residual_errors}{{\mbox  {VI-E}}{6}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Discussion and Limitations}{6}{}\protected@file@percent }
+\newlabel{sec:discussion}{{VII}{6}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VIII}Conclusion and Future Work}{6}{}\protected@file@percent }
+\newlabel{sec:conclusion}{{VIII}{6}{}{}{}}
+\@writefile{toc}{\contentsline {section}{References}{6}{}\protected@file@percent }
+\gdef \@abspage@last{6}

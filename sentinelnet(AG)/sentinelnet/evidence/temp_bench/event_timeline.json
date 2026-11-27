@@ -1,0 +1,29 @@
+[
+  {
+    "id": "event-1",
+    "timestamp": "2026-09-18T07:09:28.345369+00:00",
+    "event_type": "navigation_started",
+    "description": "Dynamic sandbox initiated visit to https://www.wikipedia.org/",
+    "severity": "info",
+    "evidence_reference": "event_timeline.json:event-1",
+    "source": "browser"
+  },
+  {
+    "id": "event-2",
+    "timestamp": "2026-09-18T07:09:32.464861+00:00",
+    "event_type": "dom_content_loaded",
+    "description": "Page DOM loaded successfully: 'Wikipedia'",
+    "severity": "info",
+    "evidence_reference": "event_timeline.json:event-2",
+    "source": "browser"
+  },
+  {
+    "id": "event-3",
+    "timestamp": "2026-09-18T07:09:33.556762+00:00",
+    "event_type": "sandbox_completed",
+    "description": "Sandbox execution concluded in 5.21s",
+    "severity": "info",
+    "evidence_reference": "event_timeline.json:event-3",
+    "source": "browser"
+  }
+]
