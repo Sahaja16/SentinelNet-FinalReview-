@@ -194,8 +194,8 @@ def test_end_to_end_controlled_form():
         assert record.status == "COMPLETED"
         assert record.sandbox.forms_detected == 1
         assert record.sandbox.password_fields == 1
-        assert record.decision_agent.final_decision == "SUSPICIOUS"
-        assert record.decision_agent.routing_path == "SUSPICIOUS_REVIEW"
+        assert record.decision_agent.final_decision == "MALICIOUS"
+        assert record.decision_agent.routing_path == "EVIDENCE_AGENT_ESCALATED"
 
 def test_end_to_end_insufficient_evidence_investigation():
     from unittest.mock import patch

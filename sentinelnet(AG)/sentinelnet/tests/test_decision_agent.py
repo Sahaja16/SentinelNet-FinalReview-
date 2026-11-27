@@ -199,8 +199,8 @@ def test_decision_agent_homoglyph_typosquatting_malicious():
     )
     decision = agent.run()
 
-    assert decision.final_decision == "SUSPICIOUS"
-    assert decision.classification == "SUSPICIOUS"
-    assert decision.routing_path == "SUSPICIOUS_REVIEW"
-    assert decision.risk_score >= 0.30
+    assert decision.final_decision == "MALICIOUS"
+    assert decision.classification == "MALICIOUS"
+    assert decision.routing_path == "EVIDENCE_AGENT_ESCALATED"
+    assert decision.risk_score >= 0.70
     assert "homoglyph" in decision.reasoning_summary.lower() or "typosquatting" in decision.reasoning_summary.lower()

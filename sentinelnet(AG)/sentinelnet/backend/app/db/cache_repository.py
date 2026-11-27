@@ -107,11 +107,15 @@ def get_cached_url_scan(url_hash: str) -> Optional[Dict[str, Any]]:
 
         # Check model version compatibility
         doc_model_version = doc.get("model_version")
-        if doc_model_version and doc_model_version != MODEL_VERSION:
+        if doc_model_version != MODEL_VERSION:
             logger.info(
                 f"Cache invalidated for url_hash={url_hash} due to model version mismatch: "
-                f"cache={doc_model_version}, current={MODEL_VERSION}"
+                f"cache={doc_model_version or 'missing'}, current={MODEL_VERSION}"
             )
+            try:
+                col.delete_one({"_id": doc["_id"]})
+            except Exception as de:
+                logger.warning(f"Could not remove stale cache record for {url_hash}: {de}")
             return None
 
         doc["_id"] = str(doc["_id"])

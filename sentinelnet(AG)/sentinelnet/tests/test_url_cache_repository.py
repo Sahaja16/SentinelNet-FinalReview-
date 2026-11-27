@@ -96,6 +96,37 @@ def test_explicit_expiration_validation():
     test_hash = "test_expired_hash_xyz999"
     clear_url_cache(test_hash)
 
+
+@pytest.mark.parametrize("cached_model_version", ["3.0.0-evidence-fusion", None])
+def test_stale_model_version_cache_is_invalidated(cached_model_version):
+    test_hash = f"test_stale_model_version_{cached_model_version or 'missing'}"
+    clear_url_cache(test_hash)
+    now = datetime.now(timezone.utc)
+    col = get_url_cache_collection()
+    document = {
+        "normalized_url": "https://stale-cache.example/login",
+        "url_hash": test_hash,
+        "original_url": "https://stale-cache.example/login",
+        "final_url": "https://stale-cache.example/login",
+        "classification": "SUSPICIOUS",
+        "risk_score": 0.6,
+        "confidence_score": 0.8,
+        "static_features": {},
+        "dynamic_features": {},
+        "decision_reasons": ["Old fusion result"],
+        "evidence_references": {},
+        "scanned_at": now,
+        "expires_at": now + timedelta(hours=1),
+        "feature_schema_version": FEATURE_SCHEMA_VERSION,
+        "scan_status": "COMPLETED",
+    }
+    if cached_model_version is not None:
+        document["model_version"] = cached_model_version
+    col.insert_one(document)
+
+    assert get_cached_url_scan(test_hash) is None
+    assert col.count_documents({"url_hash": test_hash}) == 0
+
     col = get_url_cache_collection()
     past_time = datetime.now(timezone.utc) - timedelta(hours=2)
 

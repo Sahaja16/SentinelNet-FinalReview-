@@ -68,5 +68,5 @@ CACHE_ENABLED = os.getenv("CACHE_ENABLED", "true").lower() in ("true", "1", "yes
 CACHE_TTL_MALICIOUS_SECONDS = int(os.getenv("CACHE_TTL_MALICIOUS_SECONDS", "3600"))     # 1 hour
 CACHE_TTL_SUSPICIOUS_SECONDS = int(os.getenv("CACHE_TTL_SUSPICIOUS_SECONDS", "1800"))   # 30 minutes
 CACHE_TTL_BENIGN_SECONDS = int(os.getenv("CACHE_TTL_BENIGN_SECONDS", "86400"))         # 24 hours
-MODEL_VERSION = os.getenv("MODEL_VERSION", "3.0.0-evidence-fusion")
+MODEL_VERSION = os.getenv("MODEL_VERSION", "3.1.0-corroborated-phishing")
 FEATURE_SCHEMA_VERSION = os.getenv("FEATURE_SCHEMA_VERSION", "1.1.0")

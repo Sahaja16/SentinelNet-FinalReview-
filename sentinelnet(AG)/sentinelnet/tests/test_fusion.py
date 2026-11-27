@@ -99,3 +99,100 @@ def test_fusion_risk_increases_with_observed_url_signals():
 
     assert high.fused_risk_score > low.fused_risk_score
     assert high.threat_factors
+
+
+def test_fusion_escalates_high_model_score_with_credential_exfiltration():
+    static = StaticAnalysisResult(
+        prediction="PHISHING",
+        phishing_probability=0.9171,
+        benign_probability=0.0829,
+        features={"credential_word_count": 2, "length_url": 44},
+    )
+    sandbox = SandboxResult(
+        executed=True,
+        status="SUCCESS",
+        browser_started=True,
+        page_content_captured=True,
+        network_capture_available=True,
+        forms_detected=1,
+        password_fields=1,
+        external_forms=1,
+        network_request_count=5,
+    )
+
+    fused = fuse_available_evidence(
+        "http://portal-login-secure.example.com/login",
+        static,
+        sandbox,
+    )
+
+    assert fused.final_classification == "MALICIOUS"
+    assert fused.fused_risk_score == pytest.approx(0.70)
+    assert any(factor["name"] == "Corroborated phishing indicators" for factor in fused.threat_factors)
+    assert any("raised the fused risk" in reason for reason in fused.major_reasons)
+
+
+def test_fusion_escalates_strong_model_with_multiple_credential_url_terms():
+    static = StaticAnalysisResult(
+        prediction="PHISHING",
+        phishing_probability=0.9011,
+        benign_probability=0.0989,
+        features={"credential_word_count": 3, "length_url": 41},
+    )
+    sandbox = SandboxResult(
+        executed=False,
+        status="FAILED",
+        error="Browser unavailable",
+    )
+
+    fused = fuse_available_evidence(
+        "http://secure-bank-verify.example.com/login",
+        static,
+        sandbox,
+    )
+
+    assert fused.final_classification == "MALICIOUS"
+    assert fused.fused_risk_score >= 0.70
+
+
+def test_fusion_escalates_protected_brand_homoglyph_impersonation():
+    static = StaticAnalysisResult(
+        prediction="BENIGN",
+        phishing_probability=0.362,
+        benign_probability=0.638,
+        features={"brand_word_count": 1, "length_url": 22},
+    )
+    sandbox = SandboxResult(
+        executed=False,
+        status="FAILED",
+        error="Browser unavailable",
+    )
+
+    fused = fuse_available_evidence("https://www.paypa1.com", static, sandbox)
+
+    assert fused.final_classification == "MALICIOUS"
+    assert fused.fused_risk_score >= 0.70
+    assert any(
+        factor["name"] == "Corroborated phishing indicators"
+        and factor["observed_value"]["homoglyph_typosquatting"]
+        for factor in fused.threat_factors
+    )
+
+
+def test_fusion_does_not_escalate_unconfirmed_brand_similarity():
+    static = StaticAnalysisResult(
+        prediction="BENIGN",
+        phishing_probability=0.362,
+        benign_probability=0.638,
+        features={"brand_word_count": 1, "length_url": 22},
+    )
+    sandbox = SandboxResult(
+        executed=False,
+        status="FAILED",
+        error="Browser unavailable",
+    )
+
+    fused = fuse_available_evidence("https://paypal-support.example.com", static, sandbox)
+
+    assert fused.final_classification != "MALICIOUS"
+    assert not any(factor["name"] == "Corroborated phishing indicators" for factor in fused.threat_factors)

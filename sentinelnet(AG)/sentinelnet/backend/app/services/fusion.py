@@ -338,6 +338,42 @@ def fuse_available_evidence(
         data.setdefault("normalized_weight", 0.0)
         data.setdefault("contribution", 0.0)
 
+    credential_url_terms = int(static_features.get("credential_word_count", 0) or 0)
+    brand_impersonation = any(
+        factor["name"] == "Brand impersonation pattern"
+        for factor in factors
+    )
+    homoglyph_typosquatting = any(
+        factor["name"] == "Brand impersonation pattern"
+        and factor["observed_value"].get("pattern") == "homoglyph_typosquatting"
+        for factor in factors
+    )
+    credential_exfiltration = bool(
+        sandbox_result
+        and _sandbox_observed(sandbox_result)
+        and sandbox_result.password_fields > 0
+        and sandbox_result.external_forms > 0
+    )
+    html_credential_exfiltration = bool(
+        html_captured
+        and int(html_features.get("html_password_field_count", 0) or 0) > 0
+        and int(html_features.get("html_has_external_form_action", 0) or 0) > 0
+    )
+    corroborated_phishing = bool(
+        homoglyph_typosquatting
+        or (
+            model_score is not None
+            and (
+                (float(model_score) >= 0.85 and credential_url_terms >= 2)
+                or (float(model_score) >= 0.75 and brand_impersonation)
+                or (
+                    float(model_score) >= 0.75
+                    and (credential_exfiltration or html_credential_exfiltration)
+                )
+            )
+        )
+    )
+
     decisive: List[Tuple[str, str]] = []
     for name, data in available:
         value = float(data["score"])
@@ -399,7 +435,34 @@ def fuse_available_evidence(
         or html_captured
         or sandbox_quality > 0
         or model_is_decisive
+        or homoglyph_typosquatting
     )
+    if evidence_sufficient and corroborated_phishing and risk_score is not None:
+        escalation = max(0.0, 0.70 - risk_score)
+        risk_score = max(risk_score, 0.70)
+        _add_factor(
+            factors,
+            "Corroborated phishing indicators",
+            {
+                "model_probability": round(float(model_score), 4),
+                "credential_url_terms": credential_url_terms,
+                "brand_impersonation": brand_impersonation,
+                "homoglyph_typosquatting": homoglyph_typosquatting,
+                "credential_exfiltration": credential_exfiltration or html_credential_exfiltration,
+            },
+            (
+                "A homoglyph/typosquatting pattern matches a protected brand on a non-official hostname."
+                if homoglyph_typosquatting
+                else "A strong phishing model score is corroborated by credential-focused URL, brand impersonation, or off-domain credential form evidence."
+            ),
+            escalation,
+            "Evidence fusion",
+        )
+        reasons_for_escalation = (
+            "Corroborated phishing indicators raised the fused risk to the malicious threshold."
+        )
+    else:
+        reasons_for_escalation = None
     classification = (
         _classification(risk_score)
         if evidence_sufficient
@@ -412,6 +475,8 @@ def fuse_available_evidence(
     ]
     if sandbox_result and sandbox_result.error:
         reasons.append(f"Dynamic analysis {sandbox_result.status.lower()}: {sandbox_result.error}")
+    if reasons_for_escalation:
+        reasons.append(reasons_for_escalation)
     if not available:
         reasons.append("No usable evidence channels were available for a risk estimate.")
     elif not evidence_sufficient:
