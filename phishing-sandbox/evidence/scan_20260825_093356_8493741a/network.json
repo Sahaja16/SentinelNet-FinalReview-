@@ -1,0 +1,37 @@
+[
+    {
+        "timestamp": "2026-08-25T09:33:57.686828+00:00",
+        "url": "https://www.amazon.com/",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "www.amazon.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:33:58.014250+00:00",
+        "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/challenge.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:33:58.662957+00:00",
+        "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/inputs?client=browser",
+        "method": "GET",
+        "resource_type": "fetch",
+        "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:33:58.946806+00:00",
+        "url": "blob:https://www.amazon.com/6bb31081-d762-4fee-961a-2a81edf716df",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": ""
+    },
+    {
+        "timestamp": "2026-08-25T09:33:59.020520+00:00",
+        "url": "https://1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com/1c5c1ecf7303/d6a7a58005ec/04c5ab18cd2d/mp_verify",
+        "method": "POST",
+        "resource_type": "fetch",
+        "domain": "1c5c1ecf7303.e10058c8.ap-south-1.token.awswaf.com"
+    }
+]

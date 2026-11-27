@@ -1,0 +1,6 @@
+{
+    "scan_id": "scan_20260816_134338_49fc7b10",
+    "submitted_url": "https://www.microsoft.com",
+    "error": "'Response' object has no attribute 'redirected_from'",
+    "timestamp": "20260816_134338"
+}

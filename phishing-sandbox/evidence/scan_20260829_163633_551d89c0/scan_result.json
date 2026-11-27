@@ -1,0 +1,176 @@
+{
+    "scan_id": "scan_20260829_163633_551d89c0",
+    "scan_started_at": "20260829_163633",
+    "scan_completed_at": "2026-08-29T16:36:40.815080+00:00",
+    "submitted_url": "http://paypa1-secure-login.verify-account.com/signin",
+    "final_url": "http://paypa1-secure-login.verify-account.com/signin",
+    "page_title": "",
+    "url_length": 52,
+    "uses_https": false,
+    "redirect_count": 0,
+    "redirect_chain": [
+        "http://paypa1-secure-login.verify-account.com/signin"
+    ],
+    "final_domain": "paypa1-secure-login.verify-account.com",
+    "final_domain_changed": false,
+    "total_links": 0,
+    "external_links": 0,
+    "external_link_ratio": 0,
+    "total_forms": 0,
+    "external_forms": 0,
+    "password_fields": 0,
+    "email_fields": 0,
+    "username_fields": 0,
+    "payment_fields": 0,
+    "login_related_fields": 0,
+    "total_scripts": 0,
+    "external_scripts": 0,
+    "total_network_requests": 3,
+    "unique_network_domains": 2,
+    "external_network_domains": 1,
+    "download_count": 0,
+    "downloads": [],
+    "page_text_length": 248,
+    "urgency_word_count": 1,
+    "credential_word_count": 1,
+    "event_timeline": [
+        {
+            "timestamp": "2026-08-29T16:36:33.150319+00:00",
+            "event": "scan_started",
+            "details": {
+                "scan_id": "scan_20260829_163633_551d89c0",
+                "url": "http://paypa1-secure-login.verify-account.com/signin"
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:34.968128+00:00",
+            "event": "browser_starting",
+            "details": {
+                "browser": "chromium",
+                "headless": true
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:36.441050+00:00",
+            "event": "browser_started",
+            "details": {
+                "browser": "chromium"
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:36.764119+00:00",
+            "event": "navigation_started",
+            "details": {
+                "url": "http://paypa1-secure-login.verify-account.com/signin"
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:37.015555+00:00",
+            "event": "navigation_completed",
+            "details": {
+                "submitted_url": "http://paypa1-secure-login.verify-account.com/signin",
+                "final_url": "http://paypa1-secure-login.verify-account.com/signin",
+                "redirect_count": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:37.019484+00:00",
+            "event": "page_loaded",
+            "details": {
+                "url": "http://paypa1-secure-login.verify-account.com/signin",
+                "title": "",
+                "domain": "paypa1-secure-login.verify-account.com"
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:40.473781+00:00",
+            "event": "screenshot_created",
+            "details": {
+                "file": "screenshot.png"
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:40.753530+00:00",
+            "event": "html_saved",
+            "details": {
+                "file": "page.html"
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:40.783883+00:00",
+            "event": "links_analyzed",
+            "details": {
+                "total_links": 0,
+                "external_links": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:40.788565+00:00",
+            "event": "forms_analyzed",
+            "details": {
+                "total_forms": 0,
+                "external_forms": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:40.803656+00:00",
+            "event": "form_fields_analyzed",
+            "details": {
+                "password_fields": 0,
+                "email_fields": 0,
+                "username_fields": 0,
+                "payment_fields": 0,
+                "login_related_fields": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:40.807610+00:00",
+            "event": "scripts_analyzed",
+            "details": {
+                "total_scripts": 0,
+                "external_scripts": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:40.815022+00:00",
+            "event": "page_text_analyzed",
+            "details": {
+                "page_text_length": 248,
+                "urgency_word_count": 1,
+                "credential_word_count": 1
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:40.815069+00:00",
+            "event": "network_analysis_completed",
+            "details": {
+                "total_requests": 3,
+                "unique_domains": 2,
+                "external_domains": 1
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:40.815074+00:00",
+            "event": "download_analysis_completed",
+            "details": {
+                "download_count": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-29T16:36:40.815077+00:00",
+            "event": "scan_completed",
+            "details": {
+                "scan_id": "scan_20260829_163633_551d89c0",
+                "final_url": "http://paypa1-secure-login.verify-account.com/signin"
+            }
+        }
+    ],
+    "evidence": {
+        "scan_directory": "scan_20260829_163633_551d89c0",
+        "screenshot": "screenshot.png",
+        "page_html": "page.html",
+        "network_log": "network.json",
+        "event_timeline": "event_timeline.json",
+        "downloads_directory": "downloads/"
+    }
+}

@@ -1,0 +1,1668 @@
+[
+    {
+        "timestamp": "2026-08-16T15:01:59.695090+00:00",
+        "url": "https://www.microsoft.com/",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:01:59.905053+00:00",
+        "url": "https://www.microsoft.com/en-in",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.128162+00:00",
+        "url": "https://rum.hlx.page/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "rum.hlx.page"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.128882+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine/page/base.ACSHASHf9f0062b1dfdc0b83030b55540e5008f.min.css",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.129262+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine/themes/store.ACSHASH94d661eddae45b14c9f57e0b79a7fe67.min.css",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.129558+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine/page/web-components.ACSHASHe4bcd693aea4756a2a970d28ce83902f.min.css",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.129893+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-env/base.ACSHASH8cd32d1ad0be8a1a9b98c8f1eda1aae6.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.130134+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-uhf.ACSHASHf9f2395c582fa601707b7a5dfae9f05f.min.css",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.130454+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-polyfills.ACSHASHtrue.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.130786+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-jquery.ACSHASH75d0cb3e9ff9fee40f5ce5fd93c17fb2.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.131067+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-jquery-cookie.ACSHASH5c75a4fa9fb3503322f8a0c9dd51512d.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.131389+00:00",
+        "url": "https://www.microsoft.com/msonecloudapi/assets/reimaginesharedhead.css",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.131642+00:00",
+        "url": "https://www.microsoft.com/msonecloudapi/assets/reimaginesharedhead.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.131893+00:00",
+        "url": "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/Semibold/latest.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "c.s-microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.132143+00:00",
+        "url": "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/normal/latest.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "c.s-microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.132408+00:00",
+        "url": "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/Bold/latest.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "c.s-microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.132864+00:00",
+        "url": "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/semilight/latest.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "c.s-microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.133266+00:00",
+        "url": "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/light/latest.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "c.s-microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.144867+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/exp-analytics/v1.ACSHASHbf7b336dbb370c984e1bf59b1a980d86.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.145358+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/exp-cookiecomp/v1.ACSHASHa238861e6209e4e02576ddf5d1749c8b.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.145661+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/content/universalheader/v1/universalheader/clientlibs/site.ACSHASHba88550b05d37722ac0b4ce30f3c4d6c.min.css",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.145957+00:00",
+        "url": "https://uhf.microsoft.com/statics/20260701.14.10/css/style-BpBYj3rT.css",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "uhf.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.146337+00:00",
+        "url": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "uhf.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.146651+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/content/universalheader/v1/universalheader/clientlibs/site.ACSHASHd9c9fd98fe2a540a7662eb6492aa9c30.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.146999+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/media/v1.ACSHASH17332505f167d53b243162d5866b117f.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.147340+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Desktop-Surface-Family-Pro-Snapdragon-13in-12Ed-Laptop-15in-8Ed-Black-Platinum-Homepage?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3840&hei=2160&qlt=85&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.147742+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/content/dynamic-price/v1/dynamic-price/clientlibs/sites.ACSHASH21a62deda101598fd74a61798e99114e.min.css",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.148075+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/content/dynamic-price/v1/dynamic-price/clientlibs/sites.ACSHASHa26d031bf8c00f082570666bfff25659.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.148402+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/tag/tag/v1.ACSHASH4092cc653506dad47948ab0f8b32b17a.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.148743+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button-group/v1.ACSHASH8a4586498ddd8aa4211f9a4717fbea4b.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.149009+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/button/v1.ACSHASHa603fad724ae5c1427d1400b43fa9f1b.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.149231+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-site.ACSHASHa567686753af50a244e7587f9b688a45.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.149403+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/components/content/reimagine/foundational/action/v1/action/clientlib/site.ACSHASH319be30bf70cf1a150e8493f9464d7d1.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.149553+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/heading-block/v1.ACSHASH3c6283ad723572fd59255d1fd6069c0d.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.149719+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/hero/hero-featured-slider/hero-featured-slider-item/v1.ACSHASH18bb508876139057f7ea11c060abe1ae.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.149876+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/carousel/carousel-item/v1.ACSHASHc3c99d21e65766673700ceff183ba1a8.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.150039+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Desktop-M365-Icon-Bounce-Premium-Left?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3840&hei=2160&qlt=85&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.150408+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/indicator/indicator/v1.ACSHASH6d5f5cc9916fda261b865fd721e3a29d.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.150703+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/carousel/carousel-indicator/v1.ACSHASH4526cb597ba8d11c36d74de1686ae2da.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.150987+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/icon/v1.ACSHASH221a0ab9d3cf85c4c87975b5bc8a8b8f.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.151255+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/carousel/carousel/v1.ACSHASH7a7f56b444d7ff0409ca0714b166a970.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.151623+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/layout/layout/v1.ACSHASH758458e7ab1da1d7106979cab0c8b9fa.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.152062+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/components/dialog-fields/reimagine/foundational/carousel/carousel/v1/carousel/utils/site.ACSHASH166d1eae54c77a2428160a7caa93c4e2.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.152356+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/components/content/reimagine/foundational/carousel/carousel/v1/carousel/clientlibs/site.ACSHASHaf3c682323ce13b8ca35ba42fd2bf14c.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.152632+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/hero/hero-featured-slider/hero-featured-slider/v1.ACSHASH028367b4e26e449b4ece8c91fc00171b.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.152922+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/secondary-nav/secondary-nav/v1.ACSHASHf4dde3fe1dcc5fb435f78afb10a208d9.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.153232+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/secondary-nav/secondary-nav-item/v1.ACSHASH8327131de8be9a16d7a04fd8108b5fa4.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.153469+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/base/ui-shell/v1.ACSHASH5aa4df788485c5c53194b4e8730f9740.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.153755+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/components/content/reimagine/blade/hero/quicklinks/v1/quicklinks/clientlibs.ACSHASHdee8f1d326213f9a847b828432bbf981.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.154019+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/text-block/v1.ACSHASHe3ca8a48cebdccf561bae590a4060aa9.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.154349+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-feature/v1.ACSHASH233674385be4c61f5636270f810b8d9a.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.154611+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card-grid/featured/v2.ACSHASHe92d7e3f91d4f3a46a4e388b5af8f0d9.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.154847+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/card/card-banner/v1.ACSHASHfdfc8aa11012426165badd1587374e6b.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.155060+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/banner/banner-featured/v1.ACSHASHf10439532e7282937d773988e224efd2.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.155279+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/link/v1.ACSHASH519891faa8ae56af10dd107efc7601a9.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.155688+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/mcaps-facebook-logo?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.156352+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/badge/v1.ACSHASHea44ade90239a7168c373041f9a2aba8.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.156942+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/mcaps-X-black?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.157514+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/youtube_red?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.157966+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/utility/logo-footer/v1.ACSHASHd23527d869f92a1567e9b54ce7614a05.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.158593+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-web-components/back-to-top/v1.ACSHASH1c7abdd372fa2ffa71e91a6c76ce22a8.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.159219+00:00",
+        "url": "https://uhf.microsoft.com/statics/20260701.14.10/js/entry.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "uhf.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.159896+00:00",
+        "url": "https://wcpstatic.microsoft.com/mscc/lib/v2/wcp-consent.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "wcpstatic.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.160877+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-env/publisher.ACSHASHcd629aed3cfa3b0e32904897f5959c98.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.161229+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-utils.ACSHASH2e8da8c9230bc7589ee557f90d9f8431.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.161510+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-telemetry.ACSHASHfe54a3aa6dde8517facbe2e2f7d40c93.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.162470+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine-csp.ACSHASHbbc1d812f5e6f9afa757a7bfa6b782e9.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.163253+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/embed-thirdparty.ACSHASH27de1aa1215463b126ed9a49430c4872.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.163635+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/clientlib-httpclient.ACSHASH4c7363f4b035919c15b941fe063a27f2.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.163921+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-cookieconsent.ACSHASHc892f451b0c4db9c8ab2601a427c9b2c.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.164151+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/featurecontrol.ACSHASHf120033122e43a4cb0b53bb306afc5dc.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.164485+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/custom-oneds.ACSHASH2b7224aac4ea4007cb4436ebcdc8cec8.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.164884+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/cookie-compliance-manager.ACSHASHd471cafc5d23f4577f5cf2676dcc276a.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.165175+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/cascade.component.authoring/clientlibs/clientlib-uhf.ACSHASH51647d1996247d663b110906f8aa8200.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.165460+00:00",
+        "url": "https://www.microsoft.com/msonecloudapi/assets/reimaginesharedbody.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.165725+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/content/chat/v1/chat/clientlibs/storeassistant-copilot.ACSHASH660372aaf600cdf7190f4b92c267192a.min.css",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.166040+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/content/chat/v1/chat/clientlibs/storeassistant-copilot.ACSHASHf68c40cefc8d4f2cce00974e0b3d2542.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.432384+00:00",
+        "url": "https://www.clarity.ms/tag/rcwvv0hsnp",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.clarity.ms"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.455355+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/media/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.488999+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/tag/tag/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.489478+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/button-group/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.489792+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/button/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.495772+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/heading-block/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.496247+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/blades/hero/hero-featured-slider/hero-featured-slider-item/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.496609+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/carousel/carousel-item/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.497031+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/indicator/indicator/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.497361+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/carousel/carousel-indicator/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.497803+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/icon/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.498156+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/carousel/carousel/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.498506+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/base/layout/layout/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.507852+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/blades/hero/hero-featured-slider/hero-featured-slider/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.510497+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/secondary-nav/secondary-nav/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.511116+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/secondary-nav/secondary-nav-item/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.511920+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/examples/base/ui-shell/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.563594+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine/page/base/resources/fonts/segoe-sans/west-european/latest.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.564334+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Apps?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.564856+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Xbox-Controller?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.565457+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Apps?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.565818+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Tablet?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.572221+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/tag.const-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.573026+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/surface.styles-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.573376+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/pagination-item.const-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.573651+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util1-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.599537+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-Soft-CP-OneDriveCampaignRefresh-2?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=800&hei=450&qlt=85&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.600132+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Digital-Content-Xbox-Game-Pass-Oct25?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=800&hei=450&qlt=85&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.600633+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-XSX-CP-Xbox-Series-X?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=800&hei=450&qlt=85&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.601011+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-XSS-CP-Xbox-Series-S-Evergreen?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=800&hei=450&qlt=85&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.601335+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Card-Horizontal-Windows-11-Business-Transformation?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3840&hei=2160&qlt=95&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.602304+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Reimagine-Surface-Family-Pro-Intel-13in-12Ed-Laptop-13in-1Ed-13pt8in-15in-8Ed-Platinum-Black-Keyboa-NmNXFcYtm9?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=800&hei=450&qlt=85&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.602819+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Microsoft-365-Copilot-COMMR-0625?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=800&hei=450&qlt=85&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.603197+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Microsoft-AI?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=800&hei=450&qlt=85&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.603463+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Windows-11-Business?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=800&hei=450&qlt=85&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.603682+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Card-Horizontal-AI-Sustainability-Less-Plastic?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3840&hei=2160&qlt=95&fit=constrain",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.603879+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/text-block/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.604056+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/card/card-feature/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.604528+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/blades/card-grid/featured/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.604988+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/card/card-banner/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.605498+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/blades/banner/banner-featured/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.606000+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/link/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.606366+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/badge/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.606701+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/blades/utility/logo-footer/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.607058+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/back-to-top/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.609109+00:00",
+        "url": "https://uhf.microsoft.com/statics/20260701.14.10/js/index-CGEgLIW_.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "uhf.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.609469+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/link.styles-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.609851+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/fill-color.mixin-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.610179+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/vfi-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.610675+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/i18nMixin-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.611682+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/secondary-nav-item.const-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.612088+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util6-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.613330+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util20-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.613680+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util8-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.617955+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/scrollslider/scrollslider-item/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.637883+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/carousel.const-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.638196+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/utils-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.638526+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/tabs.styles-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.638829+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/tab-compound.viewport.styles-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.642785+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util2-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.643041+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/scrollslider/scrollslider/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.643241+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util18-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.643428+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util10-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.643701+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util4-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.647046+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/base/elements/surface-element/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.647310+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util9-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.647535+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/divider/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.647807+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util7-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.651751+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/spacing-tokens.const-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.652079+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/base/layout/layout-column/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.652422+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util19-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.710722+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util13-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.711229+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/dropdown/dropdown/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.711628+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/dropdown/dropdown-trigger/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.712232+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/menu-list/menu-list/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.712646+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/sticky/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.713019+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/footnote.const-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.719978+00:00",
+        "url": "https://scripts.clarity.ms/0.8.70-beta/clarity.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "scripts.clarity.ms"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.750997+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/store/clientlibs/clientlib-reimagine/page/base/resources/fonts/segoe-sans/west-european/latest.ttf",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.752482+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/card-base.styles-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.756353+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/show-more-show-less.mixin-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.797279+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/transitions-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.806530+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/dropdown-trigger.const-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.812261+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/container.styles-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.829714+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util17-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.830155+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/tabs/tab/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.830401+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/tabs/tab-panel/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.830683+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/pill/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.831029+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util11-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.902746+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/util5-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.927268+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/input/input/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.976340+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/components/list-item/index-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:00.976947+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/store/clientlibs/clientlib-web-components/reimagine-resources/resources/js/latest/checkbox.styles-v1.35.0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.189909+00:00",
+        "url": "https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/semibold/latest.woff2",
+        "method": "GET",
+        "resource_type": "font",
+        "domain": "c.s-microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.454242+00:00",
+        "url": "https://uhf-exp-fd-gbcrdgggfbggh0g3.b02.azurefd.net/api/v1/tas",
+        "method": "GET",
+        "resource_type": "fetch",
+        "domain": "uhf-exp-fd-gbcrdgggfbggh0g3.b02.azurefd.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.455750+00:00",
+        "url": "https://www.microsoft.com/store/buy/cartcount",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.488583+00:00",
+        "url": "https://uhf.microsoft.com/statics/20260701.14.10/js/index-CoTcO_uA.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "uhf.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.489106+00:00",
+        "url": "https://uhf.microsoft.com/statics/20260701.14.10/js/client-Dd_gH7f0.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "uhf.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.489460+00:00",
+        "url": "https://uhf.microsoft.com/statics/20260701.14.10/js/MeControl-BIy_idq7.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "uhf.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.667260+00:00",
+        "url": "https://www.clarity.ms/tag/rcwvv0hsnp",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.clarity.ms"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.693828+00:00",
+        "url": "https://www.microsoft.com/cascadeauth/store/account/silentauth?auth=default",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.706442+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/microsoft/components/structure/page/clientlibs/visitor.ACSHASHb62afce26e7190363962d16ddaa42321.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.706802+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/microsoft/components/structure/page/clientlibs/experimentation.ACSHASH312c76058a871d54d367898c995c2fd5.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.720097+00:00",
+        "url": "https://www.microsoft.com/echo/etc.clientlibs/microsoft/components/structure/page/clientlibs/embed-partnerscripts.ACSHASH1ce21d38f84f2986b3a781f27298cfca.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.720617+00:00",
+        "url": "https://www.microsoft.com/etc.clientlibs/microsoft/clientlibs/clientlib-thirdparty/v83.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.721234+00:00",
+        "url": "https://uhf.microsoft.com/statics/20260701.14.10/js/index-CuY0u_Xq.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "uhf.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.842755+00:00",
+        "url": "https://uhf.microsoft.com/statics/20260701.14.10/js/Index-rMmMtAfu.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "uhf.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.858773+00:00",
+        "url": "https://dpm.demdex.net/id?d_visid_ver=5.4.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=EA76ADE95776D2EC7F000101%40AdobeOrg&d_nsid=0&ts=1786892521854",
+        "method": "GET",
+        "resource_type": "xhr",
+        "domain": "dpm.demdex.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.870170+00:00",
+        "url": "https://login.microsoftonline.com/consumers/oauth2/v2.0/authorize?client_id=10fa57ef-4895-4ab2-872c-8c3613d4f7fb&redirect_uri=https%3A%2F%2Fwww.microsoft.com%2Fcascadeauth%2Faccount%2Fsignin-oidc&response_type=code&prompt=none&scope=openid%20profile%20offline_access&code_challenge=WjO7a_7hB_oI6E1MFdfbDwD-6Qd5ZI7nNF7BxYxMGXk&code_challenge_method=S256&response_mode=form_post&nonce=639224893222559539.ZGU2ZTc1MTYtZDkwZi00ZDVlLWIyNDEtZmQ5M2E0NzZjMTY1ZjVhNzZiZjktOWMzZC00OWU4LTgxODAtMDU5YWJjMzA3ODY5&client_info=1&x-client-brkrver=IDWeb.3.9.2.0&claims=%7B%22compact%22%3A%7B%22name%22%3A%7B%22essential%22%3Atrue%7D%7D%7D&state=CfDJ8D3-29LeNclHm6awBmgkPjkAe4RHw03IR7zUxfnrdmxYBidQe0Z6cGw1PJGI-lWFoEt-ydiWD3M6e6fXCPs5Y0jPIQGO45wURNc1TKC9xthqRPDNBVsBVPBKlfHLgPSBd_DXTFtyoV5RSPngWZBU5Hkc7TZ9Rz4HJoyatuR05ws3JljyrliQYc-6DrL9LkSuI9olRfJIMjW9IMLarnwtQ4sB8ZCFVx-T22yzQtp-VTU2a7IJhsnP4ZjrCFKnbFf54f6Clvpig3Y2ocRqaxdNw75pHp3Xjy3AJkOWUyYINLMwnoG3Oq8jPql22Jddywpntzw2lSItGdeQTmXtIhCkF_14NnPFiJ4Pg6mdkqEGRyjGQDdT1rGK7hKl2ec7fRP5YniOlfwk8eJm8fJ8JaF0-cSYPoiB5CTCNEcH0ykgG4eM2NXdWuAZFWcwdcQEKOk8vlJtZ0ALwYXHogNHvOQDNJ9rE1TqYIDdge3SFkGUQVs6r7XeN_gtdsoVEaq3FvZhtP58dUX4JZ4jtH2FAfcqTRo&x-client-SKU=ID_NET8_0&x-client-ver=8.11.0.0",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "login.microsoftonline.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.890105+00:00",
+        "url": "https://www.googletagmanager.com/gtag/js?id=923371515",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.googletagmanager.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.942928+00:00",
+        "url": "https://bat.bing.com/bat.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "bat.bing.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.943435+00:00",
+        "url": "https://www.facebook.com/tr?id=1770559986549030&ev=PixelInitialized&dpo=LDU&dpoco=0&dpost=0&ts=1786892521924",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.facebook.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.943809+00:00",
+        "url": "https://www.facebook.com/tr?id=undefined&ev=PixelInitialized&dpo=LDU&dpoco=0&dpost=0&ts=1786892521924",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.facebook.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.944214+00:00",
+        "url": "https://www.facebook.com/tr?id=1770559986549030&ev=PageView&dpo=LDU&dpoco=0&dpost=0&ts=1786892521924",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.facebook.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.944558+00:00",
+        "url": "https://www.facebook.com/tr?id=undefined&ev=PageView&dpo=LDU&dpoco=0&dpost=0&ts=1786892521924",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.facebook.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.945000+00:00",
+        "url": "https://px.ads.linkedin.com/collect/?pid=7850&fmt=gif",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "px.ads.linkedin.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.945336+00:00",
+        "url": "https://pixel.everesttech.net/px2/4249?px_evt=t&ev_AdobeAC2_Store_SiteEngagement=0&ev_transid=&ut1=&ut2=en&ut3=in&cachebuster=27282767",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "pixel.everesttech.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.945635+00:00",
+        "url": "https://rtd-tm.everesttech.net/creative2/?advId=168868&pxId=t0CD9q1RAmNeo6rJc0xo&ut1=&ut2=en&ut3=in&cachebuster=27282767",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "rtd-tm.everesttech.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.945981+00:00",
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/923371515/?guid=ON&script=0&url=www.microsoft.com%2Fen-in&data=ecomm_pagetype%3Dother",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "googleads.g.doubleclick.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:01.946657+00:00",
+        "url": "https://p.clarity.ms/collect",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "p.clarity.ms"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.079987+00:00",
+        "url": "https://msftenterprise.sc.omtrdc.net/id?d_visid_ver=5.4.0&d_fieldgroup=A&mcorgid=EA76ADE95776D2EC7F000101%40AdobeOrg&mid=91521318099831781102879597619628993838&cl=34190000&ts=1786892522050",
+        "method": "GET",
+        "resource_type": "xhr",
+        "domain": "msftenterprise.sc.omtrdc.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.080974+00:00",
+        "url": "https://target.microsoft.com/rest/v1/delivery?client=microsoftmscompoc&sessionId=36ca738acb044f389945108b41c1d791&version=2.11.8",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "target.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.121575+00:00",
+        "url": "https://browser.events.data.microsoft.com/OneCollector/1.0/?cors=true&content-type=application/x-json-stream&w=0",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "browser.events.data.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.153258+00:00",
+        "url": "https://login.live.com/oauth20_authorize.srf?client_id=10fa57ef-4895-4ab2-872c-8c3613d4f7fb&scope=openid+profile+offline_access&redirect_uri=https%3a%2f%2fwww.microsoft.com%2fcascadeauth%2faccount%2fsignin-oidc&response_type=code&state=CfDJ8D3-29LeNclHm6awBmgkPjkAe4RHw03IR7zUxfnrdmxYBidQe0Z6cGw1PJGI-lWFoEt-ydiWD3M6e6fXCPs5Y0jPIQGO45wURNc1TKC9xthqRPDNBVsBVPBKlfHLgPSBd_DXTFtyoV5RSPngWZBU5Hkc7TZ9Rz4HJoyatuR05ws3JljyrliQYc-6DrL9LkSuI9olRfJIMjW9IMLarnwtQ4sB8ZCFVx-T22yzQtp-VTU2a7IJhsnP4ZjrCFKnbFf54f6Clvpig3Y2ocRqaxdNw75pHp3Xjy3AJkOWUyYINLMwnoG3Oq8jPql22Jddywpntzw2lSItGdeQTmXtIhCkF_14NnPFiJ4Pg6mdkqEGRyjGQDdT1rGK7hKl2ec7fRP5YniOlfwk8eJm8fJ8JaF0-cSYPoiB5CTCNEcH0ykgG4eM2NXdWuAZFWcwdcQEKOk8vlJtZ0ALwYXHogNHvOQDNJ9rE1TqYIDdge3SFkGUQVs6r7XeN_gtdsoVEaq3FvZhtP58dUX4JZ4jtH2FAfcqTRo&response_mode=form_post&nonce=639224893222559539.ZGU2ZTc1MTYtZDkwZi00ZDVlLWIyNDEtZmQ5M2E0NzZjMTY1ZjVhNzZiZjktOWMzZC00OWU4LTgxODAtMDU5YWJjMzA3ODY5&prompt=none&code_challenge=1j6ualioPfYl7d-AischhxqDC2xraLjNtNcroI_-xWs&code_challenge_method=S256&x-client-SKU=ID_NET8_0&x-client-Ver=8.11.0.0&uaid=9f131449b6da434b984aa249bdaebb2c&msproxy=1&issuer=mso&tenant=consumers&ui_locales=en-US&client_info=1&epctrc=R3m1Zsi9zbWGR4fyyAcgdulOhcsM0YR3Z3K2QDNJOiw%3d0%3a1%3aCANARY%3aBMlDYV6eOAMMqMRjQwNhbVA2ecDirF74wAdjEfAyQyg%3d&epct=PAQABDgEAAAAdDD7nC9b5Q7JPd_okEQRFRXZvU3RzQXJ0aWZhY3RzCAAAAAAAf6JDQHWgDnStwsDCoBJMlXlv5wAGt5SZViyqvPDfK5KlGtVCd22MUhHNnYRcIwWrQozTqn4JPrr2RR95QT9i_Le0II7Uyjvp0Q55Ks1zlu3-27GMMBrUdFuSQv7uuOX14pqaywXf5mXarr0iVmPfXPdgxsUSgQ3ILLsy-jwsdAyHvMSSXE3MK37ysCOGHRM52cZDrgr2jxi6jga6cc-fnCAA&jshs=0&claims=%7b%22compact%22%3a%7b%22name%22%3a%7b%22essential%22%3atrue%7d%7d%7d",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "login.live.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.303878+00:00",
+        "url": "https://www.google.com/pagead/1p-user-list/923371515/?guid=ON&script=0&url=www.microsoft.com%2Fen-in&data=ecomm_pagetype%3Dother&is_vtc=1&cid=CAQS0wEAEQoqgbZ-5Fv2GYZi9IKy4b24MVJruL3_N1aU9VF0wb1Mcr4DaO5z9BlasJTZ5VTItTfDKKmADnwMQK31x2PC-25NhsanbavkwRlDKPY_K2uza5o3QeYMPlQzEZHNc-o-4vUbLj2qi1OeIAuU8qJ3pNVwPpny_l7Yp4Ru2pnH2VtoFi98eEoIR07kPJcpB_A9TlsDZzHkQ0tBf5nHXnCnLMUJQr6jmt7XS5T9i8LJsTT42ZPt7lOEhDBl7wlomxbOz4ZzNlYM9f5kWA0oxyF0iTQy&random=3225719662",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.395225+00:00",
+        "url": "https://bat.bing.com/p/action/4000034.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "bat.bing.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.544160+00:00",
+        "url": "https://bat.bing.com/p/conversions/t/4000034?insights=1",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "bat.bing.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.545472+00:00",
+        "url": "https://bat.bing.com/action/0?ti=4000034&Ver=2&mid=4c574ed5-2fdf-4f49-a996-4a8104a6baf6&bo=1&sid=7012fef0998311f1943173b47b18bf72&vid=70134780998311f195fcbfcc00606cbf&vids=1&msclkid=N&pi=0&lg=en-US&sw=1280&sh=720&sc=24&nwd=1&tl=Microsoft%20%E2%80%93%20AI,%20Cloud,%20Productivity,%20Computing,%20Gaming%20%26%20Apps&p=https%3A%2F%2Fwww.microsoft.com%2Fen-in&r=&lt=1957&pt=1786892519684,,,0,217,217,217,217,217,217,,217,381,391,409,1432,1791,1957,,,&pn=0,1&evt=pageLoad&sv=2&cdb=AQAQ&rn=23059",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "bat.bing.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.547399+00:00",
+        "url": "https://px.ads.linkedin.com/collect/?pid=7850&fmt=gif&cookiesTest=true",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "px.ads.linkedin.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.730124+00:00",
+        "url": "https://bat.bing.com/p/conversions/s/0.8.69",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "bat.bing.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.783790+00:00",
+        "url": "https://www.google.co.in/pagead/1p-user-list/923371515/?guid=ON&script=0&url=www.microsoft.com%2Fen-in&data=ecomm_pagetype%3Dother&is_vtc=1&cid=CAQS0wEAEQoqgbZ-5Fv2GYZi9IKy4b24MVJruL3_N1aU9VF0wb1Mcr4DaO5z9BlasJTZ5VTItTfDKKmADnwMQK31x2PC-25NhsanbavkwRlDKPY_K2uza5o3QeYMPlQzEZHNc-o-4vUbLj2qi1OeIAuU8qJ3pNVwPpny_l7Yp4Ru2pnH2VtoFi98eEoIR07kPJcpB_A9TlsDZzHkQ0tBf5nHXnCnLMUJQr6jmt7XS5T9i8LJsTT42ZPt7lOEhDBl7wlomxbOz4ZzNlYM9f5kWA0oxyF0iTQy&random=3225719662&ipr=y",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.google.co.in"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.832328+00:00",
+        "url": "https://www.linkedin.com/px/li_sync?redirect=https%3A%2F%2Fpx.ads.linkedin.com%2Fcollect%2F%3Fpid%3D7850%26fmt%3Dgif%26cookiesTest%3Dtrue%26liSync%3Dtrue",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "www.linkedin.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.881005+00:00",
+        "url": "https://scripts.clarity.ms/0.8.69/clarity.context.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "scripts.clarity.ms"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:02.957386+00:00",
+        "url": "https://www.microsoft.com/cascadeauth/account/signin-oidc",
+        "method": "POST",
+        "resource_type": "document",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:03.057064+00:00",
+        "url": "https://p.clarity.ms/collect",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "p.clarity.ms"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:03.058960+00:00",
+        "url": "https://bat.bing.com/p/conversions/c/p",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "bat.bing.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:03.109436+00:00",
+        "url": "https://www.microsoft.com/cascadeauth/store/account/silentauth?auth=None",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:03.222003+00:00",
+        "url": "https://px.ads.linkedin.com/collect/?pid=7850&fmt=gif&cookiesTest=true&liSync=true",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "px.ads.linkedin.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:03.507981+00:00",
+        "url": "https://c.clarity.ms/c.gif",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "c.clarity.ms"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:03.508825+00:00",
+        "url": "https://www.microsoft.com/discex/usc/lib/universalchat.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:03.509397+00:00",
+        "url": "https://cdnssl.clicktale.net/www32/ptc/05d32363-d534-4d93-9b65-cde674775e71.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "cdnssl.clicktale.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:03.592125+00:00",
+        "url": "https://www.microsoft.com/discex/usc/lib/storeassistant.universalstore.min.css",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:03.593105+00:00",
+        "url": "https://www.microsoft.com/discex/usc/lib/storeassistant.universalstore.min.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:03.826653+00:00",
+        "url": "https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=93780432599A44FC8D1D8CC397F97E31&RedC=c.clarity.ms&MXFR=26223DE92536623A2C422A5E21366C95",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "c.bing.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:03.862580+00:00",
+        "url": "https://cdnssl.clicktale.net/ptc/05d32363-d534-4d93-9b65-cde674775e71.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "cdnssl.clicktale.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.248862+00:00",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/New-Avatar-Model-2025-61x12px",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "cdn-dynmedia-1.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.250282+00:00",
+        "url": "https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=93780432599A44FC8D1D8CC397F97E31&MUID=05BC7C942FDA6A3F10CB6B232EB76B73",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "c.clarity.ms"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.273016+00:00",
+        "url": "https://browser.events.data.microsoft.com/OneCollector/1.0/?cors=true&content-type=application/x-json-stream&w=2",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "browser.events.data.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.302043+00:00",
+        "url": "https://cdnssl.clicktale.net/pcc/05d32363-d534-4d93-9b65-cde674775e71.js?DeploymentConfigName=main&Version=1",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "cdnssl.clicktale.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.302505+00:00",
+        "url": "https://cdnssl.clicktale.net/www/bridge-WR110.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "cdnssl.clicktale.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.319019+00:00",
+        "url": "https://dc.services.visualstudio.com/v2/track",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "dc.services.visualstudio.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.399376+00:00",
+        "url": "https://c.az.clicktale.net/pageview?cw=1&happid=4231853209&t=Microsoft%20%E2%80%93%20AI%2C%20Cloud%2C%20Productivity%2C%20Computing%2C%20Gaming%20%26%20Apps&ex=&dt=171&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fwww.microsoft.com%2Fen-in&dr=&dw=1280&dh=3672&ww=1280&wh=720&sw=1280&sh=720&uu=bc82bde0-50cf-acac-a616-01f1ea98b5eb&sn=1&hd=1786892524&v=15.241.4%2Bfix-b1b1c00a&pid=2422&pn=1&fvt=1786892524360&fvurl=https%3A%2F%2Fwww.microsoft.com%2Fen-in&cvt=1786892524384&ct=0",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "c.az.clicktale.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.399927+00:00",
+        "url": "https://static.hj.contentsquare.net/c/hotjar-6627002.js",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "static.hj.contentsquare.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.454516+00:00",
+        "url": "https://c.az.clicktale.net/pageEvent?value=H4sIAAAAAAAAAwsIcVZwD%2FV0UahRMDBNMTYyNjPWTTE1NtE1SbE01rVMMjPVTU5JNTM3MTc3TTU3BAC5OujJLwAAAA%3D%3D&ct=2&isETR=false&isCustomHashId=false&v=15.241.4%2Bfix-b1b1c00a&pid=2422&pn=1&sn=1&uu=bc82bde0-50cf-acac-a616-01f1ea98b5eb&happid=4231853209&t=Microsoft%20%E2%80%93%20AI%2C%20Cloud%2C%20Productivity%2C%20Computing%2C%20Gaming%20%26%20Apps&fvt=1786892524360&fvurl=https%3A%2F%2Fwww.microsoft.com%2Fen-in&url=https%3A%2F%2Fwww.microsoft.com%2Fen-in&sw=1280&sh=720&cvt=1786892524421&r=041885",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "c.az.clicktale.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.454843+00:00",
+        "url": "https://c.az.clicktale.net/pageEvent?value=H4sIAAAAAAAAA3POz0vLTLdSyE3MzAMAMN2qZAwAAAA%3D&ct=2&isETR=false&isCustomHashId=false&v=15.241.4%2Bfix-b1b1c00a&pid=2422&pn=1&sn=1&uu=bc82bde0-50cf-acac-a616-01f1ea98b5eb&happid=4231853209&t=Microsoft%20%E2%80%93%20AI%2C%20Cloud%2C%20Productivity%2C%20Computing%2C%20Gaming%20%26%20Apps&fvt=1786892524360&fvurl=https%3A%2F%2Fwww.microsoft.com%2Fen-in&url=https%3A%2F%2Fwww.microsoft.com%2Fen-in&sw=1280&sh=720&cvt=1786892524422&r=430634",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "c.az.clicktale.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.461929+00:00",
+        "url": "https://c.az.clicktale.net/dvar?v=15.241.4%2Bfix-b1b1c00a&pid=2422&pn=1&sn=1&uu=bc82bde0-50cf-acac-a616-01f1ea98b5eb&happid=4231853209&t=Microsoft%20%E2%80%93%20AI%2C%20Cloud%2C%20Productivity%2C%20Computing%2C%20Gaming%20%26%20Apps&fvt=1786892524360&fvurl=https%3A%2F%2Fwww.microsoft.com%2Fen-in&url=https%3A%2F%2Fwww.microsoft.com%2Fen-in&sw=1280&sh=720&cvt=1786892524459&dv=H4sIAAAAAAAAA6tWCghxjncvzUxRslIyME0xNjI2M9ZNMTU20TVJsTTWtUwyM9VNTkk1MzcxNzdNNTdUqgUAotlAIzMAAAA%3D&ct=2&r=596980",
+        "method": "GET",
+        "resource_type": "image",
+        "domain": "c.az.clicktale.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.694605+00:00",
+        "url": "https://k.af.clicktale.net/v2/recording?rt=5&v=15.241.4%2Bfix-b1b1c00a&pid=2422&pn=1&sn=1&uu=bc82bde0-50cf-acac-a616-01f1ea98b5eb&let=1786892524427&rst=1786892524423&ri=1&ct=2",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "k.af.clicktale.net"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:04.759295+00:00",
+        "url": "https://browser.events.data.microsoft.com/OneCollector/1.0/?cors=true&content-type=application/x-json-stream&w=0",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "browser.events.data.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:05.078677+00:00",
+        "url": "https://p.clarity.ms/collect",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "p.clarity.ms"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:05.282847+00:00",
+        "url": "https://browser.events.data.microsoft.com/OneCollector/1.0/?cors=true&content-type=application/x-json-stream&ext.intweb.msfpc=GUID%3D3bdab9af09434e638c7844991df8bf14%26HASH%3D3bda%26LV%3D202608%26V%3D4%26LU%3D1786892524869&w=0",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "browser.events.data.microsoft.com"
+    },
+    {
+        "timestamp": "2026-08-16T15:02:07.325518+00:00",
+        "url": "https://browser.events.data.microsoft.com/OneCollector/1.0/?cors=true&content-type=application/x-json-stream&ext.intweb.msfpc=GUID%3D3bdab9af09434e638c7844991df8bf14%26HASH%3D3bda%26LV%3D202608%26V%3D4%26LU%3D1786892524869&w=0",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "browser.events.data.microsoft.com"
+    }
+]

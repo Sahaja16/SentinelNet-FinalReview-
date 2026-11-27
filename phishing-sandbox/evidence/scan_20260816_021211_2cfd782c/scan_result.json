@@ -1,0 +1,42 @@
+{
+    "scan_id": "scan_20260816_021211_2cfd782c",
+    "scan_started_at": "20260816_021211",
+    "submitted_url": "https://example.com",
+    "final_url": "https://example.com/",
+    "page_title": "Example Domain",
+    "url_length": 19,
+    "uses_https": true,
+    "redirect_count": 0,
+    "redirect_chain": [
+        "https://example.com/"
+    ],
+    "final_domain": "example.com",
+    "final_domain_changed": false,
+    "total_links": 1,
+    "external_links": 1,
+    "external_link_ratio": 1.0,
+    "total_forms": 0,
+    "external_forms": 0,
+    "password_fields": 0,
+    "email_fields": 0,
+    "username_fields": 0,
+    "payment_fields": 0,
+    "login_related_fields": 0,
+    "total_scripts": 0,
+    "external_scripts": 0,
+    "total_network_requests": 1,
+    "unique_network_domains": 1,
+    "external_network_domains": 0,
+    "download_count": 0,
+    "downloads": [],
+    "page_text_length": 129,
+    "urgency_word_count": 0,
+    "credential_word_count": 0,
+    "evidence": {
+        "scan_directory": "scan_20260816_021211_2cfd782c",
+        "screenshot": "screenshot.png",
+        "page_html": "page.html",
+        "network_log": "network.json",
+        "downloads_directory": "downloads/"
+    }
+}

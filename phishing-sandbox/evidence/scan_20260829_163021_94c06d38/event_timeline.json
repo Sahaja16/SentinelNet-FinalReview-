@@ -1,0 +1,132 @@
+[
+    {
+        "timestamp": "2026-08-29T16:30:21.424128+00:00",
+        "event": "scan_started",
+        "details": {
+            "scan_id": "scan_20260829_163021_94c06d38",
+            "url": "https://www.wikipedia.org"
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:22.040674+00:00",
+        "event": "browser_starting",
+        "details": {
+            "browser": "chromium",
+            "headless": true
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:22.657309+00:00",
+        "event": "browser_started",
+        "details": {
+            "browser": "chromium"
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:23.066503+00:00",
+        "event": "navigation_started",
+        "details": {
+            "url": "https://www.wikipedia.org"
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:29.967815+00:00",
+        "event": "navigation_completed",
+        "details": {
+            "submitted_url": "https://www.wikipedia.org",
+            "final_url": "https://www.wikipedia.org/",
+            "redirect_count": 0
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:29.975749+00:00",
+        "event": "page_loaded",
+        "details": {
+            "url": "https://www.wikipedia.org/",
+            "title": "Wikipedia",
+            "domain": "www.wikipedia.org"
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:30.371710+00:00",
+        "event": "screenshot_created",
+        "details": {
+            "file": "screenshot.png"
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:30.480519+00:00",
+        "event": "html_saved",
+        "details": {
+            "file": "page.html"
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:30.545669+00:00",
+        "event": "links_analyzed",
+        "details": {
+            "total_links": 376,
+            "external_links": 375
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:30.550647+00:00",
+        "event": "forms_analyzed",
+        "details": {
+            "total_forms": 1,
+            "external_forms": 0
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:30.573823+00:00",
+        "event": "form_fields_analyzed",
+        "details": {
+            "password_fields": 0,
+            "email_fields": 0,
+            "username_fields": 0,
+            "payment_fields": 0,
+            "login_related_fields": 0
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:30.577677+00:00",
+        "event": "scripts_analyzed",
+        "details": {
+            "total_scripts": 2,
+            "external_scripts": 0
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:30.583699+00:00",
+        "event": "page_text_analyzed",
+        "details": {
+            "page_text_length": 2022,
+            "urgency_word_count": 0,
+            "credential_word_count": 0
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:30.583768+00:00",
+        "event": "network_analysis_completed",
+        "details": {
+            "total_requests": 5,
+            "unique_domains": 1,
+            "external_domains": 0
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:30.583772+00:00",
+        "event": "download_analysis_completed",
+        "details": {
+            "download_count": 0
+        }
+    },
+    {
+        "timestamp": "2026-08-29T16:30:30.583774+00:00",
+        "event": "scan_completed",
+        "details": {
+            "scan_id": "scan_20260829_163021_94c06d38",
+            "final_url": "https://www.wikipedia.org/"
+        }
+    }
+]

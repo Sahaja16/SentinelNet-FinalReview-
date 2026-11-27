@@ -1,0 +1,205 @@
+[
+    {
+        "timestamp": "2026-08-25T09:36:53.060501+00:00",
+        "url": "https://www.google.com/",
+        "method": "GET",
+        "resource_type": "document",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:53.610320+00:00",
+        "url": "https://www.google.com/xjs/_/ss/k=xjs.hd.wW0SxS5V_Rs.L.W.O/am=AAAEgAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAhgAAAABgAIAAAAAAAAIAQMRABAAgAAAAAAAA4QAAAIABAAAAAAAAAAAAAAAAAIAAAIAAAAAAAAAAAIAAAAAAAAAAAAAEAAAAAAJAABQAAAAABQAAAAAAAAABAAAAAAAAIAQEAAAAAAAAAAAAABAAAAAAAAAAAACBAUAABAAAYQQAAAAAAAAAAAAAAAAAAAAAAAAARAIkAAACAAAAAEAAAAAAAAIAhBAEAAIUQMCCAAAAAAAEAAsAAAAAAAAAEAAEIAAAAAAAAAAAQAAgCIQAAgAAAAABAAAgACAAIACAgAAAIygAABIVIAAAEAgAAABAAAAAAAAQAAAAAAAAAAAAABEAAAAAAAAAAAAAAMAAIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAU/d=1/ed=1/rs=ACT90oGp7oJIWdHQufULZBzNHAawXulaUA/m=cdos,cr,hsm,jsa,mb4ZUb,cEt90b,SNUn3,qddgKe,sTsDMc,dtl0hd,eHDfl,YV5bee,d,csi?cb=121509378",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:53.615417+00:00",
+        "url": "https://www.google.com/xjs/_/js/k=xjs.hd.en_GB._8FhXkGQ5n4.2019.O/am=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIIAAAACAIAAAAAAAAAAAAAgABAAAAAAAAAAAAAAAAAAAAAAYIAAIAAAAAAAAAAAIAAAAQAAEAAAAAAAAADAAJAABQAAAADAQAAAAAAAAAAAAAAAAAAIEAEAACAAAAAAH8AAAgAAAAAAAAAABIAAAAAAAAAAGABAABABAAAACAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAUAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAABABQAACAAAAgAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAQAAAAAAAAAAEAAAAQgAAAAAAAAAAAIABAAAAAADoAAg8wpKAAAAAAAAAAAAAAAAAAAAAAAAAAAAACLIBdSAUBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACD0FAAAAAACAxQ/d=1/ed=1/dg=4/rs=ACT90oEgtiRuJJIO-xL1vu8zA8TCcgM5QA/ee=ALeJib:B8gLwd;AfeaP:TkrAjf;BMxAGc:E5bFse;BgS6mb:fidj5d;BjwMce:cXX2Wb;BuJtU:v6yjN;CIZTGb:Kqhykb;CxXAWb:YyRLvc;DQEued:Fevhcf;DULqB:RKfG5c;Dkk6ge:JZmW9e;DpcR3d:zL72xf;EABSZ:MXZt9d;ESrPQc:mNTJvc;EVNhjf:pw70Gc;EjXHpb:pSHqh;EmZ2Bf:zr1jrb;EnlcNd:WeHg4;F54IAe:ZgsFh;F9mqte:UoRcbe;FSxmUe:fiZR8b;Fkukfc:i8H2c;Fmv9Nc:O1Tzwc;G0KhTb:LIaoZ;GleZL:J1A7Od;HMDDWe:G8QUdb;HtPxrd:Gx8jAb;IBADCc:RYquRb;IoGlCf:b5lhvb;IsdWVc:qzxzOb;JXJSm:ii1RGf;JXS8fb:Qj0suc;JqSq7d:y9ePhe;JsbNhc:Xd8iUd;K08hxe:zmbGlf;K5nYTd:ZDZcre;KA3P2:C3JnCe;KDb6nb:fE9n2;KOxcK:OZqGte;KQzWid:ZMKkN;KdIHef:BWtNj;KpRAue:Tia57b;LBgRLc:SdcwHb,XVMNvd;LBn8Cf:bJ9L0c;LEikZe:byfTOb,lsjVmc;LXA8b:q7OdKd;LsNahb:ucGLNb;MNkAde:KMCd1d;NJ1rfe:qTnoBf;NPKaK:SdcwHb;NSEoX:lazG7b;NjIwef:YVgi7d;Np8Qkd:Dpx6qc;Nyt6ic:jn2sGd;OIfWUb:qfOYcd;OgagBe:cNTe0;OiqE2c:TFpEK;OoK5v:Sp69O;OohIYe:mpEAQb;Pjplud:PoEs9b;PpTLXd:pJYjx;Q1Ow7b:x5CSu;Q7iJ9c:bVLZ3d;QE20Be:gIltO;QFOGlf:PQ2Aoe;QGR0gd:Mlhmy;QYLF2b:pAQYUd;Qw8Feb:jpavUe;R4IIIb:QWfeKf;R9Ulx:CR7Ufe;RCF5Sd:X1kBmd;Raf5me:mgvFMc;SLtqO:Kh1xYe;SMDL4c:fTfGO;SNUn3:ZwDk9d,xD8Kp;SNk4Je:wWMhg;ScI3Yc:e7Hzgb,e7Hzgb;ShpF6e:N0pvGc;Snahre:mGCtob;SwCqAd:fXbCZc;SzQQ3e:dNhofb;TIUVQd:lWTJwd;TroZ1d:vVVzjb;U96pRd:FsR04;UBKJZ:LGDJGb;UDrY1c:N0F29d,W50NVd,eps46d,wciyUe;UVmjEd:EesRsb;UVzb9c:IvPZ6d;UYRIEb:HzTAQc;UyG7Kb:wQd0G;V2HTTe:RolTY;VGRfx:VFqbr;VMuEm:pL7sBc;VN6jIc:ddQyuf;VOcgDe:YquhTb;VhA7bd:vAmQFf;VsAqSb:PGf2Re;W9QSQe:ynCWwc;WDGyFe:jcVOxd;WXtNeb:QU9BMd;Wfmdue:g3MJlb;Wl55ib:vgbiKb;Y3c5sd:FGbfLe;YIZmRd:A1yn5d;YV5bee:IvPZ6d;YnHUBf:sNsSob;ZSH6tc:QAvyLe;ZWEUA:afR4Cf;ZlOOMb:P0I0Ec;a56pNe:JEfCwb;aAJE9c:WHW6Ef;aCJ9tf:qKftvc;aVZq3e:EMeVIb;aZ61od:arTwJ;aci7y:Z5Tr6c;bUIkwb:WMwEHe;bcPXSc:gSZLJb;cEt90b:ws9Tlc;cFTWae:gT8qnd;dIoSBb:ZgGg9b;dLlj2:Qqt3Gf;dXdZV:a7QTqd;dowIGb:ebZ3mb,ebZ3mb;dtl0hd:lLQWFe;eBAeSb:Ck63tb;eBZ5Nd:audvde;eHDfl:ofjVkb;eJKchc:ATg1be;eO3lse:UefOmb;euOXY:OZjbQ;g8nkx:U4MzKc;gaub4:TN6bMe;gbfHR:qZtzib;gtVSi:ekUOYd;h3MYod:ws9Tlc;hK67qb:QWEO5b;hVic1b:Kqhykb;heHB1:sFczq;hjRo6e:F62sG;hlqGX:FWz1ic;hsLsYc:Vl118;hwoVHd:zw4U8c;iFQyKf:QIhFr;jJj2G:kF2o2b;k1O0rf:pnOULd;k2Qxcb:XY51pe;kbAm9d:MkHyGd;lOO0Vd:OTA3Ae;lbfkyf:MqGdUd;liAz7d:kF2o2b;mMVOGb:qDM7K;mWzs9c:fz5ukf;mtKMCc:ZG5Tfe;nBZnZe:CvErjb;nE6OJf:Fi4rsc;nEBWNb:MxKX9d;nJw4Gd:dPFZH;nrDcw:SuEoDe;oGtAuc:sOXFj;oSUNyd:fTfGO,fTfGO;oUlnpc:RagDlc;oiBhre:OuMkRd;okUaUd:wItadb;pKJiXd:VCenhc;pNsl2d:j9Yuyc;pXdRYb:JKoKVe;pj82le:ww04Df;qGV2uc:HHi04c;qQEoOc:KUM7Z,d7YSfd;qZx2Fc:j0xrE;qaS3gd:yiLg6e;qafBPd:sgY6Zb;qavrXe:I0C9u;qddgKe:d7YSfd,x4FYXe;rdexKf:FEkKD;rmWaj:PMS6Sd;ropkZ:hjoqoe;sTsDMc:JksfDf;sZmdvc:rdGEfc;tH4IIe:Ymry6;teSRSb:BMLai;tosKvd:ZCqP3;trZL0b:qY8PFe;uuQkY:u2V3ud;vEYCNb:FaqsVd;vRlMvf:Iw9Xo;vfVwPd:lcrkwe;w3bZCb:ZPGaIb;w9w86d:XwhUEb,dt4g2b,gKD90c,lWVZVe;wFpbG:JbGbBc;wQlYve:aLUfP;wR5FRb:O1Gjze,TtcOte;wV5Pjc:L8KGxe;x9N9ie:KH4Qof;xBbsrc:NEW1Qc;xpaRob:AVqZ9b;yiL5Ab:MT0ZBd;ysNiMc:CpIBjd;yxTchf:KUM7Z;z97YGf:oug9te;zaIgPb:Sl0pxd/m=cdos,cr,hsm,jsa,mb4ZUb,cEt90b,SNUn3,qddgKe,sTsDMc,dtl0hd,eHDfl,YV5bee,d,csi?cb=121509378",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:53.616260+00:00",
+        "url": "https://www.gstatic.com/og/_/js/k=og.asy.en_US.9C_aYAMawPk.2019.O/rt=j/m=_ac,_awd,ada,lldp,qads,abld/exm=/d=1/ed=1/rs=AA2YrTv58eEANmbU_qdMUP5cuXjwAlxw7g",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.gstatic.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:53.771480+00:00",
+        "url": "https://www.google.com/async/hpba?yv=3&cs=0&ei=NWKNarjAKfChseMP55PMmQ8&async=_basejs:/xjs/_/js/k%3Dxjs.hd.en_GB._8FhXkGQ5n4.2019.O/am%3DAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIIAAAACAIAAAAAAAAAAAAAgABAAAAAAAAAAAAAAAAAAAAAAQIAAIAAAAAAAAAAAIAAAAQAAEAAAAAAAAADAAJAAAQAAAADAAAAAAAAAAAAAAAAAAAAIEAEAACAAAAAAH8AAAgAAAAAAAAAABIAAAAAAAAAAGABAABABAAAACAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAUAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAABABQAACAAAAgAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAQAAAAAAAAAAEAAAAQgAAAAAAAAAAAIABAAAAAADoAAg8wpKAAAAAAAAAAAAAAAAAAAAAAAAAAAAACLIBdSAEBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACD0FAAAAAACAxQ/dg%3D0/rs%3DACT90oGAw4x9CDDlK_QtQYEnAYecSyBv4Q?cb%3D121509378,_basecss:/xjs/_/ss/k%3Dxjs.hd.wW0SxS5V_Rs.L.W.O/am%3DAAAEgAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAhgAAAABgAIAAAAAAAAIAQMRABAAgAAAAAAAA4QAAAIABAAAAAAAAAAAAAAAAAIAAAIAAAAAAAAAAAIAAAAAAAAAAAAAEAAAAAAJAABQAAAAABQAAAAAAAAABAAAAAAAAIAQEAAAAAAAAAAAAABAAAAAAAAAAAACBAUAABAAAYQQAAAAAAAAAAAAAAAAAAAAAAAAARAIkAAACAAAAAEAAAAAAAAIAhBAEAAIUQMCCAAAAAAAEAAsAAAAAAAAAEAAEIAAAAAAAAAAAQAAgCIQAAgAAAAABAAAgACAAIACAgAAAIygAABIVIAAAEAgAAABAAAAAAAAQAAAAAAAAAAAAABEAAAAAAAAAAAAAAMAAIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAU/rs%3DACT90oGp7oJIWdHQufULZBzNHAawXulaUA?cb%3D121509378,_basecomb:/xjs/_/js/k%3Dxjs.hd.en_GB._8FhXkGQ5n4.2019.O/ck%3Dxjs.hd.wW0SxS5V_Rs.L.W.O/am%3DAAAEgAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAhgAAAABgAIAAAAIIAAIASMZABAAgAAAAAAAA4QBAAIABAAAAAAAAAAAAAAAAAYIAAIAAAAAAAAAAAIAAAAQAAEAAAAAEAAADAAJAABQAAAADBQAAAAAAAAABAAAAAAAAIEQEAACAAAAAAH8AABgAAAAAAAAAABKBAUAABAAAYWQBAABABAAAACAABAAAAAAAAAAARAIkAAACAAAAAEAAAAAAAAIAhBAEAAIUQMCCAAACAAAEAAsAAAAAAAAAEAAEIAAAAAAQAAAAQAAgCIQAAgAAAAABABQgACAAIAiAgAAAIygAABIVIAAAEAwAAABAAAAAAAAQAAAQAAAAAAAAABEAAAAQgAAAAAAAAMAAIQBAAAAAADoAAg8wpKAAAAAAAAAAAAAAAAAAAAAAAAAAAAACLIBdSAUBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACD0FAAAAAACAxQ/d%3D1/ed%3D1/dg%3D0/ujg%3D1/rs%3DACT90oG7XXUat9mecGfDaW8_oquJQciccw?cb%3D121509378,_fmt:prog,_id:_NWKNarjAKfChseMP55PMmQ8_7&sp_imghp=false&sp_hpep=2&sp_hpte=0&vet=10ahUKEwj4rr6-vbuWAxXwUGwGHecJM_MQj-0KCBM..i",
+        "method": "GET",
+        "resource_type": "xhr",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:53.842486+00:00",
+        "url": "https://www.gstatic.com/og/_/ss/k=og.asy.yY4JWfMjr0I.L.W.O/m=ll_tdm,adcgm3,ll_fw,abld/excm=/d=1/ed=1/ct=zgms/rs=AA2YrTs8MxXDbJt66H1SuqMsKfBEJzyTMg",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "domain": "www.gstatic.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:53.843806+00:00",
+        "url": "https://www.google.com/gen_204?s=webhp&t=aft&atyp=csi&ei=NWKNarjAKfChseMP55PMmQ8&rt=wsrt.443,hst.117,prt.294,aft.294&folr=_NWKNarjAKfChseMP55PMmQ8_7&imn=6&dtc=115&stc=16&ima=0&imad=0&imac=0&wh=720&nt=navigate&dt=&ts=62617&nhp=h2&ant=push&opi=89978449",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:53.959367+00:00",
+        "url": "https://www.google.com/gen_204?s=async&astyp=hpba&t=all&atyp=csi&ei=NmKNaufWCdjZseMPq_XI8AI&rt=ipf.35,ipfr.210,ttfb.210,st.211,irfi.211,irli.211,irfie.223,aaft.223,aafit.223,aafct.211,ipfrl.221,acrt.221,art.223,ns.-679&twt=9&mwt=9&imn=1&ima=1&sv=&cb=3725&ucb=6307&folid=_NWKNarjAKfChseMP55PMmQ8_7",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.237402+00:00",
+        "url": "https://www.google.com/gen_204?atyp=csi&ei=NWKNarjAKfChseMP55PMmQ8&s=webhp&t=all&folr=_NWKNarjAKfChseMP55PMmQ8_7&imn=6&dtc=115&stc=16&ima=0&imad=0&imac=0&wh=720&nt=navigate&dt=&ts=62617&nhp=h2&ant=push&ime=0&imeh=0&imeha=0&imehb=0&imea=0&imeb=0&imel=0&imed=0&imeeb=0&imexb=0&scp=0&cb=62317&ucb=210891&lts=62617&adh=&mem=ujhs.10,tjhs.12,jhsl.3760,dm.8&nv=ne.1,feid.85594d7f-21f6-42b1-8ef7-616e679e0964&hp=&p=bs.true&rt=hst.117,prt.294,aft.294,xjses.548,xjsee.735,xjs.736,wsrt.443,cst.0,dnst.0,rqst.282,rspt.115,sslt.0,rqstt.276,unt.1,cstt.275,dit.795&zx=1787650614232&opi=89978449",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.262730+00:00",
+        "url": "https://www.google.com/xjs/_/js/k=xjs.hd.en_GB._8FhXkGQ5n4.2019.O/ck=xjs.hd.wW0SxS5V_Rs.L.W.O/am=AAAEgAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAhgAAAABgAIAAAAIIAAIASMZABAAgAAAAAAAA4QBAAIABAAAAAAAAAAAAAAAAAYIAAIAAAAAAAAAAAIAAAAQAAEAAAAAEAAADAAJAABQAAAADBQAAAAAAAAABAAAAAAAAIEQEAACAAAAAAH8AABgAAAAAAAAAABKBAUAABAAAYWQBAABABAAAACAABAAAAAAAAAAARAIkAAACAAAAAEAAAAAAAAIAhBAEAAIUQMCCAAACAAAEAAsAAAAAAAAAEAAEIAAAAAAQAAAAQAAgCIQAAgAAAAABABQgACAAIAiAgAAAIygAABIVIAAAEAwAAABAAAAAAAAQAAAQAAAAAAAAABEAAAAQgAAAAAAAAMAAIQBAAAAAADoAAg8wpKAAAAAAAAAAAAAAAAAAAAAAAAAAAAACLIBdSAUBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACD0FAAAAAACAxQ/d=0/dg=0/ujg=1/rs=ACT90oG7XXUat9mecGfDaW8_oquJQciccw/m=sy242,zmptHf,UEShwc,sy240,sy19k,YHnUBc,ZgGg9b,dIoSBb,sy2pg,b6knsb,sy2pd,sy2pc,sy2j8,sy2jg,sy119,sy2gb,syuc,sysz,syqr,sy19i,sy2jf,sy2dc,sy19g,sy13c,sygk,syen,syel,syb2,syep,JKoKVe,pXdRYb,sy34t,syb3,syb0,sy9p,O1Gjze,TtcOte,wR5FRb,sygi,sygf,sygb,syga,sycp,syde,sycd,syg9,syeg,syg8,syg7,syg6,syg5,syg4,syg3,syg2,syg1,syg0,syck,syfy,syfx,syc3,sybu,syc2,sybz,syc1,sybx,sybw,sybt,syby,sybj,sybm,sybk,sybr,syba,syb8,syfz,syfw,syfu,syeb,sye7,syca,syc9,syc6,syc8,sycf,syd6,syds,sycc,sycv,sycu,sycn,syct,sycs,sych,sycq,sycr,sydp,syft,syfs,syfg,syfq,syf3,syee,sydu,sydv,sydo,sydm,sydh,sydb,sycz,syd0,syda,syd7,sydf,sycy,sydc,sycj,sycl,syci,syd1,sycm,sydz,syc7,sycg,syes,syet,syfp,sye9,sye4,sye3,sydj,sye6,sye1,sye2,syea,syd5,syfe,syfn,syew,sydd,syex,syfd,syfl,syev,syfc,syfk,syec,syey,syed,syf0,syeq,syfb,syfi,syfa,syfh,syf9,syf8,syeu,syf7,syf5,syf4,syf2,syf1,syff,syer,syek,syef,syb7,sy8z,zbML3c,gskBEc,sy2b2,s980lf,U9EYge,sy14z,loL8vb,sy152,sy151,sy13b,sy133,sy136,sy13z,sy13y,sy13w,sy13v,sy13u,sy142,syis,syhm,syhl,syhk,sy13x,sy143,sy144,sy140,sy13a,sy13j,sy13f,sy13e,sy13d,sy130?cb=121509378&xjs=s3",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.263939+00:00",
+        "url": "https://www.google.com/xjs/_/js/k=xjs.hd.en_GB._8FhXkGQ5n4.2019.O/ck=xjs.hd.wW0SxS5V_Rs.L.W.O/am=AAAEgAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAhgAAAABgAIAAAAIIAAIASMZABAAgAAAAAAAA4QBAAIABAAAAAAAAAAAAAAAAAYIAAIAAAAAAAAAAAIAAAAQAAEAAAAAEAAADAAJAABQAAAADBQAAAAAAAAABAAAAAAAAIEQEAACAAAAAAH8AABgAAAAAAAAAABKBAUAABAAAYWQBAABABAAAACAABAAAAAAAAAAARAIkAAACAAAAAEAAAAAAAAIAhBAEAAIUQMCCAAACAAAEAAsAAAAAAAAAEAAEIAAAAAAQAAAAQAAgCIQAAgAAAAABABQgACAAIAiAgAAAIygAABIVIAAAEAwAAABAAAAAAAAQAAAQAAAAAAAAABEAAAAQgAAAAAAAAMAAIQBAAAAAADoAAg8wpKAAAAAAAAAAAAAAAAAAAAAAAAAAAAACLIBdSAUBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACD0FAAAAAACAxQ/d=0/dg=0/ujg=1/rs=ACT90oG7XXUat9mecGfDaW8_oquJQciccw/m=sy141,sy13l,sy13q,sy13m,sy13i,sy13h,sy13g,sy132,sy12x,sy11s,sy11r,sy134,ms4mZb,sy94,sy93,syji,syjh,syje,syjf,syjd,sykt,sykr,syko,sykn,sykm,sykf,syk0,sykh,syki,syjy,syju,syjv,syk8,sykd,syk2,syjb,syk9,syjw,syj1,syhq,syjx,syjr,syjq,syjl,syjt,syjc,syj5,syj6,syj4,syhr,syig,syie,syid,syic,sy9n,sy9j,sy9m,syi2,syif,syib,syi9,syi4,syit,syia,syik,syil,syi8,syi3,syi7,syhz,syhw,syj3,syj2,syj0,syix,syiv,syiw,syhp,syhn,sy9r,uxMpU,syhe,syab,sya8,sya7,sya6,sya5,sya4,Mlhmy,QGR0gd,PoEs9b,Pjplud,OTA3Ae,sya0,sy9v,A1yn5d,YIZmRd,sy9e,sy9d,sy9b,sy9a,sy98,sy97,byfTOb,lsjVmc,LEikZe,sy95,kWgXee,ovKuLd,sgY6Zb,qafBPd,ebZ3mb,dowIGb,sy3ci,sy6b3,sy4qk,sy36c,HFecgf,sy2er,nqQ5fe,sy2bu,sy2bt,sy2bs,Ix7YEd,sy4qq,sy4qp,sy4qo,sy4qn,sy4qm,sy4ql,FZSjO,sy3t3,dp6JMc,sy1db,sy1bq,sy1ry,sy1jo,sy1ch,sy1bt,sy1c7,sy1c4,sy1c6,sy1c5,sy6b7,sy4y9,sy1jp,sy16j,sy16i,HK6Tmb,sy5cu,sy57p,Jlf2lc,sy10e,B2qlPe,sy19b,NzU6V,sy19t,WlNQGd,sy12w,sy12u,sy12t,DPreE,sy19v,sy19u,nabPbb,abd,sy4dv,TDFkye?cb=121509378&xjs=s3",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.264309+00:00",
+        "url": "https://www.google.com/xjs/_/js/md=2/k=xjs.hd.en_GB._8FhXkGQ5n4.2019.O/am=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIIAAAACAIAAAAAAAAAAAAAgABAAAAAAAAAAAAAAAAAAAAAAYIAAIAAAAAAAAAAAIAAAAQAAEAAAAAAAAADAAJAABQAAAADAQAAAAAAAAAAAAAAAAAAIEAEAACAAAAAAH8AAAgAAAAAAAAAABIAAAAAAAAAAGABAABABAAAACAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAUAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAABABQAACAAAAgAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAQAAAAAAAAAAEAAAAQgAAAAAAAAAAAIABAAAAAADoAAg8wpKAAAAAAAAAAAAAAAAAAAAAAAAAAAAACLIBdSAUBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACD0FAAAAAACAxQ/rs=ACT90oEgtiRuJJIO-xL1vu8zA8TCcgM5QA?cb=121509378",
+        "method": "GET",
+        "resource_type": "fetch",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.264543+00:00",
+        "url": "https://www.google.com/client_204?atyp=i&biw=1280&bih=720&dpr=1&ei=NWKNarjAKfChseMP55PMmQ8&opi=89978449",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.367011+00:00",
+        "url": "https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "ogads-pa.clients6.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.532886+00:00",
+        "url": "https://www.google.com/complete/s?q&cp=0&client=gws-wiz&xssi=t&gs_pcrt=2&hl=en-IN&authuser=0&psi=NWKNarjAKfChseMP55PMmQ8.1787650614298&dpr=1&nolsbt=1",
+        "method": "GET",
+        "resource_type": "xhr",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.596456+00:00",
+        "url": "https://www.google.com/xjs/_/ss/k=xjs.hd.wW0SxS5V_Rs.L.W.O/am=AAAEgAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAhgAAAABgAIAAAAAAAAIAQMRABAAgAAAAAAAA4QAAAIABAAAAAAAAAAAAAAAAAIAAAIAAAAAAAAAAAIAAAAAAAAAAAAAEAAAAAAJAABQAAAAABQAAAAAAAAABAAAAAAAAIAQEAAAAAAAAAAAAABAAAAAAAAAAAACBAUAABAAAYQQAAAAAAAAAAAAAAAAAAAAAAAAARAIkAAACAAAAAEAAAAAAAAIAhBAEAAIUQMCCAAAAAAAEAAsAAAAAAAAAEAAEIAAAAAAAAAAAQAAgCIQAAgAAAAABAAAgACAAIACAgAAAIygAABIVIAAAEAgAAABAAAAAAAAQAAAAAAAAAAAAABEAAAAAAAAAAAAAAMAAIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAU/d=0/rs=ACT90oGp7oJIWdHQufULZBzNHAawXulaUA/m=syse?cb=121509378&xjs=s4",
+        "method": "GET",
+        "resource_type": "fetch",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.597450+00:00",
+        "url": "https://www.google.com/xjs/_/js/k=xjs.hd.en_GB._8FhXkGQ5n4.2019.O/am=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIIAAAACAIAAAAAAAAAAAAAgABAAAAAAAAAAAAAAAAAAAAAAQIAAIAAAAAAAAAAAIAAAAQAAEAAAAAAAAADAAJAAAQAAAADAAAAAAAAAAAAAAAAAAAAIEAEAACAAAAAAH8AAAgAAAAAAAAAABIAAAAAAAAAAGABAABABAAAACAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAUAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAABABQAACAAAAgAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAQAAAAAAAAAAEAAAAQgAAAAAAAAAAAIABAAAAAADoAAg8wpKAAAAAAAAAAAAAAAAAAAAAAAAAAAAACLIBdSAEBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACD0FAAAAAACAxQ/d=0/dg=0/rs=ACT90oGAw4x9CDDlK_QtQYEnAYecSyBv4Q/m=sy1af,sy1ab,sy1ac,sy1aa,sy1a3,sy19y,sy19z,SMquOb,sy2bw,sy1ak,d5EhJe,sy2cn,fCxEDd,sy2c9,sy2ca,sy2ch,sy2cb,sy2cd,sy2c7,sy2cg,sy2cf,sy1uf,sy2c5,sy1do,sy1tb,sy1an,sy1ai,sy1ao,sy1a6,sy1a5,sy1ap,T1HOxc,LFk59d,sy2c2,sy2c1,sy2bz,sy2c0,sy2by,syse,zx30Y,sy2cp,sy2co,sy1a1,sy11f,Wo3n8,sy4y8,hmxkV,sy1aw,sy1au,zGLm3b,sy4cm,sy4cl,sy4ck,sy3w2,sy1tf,sy1tg,DhPYme,sy4cv,sy3vl,sy3vj,sykv,sy3vq,sy3vk,sy3vs,sy3vg,sy4cu,KHourd,sy4e5,sy18t,sy11x,oQfbDd,HLchQe,sy4ef,sy2fe,sy25l,sy2fc,sy1wc,sy1i7,sy1i6,sy11q,sy11o,sy11p,sy11n,sy20l,sy20m,sy1w4,sy1w3,sy2ff,qmjr3?cb=121509378&xjs=s4",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.598199+00:00",
+        "url": "https://www.google.com/gen_204?atyp=csi&ei=NWKNarjAKfChseMP55PMmQ8&s=promo&rt=hpbas.1086&zx=1787650614578&opi=89978449",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.599336+00:00",
+        "url": "https://www.google.com/gen_204?atyp=csi&ei=NWKNarjAKfChseMP55PMmQ8&s=promo&rt=hpbas.1086,hpbarr.2&zx=1787650614580&opi=89978449",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.599634+00:00",
+        "url": "https://www.google.com/async/hpba?vet=10ahUKEwj4rr6-vbuWAxXwUGwGHecJM_MQj-0KCBQ..i&ei=NWKNarjAKfChseMP55PMmQ8&opi=89978449&yv=3&sp_imghp=false&sp_hpte=1&sp_hpep=1&stick=&cs=0&async=_basejs:%2Fxjs%2F_%2Fjs%2Fk%3Dxjs.hd.en_GB._8FhXkGQ5n4.2019.O%2Fam%3DAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIIAAAACAIAAAAAAAAAAAAAgABAAAAAAAAAAAAAAAAAAAAAAQIAAIAAAAAAAAAAAIAAAAQAAEAAAAAAAAADAAJAAAQAAAADAAAAAAAAAAAAAAAAAAAAIEAEAACAAAAAAH8AAAgAAAAAAAAAABIAAAAAAAAAAGABAABABAAAACAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAUAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAABABQAACAAAAgAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAQAAAAAAAAAAEAAAAQgAAAAAAAAAAAIABAAAAAADoAAg8wpKAAAAAAAAAAAAAAAAAAAAAAAAAAAAACLIBdSAEBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACD0FAAAAAACAxQ%2Fdg%3D0%2Frs%3DACT90oGAw4x9CDDlK_QtQYEnAYecSyBv4Q%3Fcb%3D121509378,_basecss:%2Fxjs%2F_%2Fss%2Fk%3Dxjs.hd.wW0SxS5V_Rs.L.W.O%2Fam%3DAAAEgAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAhgAAAABgAIAAAAAAAAIAQMRABAAgAAAAAAAA4QAAAIABAAAAAAAAAAAAAAAAAIAAAIAAAAAAAAAAAIAAAAAAAAAAAAAEAAAAAAJAABQAAAAABQAAAAAAAAABAAAAAAAAIAQEAAAAAAAAAAAAABAAAAAAAAAAAACBAUAABAAAYQQAAAAAAAAAAAAAAAAAAAAAAAAARAIkAAACAAAAAEAAAAAAAAIAhBAEAAIUQMCCAAAAAAAEAAsAAAAAAAAAEAAEIAAAAAAAAAAAQAAgCIQAAgAAAAABAAAgACAAIACAgAAAIygAABIVIAAAEAgAAABAAAAAAAAQAAAAAAAAAAAAABEAAAAAAAAAAAAAAMAAIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAU%2Frs%3DACT90oGp7oJIWdHQufULZBzNHAawXulaUA%3Fcb%3D121509378,_basecomb:%2Fxjs%2F_%2Fjs%2Fk%3Dxjs.hd.en_GB._8FhXkGQ5n4.2019.O%2Fck%3Dxjs.hd.wW0SxS5V_Rs.L.W.O%2Fam%3DAAAEgAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAhgAAAABgAIAAAAIIAAIASMZABAAgAAAAAAAA4QBAAIABAAAAAAAAAAAAAAAAAYIAAIAAAAAAAAAAAIAAAAQAAEAAAAAEAAADAAJAABQAAAADBQAAAAAAAAABAAAAAAAAIEQEAACAAAAAAH8AABgAAAAAAAAAABKBAUAABAAAYWQBAABABAAAACAABAAAAAAAAAAARAIkAAACAAAAAEAAAAAAAAIAhBAEAAIUQMCCAAACAAAEAAsAAAAAAAAAEAAEIAAAAAAQAAAAQAAgCIQAAgAAAAABABQgACAAIAiAgAAAIygAABIVIAAAEAwAAABAAAAAAAAQAAAQAAAAAAAAABEAAAAQgAAAAAAAAMAAIQBAAAAAADoAAg8wpKAAAAAAAAAAAAAAAAAAAAAAAAAAAAACLIBdSAUBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACD0FAAAAAACAxQ%2Fd%3D1%2Fed%3D1%2Fdg%3D0%2Fujg%3D1%2Frs%3DACT90oG7XXUat9mecGfDaW8_oquJQciccw%3Fcb%3D121509378,_fmt:prog,_id:_NWKNarjAKfChseMP55PMmQ8_8",
+        "method": "GET",
+        "resource_type": "xhr",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.603572+00:00",
+        "url": "https://www.google.com/gen_204?atyp=i&ct=psnt&cad=&nt=navigate&ei=NWKNarjAKfChseMP55PMmQ8&zx=1787650614598&opi=89978449",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.643703+00:00",
+        "url": "https://www.google.com/wizrpcui/_/WizRpcUi/data/batchexecute?rpcids=VeQe9d&source-path=%2F&hl=en-GB&_reqid=34615&rt=c",
+        "method": "POST",
+        "resource_type": "xhr",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.757907+00:00",
+        "url": "https://www.google.com/xjs/_/ss/k=xjs.hd.wW0SxS5V_Rs.L.W.O/am=AAAEgAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAhgAAAABgAIAAAAAAAAIAQMRABAAgAAAAAAAA4QAAAIABAAAAAAAAAAAAAAAAAIAAAIAAAAAAAAAAAIAAAAAAAAAAAAAEAAAAAAJAABQAAAAABQAAAAAAAAABAAAAAAAAIAQEAAAAAAAAAAAAABAAAAAAAAAAAACBAUAABAAAYQQAAAAAAAAAAAAAAAAAAAAAAAAARAIkAAACAAAAAEAAAAAAAAIAhBAEAAIUQMCCAAAAAAAEAAsAAAAAAAAAEAAEIAAAAAAAAAAAQAAgCIQAAgAAAAABAAAgACAAIACAgAAAIygAABIVIAAAEAgAAABAAAAAAAAQAAAAAAAAAAAAABEAAAAAAAAAAAAAAMAAIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAU/d=0/rs=ACT90oGp7oJIWdHQufULZBzNHAawXulaUA/m=y05UD,PPhKqf,vECdaf,sy1j2,sy1di,sy1i4,sy1i3,sy1i5,sy1i2,syr3,syt2,sy2bh,sy1kj,sy1hz,sy1hy,sy1i1,sy1dd,sy1he,sy1hi,epYOx?cb=121509378&xjs=s4",
+        "method": "GET",
+        "resource_type": "fetch",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.758965+00:00",
+        "url": "https://www.google.com/xjs/_/js/k=xjs.hd.en_GB._8FhXkGQ5n4.2019.O/am=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIIAAAACAIAAAAAAAAAAAAAgABAAAAAAAAAAAAAAAAAAAAAAQIAAIAAAAAAAAAAAIAAAAQAAEAAAAAAAAADAAJAAAQAAAADAAAAAAAAAAAAAAAAAAAAIEAEAACAAAAAAH8AAAgAAAAAAAAAABIAAAAAAAAAAGABAABABAAAACAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAUAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAABABQAACAAAAgAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAQAAAAAAAAAAEAAAAQgAAAAAAAAAAAIABAAAAAADoAAg8wpKAAAAAAAAAAAAAAAAAAAAAAAAAAAAACLIBdSAEBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACD0FAAAAAACAxQ/d=0/dg=0/rs=ACT90oGAw4x9CDDlK_QtQYEnAYecSyBv4Q/m=qTnoBf,syak,sOXFj,oGtAuc,NJ1rfe,syat,q0xTif,y05UD,PPhKqf,vECdaf,sy1j2,sy1fm,sy1ia,sy1di,sy1i4,sy1i3,sy1i5,sy1i2,syr3,syt2,sy2bh,sy20s,sy1ik,sy1fs,sy1dl,sy1dk,sy1dj,sy1dh,sy1df,syh9,sy1ij,sy1ih,sy1ii,sy1ig,sy1ib,sy1il,sy1if,sy2bi,sy29l,sy29m,sy1kj,sy1kl,sy1hz,sy1ic,sy1hy,sy1i9,sy1i1,sy1g9,sy1ie,sy1dd,sy1he,sy1hg,sy1hi,sy1hj,epYOx?cb=121509378&xjs=s4",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.760033+00:00",
+        "url": "https://www.google.com/gen_204?atyp=i&ei=NWKNarjAKfChseMP55PMmQ8&dt19=2&zx=1787650614738&opi=89978449",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.761420+00:00",
+        "url": "https://www.google.com/client_204?cs=1&opi=89978449",
+        "method": "GET",
+        "resource_type": "xhr",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.790671+00:00",
+        "url": "https://www.google.com/gen_204?atyp=i&ei=NWKNarjAKfChseMP55PMmQ8&vet=10ahUKEwj4rr6-vbuWAxXwUGwGHecJM_MQuqMJCCw..s&bl=51UQ&s=webhp&lpl=CAUYATALOANiCAgBEMC14NgC&zx=1787650614782&opi=89978449",
+        "method": "POST",
+        "resource_type": "ping",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.846151+00:00",
+        "url": "https://www.google.com/xjs/_/ss/k=xjs.hd.wW0SxS5V_Rs.L.W.O/am=AAAEgAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAhgAAAABgAIAAAAAAAAIAQMRABAAgAAAAAAAA4QAAAIABAAAAAAAAAAAAAAAAAIAAAIAAAAAAAAAAAIAAAAAAAAAAAAAEAAAAAAJAABQAAAAABQAAAAAAAAABAAAAAAAAIAQEAAAAAAAAAAAAABAAAAAAAAAAAACBAUAABAAAYQQAAAAAAAAAAAAAAAAAAAAAAAAARAIkAAACAAAAAEAAAAAAAAIAhBAEAAIUQMCCAAAAAAAEAAsAAAAAAAAAEAAEIAAAAAAAAAAAQAAgCIQAAgAAAAABAAAgACAAIACAgAAAIygAABIVIAAAEAgAAABAAAAAAAAQAAAAAAAAAAAAABEAAAAAAAAAAAAAAMAAIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAU/d=0/rs=ACT90oGp7oJIWdHQufULZBzNHAawXulaUA/m=syp6,sys9?cb=121509378&xjs=s4",
+        "method": "GET",
+        "resource_type": "fetch",
+        "domain": "www.google.com"
+    },
+    {
+        "timestamp": "2026-08-25T09:36:54.847167+00:00",
+        "url": "https://www.google.com/xjs/_/js/k=xjs.hd.en_GB._8FhXkGQ5n4.2019.O/am=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIIAAAACAIAAAAAAAAAAAAAgABAAAAAAAAAAAAAAAAAAAAAAQIAAIAAAAAAAAAAAIAAAAQAAEAAAAAAAAADAAJAAAQAAAADAAAAAAAAAAAAAAAAAAAAIEAEAACAAAAAAH8AAAgAAAAAAAAAABIAAAAAAAAAAGABAABABAAAACAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAUAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAABABQAACAAAAgAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAQAAAAAAAAAAEAAAAQgAAAAAAAAAAAIABAAAAAADoAAg8wpKAAAAAAAAAAAAAAAAAAAAAAAAAAAAACLIBdSAEBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACD0FAAAAAACAxQ/d=0/dg=0/rs=ACT90oGAw4x9CDDlK_QtQYEnAYecSyBv4Q/m=sy2e1,P10Owf,sy1ag,gSZvdb,sy19r,sy19p,syp6,sys9,CnSW2d,sy19m,sy19e,sy19j,sy19d,sy19l,nRwWne,sy19o,fXO0xe?cb=121509378&xjs=s4",
+        "method": "GET",
+        "resource_type": "script",
+        "domain": "www.google.com"
+    }
+]

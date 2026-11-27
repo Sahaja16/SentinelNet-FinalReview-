@@ -1,0 +1,7 @@
+[
+    {
+        "url": "https://example.com/",
+        "method": "GET",
+        "resource_type": "document"
+    }
+]

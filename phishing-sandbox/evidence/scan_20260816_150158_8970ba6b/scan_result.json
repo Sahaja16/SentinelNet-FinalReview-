@@ -1,0 +1,184 @@
+{
+    "scan_id": "scan_20260816_150158_8970ba6b",
+    "scan_started_at": "20260816_150158",
+    "scan_completed_at": "2026-08-16T15:02:08.510465+00:00",
+    "submitted_url": "https://www.microsoft.com",
+    "final_url": "https://www.microsoft.com/en-in",
+    "page_title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+    "url_length": 25,
+    "uses_https": true,
+    "redirect_count": 1,
+    "redirect_chain": [
+        "https://www.microsoft.com/",
+        "https://www.microsoft.com/en-in"
+    ],
+    "final_domain": "www.microsoft.com",
+    "final_domain_changed": false,
+    "total_links": 114,
+    "external_links": 44,
+    "external_link_ratio": 0.38596491228070173,
+    "total_forms": 1,
+    "external_forms": 0,
+    "password_fields": 0,
+    "email_fields": 0,
+    "username_fields": 0,
+    "payment_fields": 0,
+    "login_related_fields": 0,
+    "total_scripts": 152,
+    "external_scripts": 17,
+    "total_network_requests": 238,
+    "unique_network_domains": 33,
+    "external_network_domains": 32,
+    "download_count": 0,
+    "downloads": [],
+    "page_text_length": 2900,
+    "urgency_word_count": 0,
+    "credential_word_count": 0,
+    "event_timeline": [
+        {
+            "timestamp": "2026-08-16T15:01:58.081081+00:00",
+            "event": "scan_started",
+            "details": {
+                "scan_id": "scan_20260816_150158_8970ba6b",
+                "url": "https://www.microsoft.com"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:01:58.704834+00:00",
+            "event": "browser_starting",
+            "details": {
+                "browser": "chromium",
+                "headless": true
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:01:59.601571+00:00",
+            "event": "browser_started",
+            "details": {
+                "browser": "chromium"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:01:59.678625+00:00",
+            "event": "navigation_started",
+            "details": {
+                "url": "https://www.microsoft.com"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:06.812786+00:00",
+            "event": "redirect",
+            "details": {
+                "from": "https://www.microsoft.com/",
+                "to": "https://www.microsoft.com/en-in"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:06.812836+00:00",
+            "event": "navigation_completed",
+            "details": {
+                "submitted_url": "https://www.microsoft.com",
+                "final_url": "https://www.microsoft.com/en-in",
+                "redirect_count": 1
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:06.830994+00:00",
+            "event": "page_loaded",
+            "details": {
+                "url": "https://www.microsoft.com/en-in",
+                "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+                "domain": "www.microsoft.com"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:08.246903+00:00",
+            "event": "screenshot_created",
+            "details": {
+                "file": "screenshot.png"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:08.297595+00:00",
+            "event": "html_saved",
+            "details": {
+                "file": "page.html"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:08.354621+00:00",
+            "event": "links_analyzed",
+            "details": {
+                "total_links": 114,
+                "external_links": 44
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:08.361902+00:00",
+            "event": "forms_analyzed",
+            "details": {
+                "total_forms": 1,
+                "external_forms": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:08.469920+00:00",
+            "event": "form_fields_analyzed",
+            "details": {
+                "password_fields": 0,
+                "email_fields": 0,
+                "username_fields": 0,
+                "payment_fields": 0,
+                "login_related_fields": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:08.491360+00:00",
+            "event": "scripts_analyzed",
+            "details": {
+                "total_scripts": 152,
+                "external_scripts": 17
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:08.508254+00:00",
+            "event": "page_text_analyzed",
+            "details": {
+                "page_text_length": 2900,
+                "urgency_word_count": 0,
+                "credential_word_count": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:08.510437+00:00",
+            "event": "network_analysis_completed",
+            "details": {
+                "total_requests": 238,
+                "unique_domains": 33,
+                "external_domains": 32
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:08.510457+00:00",
+            "event": "download_analysis_completed",
+            "details": {
+                "download_count": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-16T15:02:08.510461+00:00",
+            "event": "scan_completed",
+            "details": {
+                "scan_id": "scan_20260816_150158_8970ba6b",
+                "final_url": "https://www.microsoft.com/en-in"
+            }
+        }
+    ],
+    "evidence": {
+        "scan_directory": "scan_20260816_150158_8970ba6b",
+        "screenshot": "screenshot.png",
+        "page_html": "page.html",
+        "network_log": "network.json",
+        "downloads_directory": "downloads/"
+    }
+}

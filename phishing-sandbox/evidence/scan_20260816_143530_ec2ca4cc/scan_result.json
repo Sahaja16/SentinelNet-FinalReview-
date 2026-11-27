@@ -1,0 +1,175 @@
+{
+    "scan_id": "scan_20260816_143530_ec2ca4cc",
+    "scan_started_at": "20260816_143530",
+    "scan_completed_at": "2026-08-16T14:35:33.775652+00:00",
+    "submitted_url": "https://www.w3.org",
+    "final_url": "https://www.w3.org/",
+    "page_title": "W3C",
+    "url_length": 18,
+    "uses_https": true,
+    "redirect_count": 0,
+    "redirect_chain": [
+        "https://www.w3.org/"
+    ],
+    "final_domain": "www.w3.org",
+    "final_domain_changed": false,
+    "total_links": 90,
+    "external_links": 4,
+    "external_link_ratio": 0.044444444444444446,
+    "total_forms": 0,
+    "external_forms": 0,
+    "password_fields": 0,
+    "email_fields": 0,
+    "username_fields": 0,
+    "payment_fields": 0,
+    "login_related_fields": 0,
+    "total_scripts": 3,
+    "external_scripts": 0,
+    "total_network_requests": 25,
+    "unique_network_domains": 1,
+    "external_network_domains": 0,
+    "download_count": 0,
+    "downloads": [],
+    "page_text_length": 3344,
+    "urgency_word_count": 0,
+    "credential_word_count": 1,
+    "event_timeline": [
+        {
+            "timestamp": "2026-08-16T14:35:30.306094+00:00",
+            "event": "scan_started",
+            "details": {
+                "scan_id": "scan_20260816_143530_ec2ca4cc",
+                "url": "https://www.w3.org"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:30.965362+00:00",
+            "event": "browser_starting",
+            "details": {
+                "browser": "chromium",
+                "headless": true
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:31.645308+00:00",
+            "event": "browser_started",
+            "details": {
+                "browser": "chromium"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:31.741906+00:00",
+            "event": "navigation_started",
+            "details": {
+                "url": "https://www.w3.org"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:33.069527+00:00",
+            "event": "navigation_completed",
+            "details": {
+                "submitted_url": "https://www.w3.org",
+                "final_url": "https://www.w3.org/",
+                "redirect_count": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:33.083403+00:00",
+            "event": "page_loaded",
+            "details": {
+                "url": "https://www.w3.org/",
+                "title": "W3C",
+                "domain": "www.w3.org"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:33.660173+00:00",
+            "event": "screenshot_created",
+            "details": {
+                "file": "screenshot.png"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:33.687939+00:00",
+            "event": "html_saved",
+            "details": {
+                "file": "page.html"
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:33.733301+00:00",
+            "event": "links_analyzed",
+            "details": {
+                "total_links": 90,
+                "external_links": 4
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:33.739257+00:00",
+            "event": "forms_analyzed",
+            "details": {
+                "total_forms": 0,
+                "external_forms": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:33.761476+00:00",
+            "event": "form_fields_analyzed",
+            "details": {
+                "password_fields": 0,
+                "email_fields": 0,
+                "username_fields": 0,
+                "payment_fields": 0,
+                "login_related_fields": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:33.767043+00:00",
+            "event": "scripts_analyzed",
+            "details": {
+                "total_scripts": 3,
+                "external_scripts": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:33.775545+00:00",
+            "event": "page_text_analyzed",
+            "details": {
+                "page_text_length": 3344,
+                "urgency_word_count": 0,
+                "credential_word_count": 1
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:33.775642+00:00",
+            "event": "network_analysis_completed",
+            "details": {
+                "total_requests": 25,
+                "unique_domains": 1,
+                "external_domains": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:33.775646+00:00",
+            "event": "download_analysis_completed",
+            "details": {
+                "download_count": 0
+            }
+        },
+        {
+            "timestamp": "2026-08-16T14:35:33.775649+00:00",
+            "event": "scan_completed",
+            "details": {
+                "scan_id": "scan_20260816_143530_ec2ca4cc",
+                "final_url": "https://www.w3.org/"
+            }
+        }
+    ],
+    "evidence": {
+        "scan_directory": "scan_20260816_143530_ec2ca4cc",
+        "screenshot": "screenshot.png",
+        "page_html": "page.html",
+        "network_log": "network.json",
+        "downloads_directory": "downloads/"
+    }
+}
