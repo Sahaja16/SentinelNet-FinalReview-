@@ -1,6 +1,0 @@
-{
-    "scan_id": "scan_20260816_132725_a159c860",
-    "submitted_url": "https://www.microsoft.com",
-    "error": "'Request' object has no attribute 'request'",
-    "timestamp": "20260816_132725"
-}
